@@ -867,6 +867,33 @@
      "Ich verstehe Sie.",
      "شما را (مؤدبانه)"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich rufe dich später an.",
+     "fa": "بعداً بهت زنگ می‌زنم.",
+     "note": "dich یعنی تو را (Akkusativ du)"
+    },
+    {
+     "de": "Der Pullover ist schön. Ich nehme ihn.",
+     "fa": "پلیور قشنگ است. برش می‌دارم.",
+     "note": "ihn به جای der Pullover (مذکر)"
+    },
+    {
+     "de": "Können Sie mich hören?",
+     "fa": "صدایم را می‌شنوید؟",
+     "note": "mich یعنی مرا؛ در تماس تلفنی یا تصویری"
+    },
+    {
+     "de": "Die Jacke? Ich finde sie super.",
+     "fa": "این کاپشن؟ به نظرم عالی است.",
+     "note": "sie به جای die Jacke (مؤنث)"
+    },
+    {
+     "de": "Das Hemd passt nicht. Kann ich es umtauschen?",
+     "fa": "پیراهن اندازه نیست. می‌توانم عوضش کنم؟",
+     "note": "es به جای das Hemd (خنثی)"
+    }
    ]
   },
   {
@@ -968,6 +995,33 @@
      "Diese Schuhe sind teuer.",
      "جمع"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Welche Größe haben Sie?",
+     "fa": "چه سایزی می‌پوشید؟",
+     "note": "welche برای اسم مؤنث (die Größe)"
+    },
+    {
+     "de": "Was kostet dieser Mantel?",
+     "fa": "این پالتو چند است؟",
+     "note": "dieser برای اسم مذکر"
+    },
+    {
+     "de": "Ich nehme diese Hose.",
+     "fa": "این شلوار را برمی‌دارم.",
+     "note": "diese برای اسم مؤنث"
+    },
+    {
+     "de": "Welcher Bus fährt zum Zentrum?",
+     "fa": "کدام اتوبوس به مرکز شهر می‌رود؟",
+     "note": "welcher برای اسم مذکر (der Bus)"
+    },
+    {
+     "de": "Kann ich dieses Hemd anprobieren?",
+     "fa": "می‌توانم این پیراهن را امتحان کنم؟",
+     "note": "dieses برای اسم خنثی؛ در فروشگاه لباس"
+    }
    ]
   }
  ],

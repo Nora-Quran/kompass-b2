@@ -9075,6 +9075,33 @@
      "Es ist gebaut worden. / Es ist kalt geworden.",
      "worden فقط در مجهول، بدون ge-"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das Paket wird morgen zwischen zehn und zwölf Uhr geliefert.",
+     "fa": "بسته فردا بین ساعت ده و دوازده تحویل داده می‌شود.",
+     "note": "مجهول حال: werden + Partizip II در آخر جمله."
+    },
+    {
+     "de": "Mein Fahrrad wurde gestern vor dem Bahnhof gestohlen.",
+     "fa": "دوچرخه‌ام دیروز جلوی ایستگاه قطار دزدیده شد.",
+     "note": "مجهول گذشته‌ی ساده: wurde + Partizip II."
+    },
+    {
+     "de": "Ist die Rechnung schon bezahlt worden?",
+     "fa": "صورت‌حساب پرداخت شده است؟",
+     "note": "مجهول Perfekt: sein + Partizip II + worden."
+    },
+    {
+     "de": "In diesem Restaurant wird alles frisch gekocht.",
+     "fa": "در این رستوران همه‌چیز تازه پخته می‌شود.",
+     "note": "مجهول حال؛ مهم کار است، نه آشپز."
+    },
+    {
+     "de": "Die Heizung wurde endlich repariert, jetzt ist es wieder warm.",
+     "fa": "بالاخره شوفاژ تعمیر شد، حالا دوباره گرم است.",
+     "note": "wurde + Partizip II؛ گزارش یک کار تمام‌شده."
+    }
    ]
   },
   {
@@ -9212,6 +9239,33 @@
      "Die Stadt wächst.",
      "بدون انجام‌دهنده یا انعکاسی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Patienten werden von Dr. Weber persönlich behandelt.",
+     "fa": "بیماران شخصاً توسط دکتر وبر درمان می‌شوند.",
+     "note": "انجام‌دهنده مهم است، پس با von + Dativ می‌آید."
+    },
+    {
+     "de": "Ihr Antrag wird gerade von der Ausländerbehörde geprüft.",
+     "fa": "درخواست شما الان دارد توسط اداره‌ی اتباع خارجی بررسی می‌شود.",
+     "note": "von + انجام‌دهنده؛ جمله‌ی رایج در مکاتبات اداری."
+    },
+    {
+     "de": "Hier wird nicht geraucht.",
+     "fa": "این‌جا سیگار کشیده نمی‌شود.",
+     "note": "مجهول بدون فاعل؛ فقط خودِ کار مهم است."
+    },
+    {
+     "de": "Die Straße wurde durch den Sturm stark beschädigt.",
+     "fa": "خیابان بر اثر طوفان به‌شدت آسیب دید.",
+     "note": "durch + Akkusativ برای علت یا وسیله، نه شخص."
+    },
+    {
+     "de": "Mein Laptop wurde vom IT-Service neu eingerichtet.",
+     "fa": "لپ‌تاپم توسط بخش فناوری اطلاعات از نو تنظیم شد.",
+     "note": "vom = von dem؛ انجام‌دهنده با von."
+    }
    ]
   },
   {
@@ -9328,6 +9382,33 @@
      "Hier darf nicht geparkt werden.",
      "ممنوع ≠ لازم نیست"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Der Antrag muss persönlich beim Bürgeramt abgegeben werden.",
+     "fa": "درخواست باید حضوری در اداره‌ی امور شهروندان تحویل داده شود.",
+     "note": "فعل مُدال + Partizip II + werden در آخر جمله."
+    },
+    {
+     "de": "Kann die Rechnung auch in Raten bezahlt werden?",
+     "fa": "می‌شود صورت‌حساب را قسطی هم پرداخت کرد؟",
+     "note": "سؤال مؤدبانه: können + Partizip II + werden."
+    },
+    {
+     "de": "Dieses Medikament darf nicht mit Alkohol eingenommen werden.",
+     "fa": "این دارو را نباید همراه الکل مصرف کرد.",
+     "note": "nicht dürfen + Partizip II + werden = ممنوع بودن."
+    },
+    {
+     "de": "Der Termin musste leider kurzfristig verschoben werden.",
+     "fa": "متأسفانه وقت ملاقات باید در آخرین لحظه عقب انداخته می‌شد.",
+     "note": "گذشته: musste + Partizip II + werden."
+    },
+    {
+     "de": "Im Büro sollte regelmäßig gelüftet werden.",
+     "fa": "در دفتر باید مرتب هوا عوض شود.",
+     "note": "مجهول بدون فاعل با sollte؛ توصیه‌ی کلی."
+    }
    ]
   },
   {
@@ -9465,6 +9546,33 @@
      "ein Problem, das gelöst werden muss",
      "همان ترتیب جمله‌ی وابسته"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich bin nicht sicher, ob meine Bewerbung schon gelesen wurde.",
+     "fa": "مطمئن نیستم که درخواست کارم خوانده شده یا نه.",
+     "note": "در جمله‌ی وابسته: Partizip II + wurde در آخر."
+    },
+    {
+     "de": "Wissen Sie, wann das Paket abgeholt werden kann?",
+     "fa": "می‌دانید بسته را کی می‌شود تحویل گرفت؟",
+     "note": "در جمله‌ی وابسته فعل مُدال آخرین کلمه است: werden kann."
+    },
+    {
+     "de": "Die Küche ist geschlossen, weil sie gerade renoviert wird.",
+     "fa": "آشپزخانه بسته است، چون الان دارد بازسازی می‌شود.",
+     "note": "weil + مجهول: Partizip II + wird در آخر."
+    },
+    {
+     "de": "Ich habe gehört, dass die Miete nächstes Jahr erhöht werden soll.",
+     "fa": "شنیده‌ام که قرار است اجاره‌ی خانه سال بعد بالا برود.",
+     "note": "dass + Partizip II + werden + soll در آخر جمله."
+    },
+    {
+     "de": "Sag mir bitte Bescheid, wenn der Termin bestätigt worden ist.",
+     "fa": "لطفاً وقتی وقت ملاقات تأیید شد، خبرم کن.",
+     "note": "Perfekt مجهول در جمله‌ی وابسته: bestätigt worden ist."
+    }
    ]
   },
   {
@@ -9587,6 +9695,33 @@
      "Ich parke in der Tiefgarage.",
      "حرف تعریف از کلمه‌ی آخر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Mieten in der Innenstadt sind leider sehr hoch.",
+     "fa": "اجاره‌ها در مرکز شهر متأسفانه خیلی بالاست.",
+     "note": "innen (قید) + die Stadt = die Innenstadt."
+    },
+    {
+     "de": "Hast du vielleicht Kleingeld für den Parkautomaten?",
+     "fa": "پول خرد برای دستگاه پارکینگ داری؟",
+     "note": "klein (صفت) + das Geld = das Kleingeld."
+    },
+    {
+     "de": "Ich suche eine Vollzeitstelle in einem Krankenhaus.",
+     "fa": "دنبال یک کار تمام‌وقت در یک بیمارستان هستم.",
+     "note": "voll + die Zeit + die Stelle؛ صفت بدون پایانه می‌آید."
+    },
+    {
+     "de": "Wirf die alten Zeitungen bitte ins Altpapier.",
+     "fa": "لطفاً روزنامه‌های کهنه را در سطل کاغذ باطله بینداز.",
+     "note": "alt + das Papier = das Altpapier، در تفکیک زباله."
+    },
+    {
+     "de": "Deutsch ist schon meine dritte Fremdsprache.",
+     "fa": "آلمانی دیگر سومین زبان خارجی من است.",
+     "note": "fremd + die Sprache = die Fremdsprache."
+    }
    ]
   }
  ],

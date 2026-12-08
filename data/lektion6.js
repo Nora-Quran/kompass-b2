@@ -5678,6 +5678,33 @@
      "das Hochhaus",
      "صفت بدون پسوند"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich habe morgen ein Vorstellungsgespräch bei einer Versicherung.",
+     "fa": "فردا در یک شرکت بیمه مصاحبهٔ کاری دارم.",
+     "note": "Vorstellung + s + Gespräch؛ جنس را کلمهٔ آخر تعیین می‌کند"
+    },
+    {
+     "de": "Entschuldigung, wo ist hier die nächste Bushaltestelle?",
+     "fa": "ببخشید، نزدیک‌ترین ایستگاه اتوبوس این‌جا کجاست؟",
+     "note": "der Bus + die Haltestelle → die Bushaltestelle"
+    },
+    {
+     "de": "Bitte schicken Sie uns Ihren Lebenslauf und Ihre Arbeitszeugnisse.",
+     "fa": "لطفاً رزومه و گواهی‌های کاری‌تان را برای ما بفرستید.",
+     "note": "Leben + s + Lauf، Arbeit + s + Zeugnis"
+    },
+    {
+     "de": "Kannst du mir kurz dein Ladekabel leihen?",
+     "fa": "می‌توانی یک لحظه شارژرت را به من قرض بدهی؟",
+     "note": "فعل laden بدون -en + Kabel → das Ladekabel"
+    },
+    {
+     "de": "Die Kündigungsfrist beträgt laut Vertrag drei Monate.",
+     "fa": "طبق قرارداد، مهلت فسخ سه ماه است.",
+     "note": "بعد از -ung معمولاً s اتصال می‌آید: Kündigungsfrist"
+    }
    ]
   },
   {
@@ -5767,6 +5794,33 @@
      "Dafür, dass …",
      "جمله‌ی وابسته"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Kennst du schon Frau Berger? – Ja, die kenne ich vom Sport.",
+     "fa": "خانم برگر را می‌شناسی؟ – آره، او را از باشگاه ورزشی می‌شناسم.",
+     "note": "die ضمیر اشاره در جایگاه اول، با تأکید روی شخص"
+    },
+    {
+     "de": "Ich habe ein neues Handy. Dieses Modell hat eine super Kamera.",
+     "fa": "یک گوشی جدید دارم. این مدل دوربین فوق‌العاده‌ای دارد.",
+     "note": "dieses به چیزی که قبلاً گفته شد اشاره می‌کند"
+    },
+    {
+     "de": "Wir haben einen neuen Kollegen, mit dem ich mich sehr gut verstehe.",
+     "fa": "همکار جدیدی داریم که خیلی خوب با او کنار می‌آیم.",
+     "note": "ضمیر موصولی دو جمله را به هم وصل می‌کند"
+    },
+    {
+     "de": "Einen solchen Fehler dürfen wir nicht noch einmal machen.",
+     "fa": "چنین اشتباهی را نباید دوباره تکرار کنیم.",
+     "note": "ein solcher = چنین؛ اشاره به موضوع قبلی"
+    },
+    {
+     "de": "Ich habe mit dem Vermieter gesprochen. Der sagt, die Heizung wird morgen repariert.",
+     "fa": "با صاحبخانه صحبت کردم. او می‌گوید شوفاژ فردا تعمیر می‌شود.",
+     "note": "der به جای er، رایج در گفتار"
+    }
    ]
   },
   {
@@ -5879,6 +5933,33 @@
      "Ich achte darauf, dass …",
      "اشاره به جمله‌ی بعدی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Worauf wartest du noch? Der Bus kommt gleich.",
+     "fa": "منتظر چه هستی؟ اتوبوس الان می‌رسد.",
+     "note": "warten auf → worauf؛ سؤال دربارهٔ چیز، نه شخص"
+    },
+    {
+     "de": "Ich kümmere mich darum, dass die Unterlagen pünktlich ankommen.",
+     "fa": "من ترتیبی می‌دهم که مدارک به موقع برسند.",
+     "note": "sich kümmern um → darum؛ اشاره به جملهٔ dass بعدی"
+    },
+    {
+     "de": "Worüber habt ihr in der Besprechung gesprochen?",
+     "fa": "در جلسه دربارهٔ چه صحبت کردید؟",
+     "note": "sprechen über → worüber"
+    },
+    {
+     "de": "Die Gehaltserhöhung? Damit hatte ich ehrlich gesagt nicht gerechnet.",
+     "fa": "افزایش حقوق؟ راستش اصلاً انتظارش را نداشتم.",
+     "note": "rechnen mit → damit"
+    },
+    {
+     "de": "Vielen Dank für die Einladung, ich freue mich sehr darauf.",
+     "fa": "بابت دعوت خیلی ممنون، واقعاً منتظرش هستم.",
+     "note": "sich freuen auf → darauf"
+    }
    ]
   }
  ],

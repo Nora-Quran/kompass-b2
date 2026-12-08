@@ -897,6 +897,33 @@
      "Wir waren glücklich.",
      "جمع"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich habe gestern lange gearbeitet und war sehr müde.",
+     "fa": "دیروز تا دیروقت کار کردم و خیلی خسته بودم.",
+     "note": "habe … gearbeitet (Perfekt)؛ برای sein معمولاً Präteritum یعنی war"
+    },
+    {
+     "de": "Hast du schon gegessen?",
+     "fa": "غذا خوردی؟",
+     "note": "Perfekt با haben؛ essen بی‌قاعده است: gegessen"
+    },
+    {
+     "de": "Wir sind letztes Jahr nach Deutschland gekommen.",
+     "fa": "ما پارسال به آلمان آمدیم.",
+     "note": "فعل حرکتی kommen در Perfekt با sein می‌آید"
+    },
+    {
+     "de": "Ich habe Ihre E-Mail leider zu spät gelesen.",
+     "fa": "متأسفانه ایمیل شما را دیر خواندم.",
+     "note": "lesen بی‌قاعده: gelesen؛ رایج در ایمیل کاری"
+    },
+    {
+     "de": "Wie war dein Wochenende? Was hast du gemacht?",
+     "fa": "آخر هفته‌ات چطور بود؟ چه کار کردی؟",
+     "note": "war (Präteritum از sein) و hast … gemacht (Perfekt)"
+    }
    ]
   },
   {
@@ -1016,6 +1043,33 @@
      "…, weil sie lernen wollte.",
      "فعل وجهی در آخر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich konnte gestern leider nicht kommen, ich war krank.",
+     "fa": "متأسفانه دیروز نتوانستم بیایم، مریض بودم.",
+     "note": "konnte + مصدر در آخر جمله؛ برای عذرخواهی"
+    },
+    {
+     "de": "Ich wollte nur kurz fragen, wie es dir geht.",
+     "fa": "فقط می‌خواستم بپرسم حالت چطور است.",
+     "note": "wollte برای شروع مؤدبانه‌ی پیام یا تماس"
+    },
+    {
+     "de": "Wir mussten eine Stunde beim Arzt warten.",
+     "fa": "مجبور شدیم یک ساعت در مطب دکتر منتظر بمانیم.",
+     "note": "mussten: گذشته‌ی müssen، بدون Umlaut"
+    },
+    {
+     "de": "Ich sollte Sie zurückrufen, hat Ihre Kollegin gesagt.",
+     "fa": "همکارتان گفت که باید دوباره به شما زنگ بزنم.",
+     "note": "sollte: کاری که کس دیگری از ما خواسته بود"
+    },
+    {
+     "de": "Durftest du als Kind allein in die Stadt fahren?",
+     "fa": "بچه که بودی اجازه داشتی تنها به شهر بروی؟",
+     "note": "durfte: گذشته‌ی dürfen، بدون Umlaut"
+    }
    ]
   }
  ],

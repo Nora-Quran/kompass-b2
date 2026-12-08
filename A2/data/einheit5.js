@@ -648,6 +648,33 @@
      "Ich habe mich erkältet.",
      "همیشه با haben"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich fühle mich heute nicht so gut.",
+     "fa": "امروز حالم چندان خوب نیست.",
+     "note": "sich fühlen با ضمیر بازتابی mich"
+    },
+    {
+     "de": "Beeil dich, der Zug fährt gleich!",
+     "fa": "عجله کن، قطار الان راه می‌افتد!",
+     "note": "امری sich beeilen: beeil dich"
+    },
+    {
+     "de": "Ich melde mich morgen bei Ihnen.",
+     "fa": "فردا با شما تماس می‌گیرم.",
+     "note": "sich melden: پرکاربرد در ایمیل و تلفن"
+    },
+    {
+     "de": "Kann ich mir hier die Hände waschen?",
+     "fa": "می‌توانم اینجا دست‌هایم را بشویم؟",
+     "note": "mir داتیو است، چون die Hände مفعول است"
+    },
+    {
+     "de": "Wir freuen uns auf Ihren Besuch.",
+     "fa": "از آمدنتان خوشحال می‌شویم.",
+     "note": "sich freuen auf؛ پایان رایج دعوت‌نامه و ایمیل"
+    }
    ]
   },
   {
@@ -782,6 +809,33 @@
      "Auf wen? – Auf ihn.",
      "برای شخص wo-/da- نه"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich interessiere mich für die Stelle als Pflegekraft.",
+     "fa": "به موقعیت شغلی پرستاری علاقه دارم.",
+     "note": "sich interessieren für + آکوزاتیو؛ در درخواست کار"
+    },
+    {
+     "de": "Ich leide seit Tagen an Kopfschmerzen.",
+     "fa": "چند روز است که سردرد دارم.",
+     "note": "leiden an + داتیو؛ در مطب دکتر"
+    },
+    {
+     "de": "Worüber ärgerst du dich?",
+     "fa": "از چه چیزی ناراحتی؟",
+     "note": "wor + über: پرسش درباره‌ی چیز، نه شخص"
+    },
+    {
+     "de": "Danke für die Einladung, ich freue mich sehr darauf.",
+     "fa": "ممنون برای دعوت، خیلی منتظرش هستم.",
+     "note": "darauf به جای auf die Einladung"
+    },
+    {
+     "de": "Können Sie sich bitte darum kümmern?",
+     "fa": "می‌شود لطفاً شما به این کار رسیدگی کنید؟",
+     "note": "sich kümmern um → darum"
+    }
    ]
   }
  ],

@@ -1093,6 +1093,33 @@
      "Der Kurs beginnt um acht.",
      "پیشوند جدا نمی‌شود"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich rufe Sie morgen an.",
+     "fa": "فردا به شما زنگ می‌زنم.",
+     "note": "anrufen: پیشوند an به آخر جمله می‌رود"
+    },
+    {
+     "de": "Kaufst du heute ein?",
+     "fa": "امروز خرید می‌کنی؟",
+     "note": "einkaufen: ein در آخر سؤال"
+    },
+    {
+     "de": "Wann kommt der Zug an?",
+     "fa": "قطار کی می‌رسد؟",
+     "note": "ankommen: an در آخر جمله"
+    },
+    {
+     "de": "Machst du bitte das Fenster zu?",
+     "fa": "لطفاً پنجره را می‌بندی؟",
+     "note": "zumachen: zu در آخر؛ درخواست خودمانی"
+    },
+    {
+     "de": "Ich hole dich um sechs ab.",
+     "fa": "ساعت شش دنبالت می‌آیم.",
+     "note": "abholen: ab در آخر؛ بقیه‌ی جمله در وسط"
+    }
    ]
   },
   {
@@ -1245,6 +1272,33 @@
      "von 9 bis 12, ab Montag",
      "بازه / از … به بعد"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Am Montag habe ich einen Arzttermin.",
+     "fa": "دوشنبه وقت دکتر دارم.",
+     "note": "am + روز هفته؛ فعل در جایگاه دوم، بعد فاعل"
+    },
+    {
+     "de": "Der Kurs beginnt um halb neun.",
+     "fa": "کلاس ساعت هشت و نیم شروع می‌شود.",
+     "note": "um + ساعت"
+    },
+    {
+     "de": "Im Sommer fahren wir nach Iran.",
+     "fa": "تابستان به ایران می‌رویم.",
+     "note": "im + فصل؛ فعل در جایگاه دوم"
+    },
+    {
+     "de": "Morgen arbeite ich bis fünf.",
+     "fa": "فردا تا ساعت پنج کار می‌کنم.",
+     "note": "قید زمان اول جمله، فعل دوم، فاعل سوم"
+    },
+    {
+     "de": "Im Mai habe ich Urlaub.",
+     "fa": "در ماه مه مرخصی دارم.",
+     "note": "im + نام ماه"
+    }
    ]
   }
  ],

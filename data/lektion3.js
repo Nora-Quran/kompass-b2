@@ -9549,6 +9549,33 @@
      "Trotz der Lüge vertraut sie ihm.",
      "بدون فعل؛ اول یا وسط جمله"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich kann heute nicht kommen, denn mein Kind ist krank.",
+     "fa": "امروز نمی‌توانم بیایم، چون بچه‌ام مریض است.",
+     "note": "denn جایگاه صفر دارد؛ بعد از آن ترتیب عادی جمله."
+    },
+    {
+     "de": "Wir treffen uns nicht im Café, sondern bei mir zu Hause.",
+     "fa": "در کافه همدیگر را نمی‌بینیم، بلکه در خانه‌ی من.",
+     "note": "nicht … sondern؛ بخش تکراری جمله حذف می‌شود."
+    },
+    {
+     "de": "Ich wollte dich anrufen, doch mein Akku war leer.",
+     "fa": "می‌خواستم بهت زنگ بزنم، ولی باتری‌ام تمام شده بود.",
+     "note": "doch مثل aber ربط هم‌پایه است؛ ترتیب عادی بعد از آن."
+    },
+    {
+     "de": "Das Gerät funktioniert nicht, deshalb möchte ich es zurückgeben.",
+     "fa": "دستگاه کار نمی‌کند، برای همین می‌خواهم آن را پس بدهم.",
+     "note": "deshalb جایگاه اول را می‌گیرد؛ فعل بلافاصله بعد از آن."
+    },
+    {
+     "de": "Wir hoffen, dass Sie mit unserem Service zufrieden waren.",
+     "fa": "امیدواریم از خدمات ما راضی بوده باشید.",
+     "note": "جمله‌ی dass با فعل در آخر؛ رایج در ایمیل‌های شرکت‌ها."
+    }
    ]
   },
   {
@@ -9690,6 +9717,33 @@
      "Im Gegensatz dazu lügt er.",
      "مثل قید ربطی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Während ich gern früh aufstehe, schläft mein Mann am Wochenende lange.",
+     "fa": "در حالی که من دوست دارم زود بیدار شوم، شوهرم آخر هفته تا دیروقت می‌خوابد.",
+     "note": "während اینجا تضاد را نشان می‌دهد، نه زمان را."
+    },
+    {
+     "de": "Mein Chef trinkt nur Kaffee, während ich lieber Tee trinke.",
+     "fa": "رئیسم فقط قهوه می‌خورد، در حالی که من چای را ترجیح می‌دهم.",
+     "note": "während + فعل در آخر جمله برای مقایسه‌ی دو نفر."
+    },
+    {
+     "de": "Der Zug ist schneller, wohingegen der Bus viel billiger ist.",
+     "fa": "قطار سریع‌تر است، در حالی که اتوبوس خیلی ارزان‌تر است.",
+     "note": "wohingegen جمله‌ی وابسته می‌سازد؛ فعل در آخر."
+    },
+    {
+     "de": "Die Wohnung ist hell und groß, aber leider sehr laut.",
+     "fa": "آپارتمان روشن و بزرگ است، اما متأسفانه خیلی پر سر و صداست.",
+     "note": "aber ربط هم‌پایه برای تضاد ساده."
+    },
+    {
+     "de": "Das Hauptgericht war lecker, der Nachtisch war jedoch zu süß.",
+     "fa": "غذای اصلی خوشمزه بود، ولی دسر بیش از حد شیرین بود.",
+     "note": "jedoch بعد از فعل؛ نقد مؤدبانه در رستوران."
+    }
    ]
   },
   {
@@ -9806,6 +9860,33 @@
      "*Dagegen Kinder können …",
      "قید ربطی جایگاه صفر ندارد"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Montags hat die Praxis bis abends geöffnet. Freitags schließt sie dagegen schon mittags.",
+     "fa": "مطب دوشنبه‌ها تا عصر باز است. در عوض جمعه‌ها از ظهر می‌بندد.",
+     "note": "dagegen بعد از فعل و فاعل، در وسط جمله."
+    },
+    {
+     "de": "Mein Bruder wohnt in Hamburg. Meine Schwester hingegen lebt noch bei unseren Eltern.",
+     "fa": "برادرم در هامبورگ زندگی می‌کند. اما خواهرم هنوز پیش پدر و مادرمان است.",
+     "note": "hingegen بعد از فاعل در جایگاه اول؛ فعل بعد از آن."
+    },
+    {
+     "de": "Online ist das Ticket günstig. Dagegen kostet es am Schalter fast das Doppelte.",
+     "fa": "بلیت آنلاین ارزان است. در عوض در باجه تقریباً دو برابر قیمت دارد.",
+     "note": "dagegen در جایگاه اول: فعل بلافاصله، بعد فاعل."
+    },
+    {
+     "de": "Ich würde gern mitkommen. Ich habe jedoch morgen früh eine Prüfung.",
+     "fa": "خیلی دوست دارم بیایم. ولی فردا صبح امتحان دارم.",
+     "note": "jedoch بعد از فعل؛ رد کردن مؤدبانه‌ی دعوت."
+    },
+    {
+     "de": "Die Kollegen aus Berlin sind schon da. Das Team aus München jedoch kommt erst morgen.",
+     "fa": "همکاران برلینی رسیده‌اند. اما تیم مونیخ تازه فردا می‌آید.",
+     "note": "jedoch بین فاعل و فعل؛ فعل همچنان جایگاه دوم."
+    }
    ]
   },
   {
@@ -9922,6 +10003,33 @@
      "für das Überleben",
      "حالت مفعولی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich schreibe dir die Adresse auf, damit du sie nicht vergisst.",
+     "fa": "آدرس را برایت می‌نویسم تا فراموشش نکنی.",
+     "note": "damit وقتی فاعل دو جمله فرق دارد؛ فعل در آخر."
+    },
+    {
+     "de": "Um einen Termin zu vereinbaren, rufen Sie bitte vormittags an.",
+     "fa": "برای گرفتن وقت، لطفاً صبح‌ها تماس بگیرید.",
+     "note": "um … zu + مصدر برای بیان هدف."
+    },
+    {
+     "de": "Ich spare jeden Monat etwas, um im Sommer meine Familie zu besuchen.",
+     "fa": "هر ماه کمی پس‌انداز می‌کنم تا تابستان به دیدن خانواده‌ام بروم.",
+     "note": "um … zu، فاعل هر دو بخش یکی است."
+    },
+    {
+     "de": "Sprechen Sie bitte etwas lauter, damit alle Sie verstehen können.",
+     "fa": "لطفاً کمی بلندتر صحبت کنید تا همه بتوانند صدایتان را بفهمند.",
+     "note": "damit + فعل مُدال در آخر جمله."
+    },
+    {
+     "de": "Ich lerne Deutsch, um in Deutschland studieren zu können.",
+     "fa": "آلمانی یاد می‌گیرم تا بتوانم در آلمان تحصیل کنم.",
+     "note": "um … zu با فعل مُدال: studieren zu können."
+    }
    ]
   },
   {
@@ -10017,6 +10125,33 @@
      "zur genauen Prüfung → um genau zu prüfen",
      "صفت ← قید"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Zur Anmeldung brauchen Sie Ihren Pass und den Mietvertrag.",
+     "fa": "برای ثبت محل سکونت به گذرنامه و قرارداد اجاره نیاز دارید.",
+     "note": "zur Anmeldung = um sich anzumelden."
+    },
+    {
+     "de": "Zum Entspannen höre ich abends gern ruhige Musik.",
+     "fa": "برای آرام شدن، شب‌ها موسیقی آرام گوش می‌دهم.",
+     "note": "zum + مصدرِ اسم‌شده = um zu entspannen."
+    },
+    {
+     "de": "Für die Verlängerung meines Visums brauche ich einen Termin.",
+     "fa": "برای تمدید ویزایم به وقت ملاقات نیاز دارم.",
+     "note": "für + اسم = um mein Visum zu verlängern."
+    },
+    {
+     "de": "Zur Vorbereitung auf die Prüfung lerne ich jeden Tag zwei Stunden.",
+     "fa": "برای آمادگی امتحان هر روز دو ساعت درس می‌خوانم.",
+     "note": "zur Vorbereitung = um mich vorzubereiten."
+    },
+    {
+     "de": "Zum Bezahlen gehen Sie bitte zur Kasse vorne links.",
+     "fa": "برای پرداخت لطفاً به صندوق جلو، سمت چپ بروید.",
+     "note": "zum Bezahlen = um zu bezahlen؛ جمله‌ی رایج در فروشگاه."
+    }
    ]
   },
   {
@@ -10139,6 +10274,33 @@
      "finden → erfinden",
      "معنای تازه"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Können Sie mir bitte den Weg zum Bahnhof beschreiben?",
+     "fa": "می‌شود لطفاً راه ایستگاه قطار را برایم توضیح بدهید؟",
+     "note": "be- + schreiben = beschreiben؛ فعل با مفعول مستقیم."
+    },
+    {
+     "de": "Wir müssen das Treffen leider auf nächste Woche verschieben.",
+     "fa": "متأسفانه باید جلسه را به هفته‌ی بعد موکول کنیم.",
+     "note": "ver- + schieben = verschieben، یعنی عقب انداختن."
+    },
+    {
+     "de": "Vielen Dank für Ihre schnelle Antwort und die genaue Erklärung.",
+     "fa": "خیلی ممنون بابت پاسخ سریع و توضیح دقیق‌تان.",
+     "note": "erklären → die Erklärung؛ پسوند -ung فعل را اسم می‌کند."
+    },
+    {
+     "de": "Nach zwei Wochen Urlaub fühle ich mich richtig erholt.",
+     "fa": "بعد از دو هفته مرخصی واقعاً احساس سرحالی می‌کنم.",
+     "note": "er- + holen = sich erholen، یعنی استراحت و تجدید قوا."
+    },
+    {
+     "de": "Bitte beantworten Sie meine Anfrage bis Ende der Woche.",
+     "fa": "لطفاً تا آخر هفته به درخواستم پاسخ بدهید.",
+     "note": "be- + antworten = beantworten؛ بدون حرف اضافه، با Akkusativ."
+    }
    ]
   }
  ],

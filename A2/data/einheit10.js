@@ -633,6 +633,33 @@
      "Sie wird wohl müde sein.",
      "حدس درباره‌ی حال"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich werde Ihnen die Unterlagen morgen schicken.",
+     "fa": "مدارک را فردا برایتان می‌فرستم.",
+     "note": "werde + مصدر در آخر جمله؛ قول در ایمیل کاری"
+    },
+    {
+     "de": "Keine Sorge, das wird schon klappen!",
+     "fa": "نگران نباش، حتماً درست می‌شود!",
+     "note": "wird … klappen: پیش‌بینی برای دلگرمی دادن"
+    },
+    {
+     "de": "Er wird wohl im Stau stehen.",
+     "fa": "احتمالاً در ترافیک گیر کرده است.",
+     "note": "werden + wohl: حدس درباره‌ی الان"
+    },
+    {
+     "de": "Nächstes Jahr werde ich mit dem Studium anfangen.",
+     "fa": "سال آینده دانشگاهم را شروع خواهم کرد.",
+     "note": "برنامه‌ی آینده: werde … anfangen"
+    },
+    {
+     "de": "Wird es heute Nachmittag regnen?",
+     "fa": "امروز بعدازظهر باران خواهد آمد؟",
+     "note": "پرسش: wird اول جمله، مصدر در آخر"
+    }
    ]
   },
   {
@@ -755,6 +782,33 @@
      "Es wird regnen.",
      "آینده، نه مجهول"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Hier wird nicht geraucht.",
+     "fa": "اینجا سیگار کشیده نمی‌شود.",
+     "note": "مجهول بدون فاعل؛ روی تابلوها و در قوانین"
+    },
+    {
+     "de": "Das Paket wird morgen geliefert.",
+     "fa": "بسته فردا تحویل داده می‌شود.",
+     "note": "wird + Partizip II؛ در پیام‌های پست و خرید اینترنتی"
+    },
+    {
+     "de": "Wie wird dieses Wort geschrieben?",
+     "fa": "این کلمه چطور نوشته می‌شود؟",
+     "note": "پرسش مجهول؛ برای پرسیدن املای کلمه"
+    },
+    {
+     "de": "Sie werden gleich aufgerufen.",
+     "fa": "به‌زودی صدایتان می‌کنند.",
+     "note": "werden + aufgerufen؛ در مطب یا اداره"
+    },
+    {
+     "de": "Beim Bürgeramt werden Termine nur online vergeben.",
+     "fa": "در اداره‌ی امور شهروندی نوبت‌ها فقط آنلاین داده می‌شوند.",
+     "note": "فاعل جمع: werden + vergeben"
+    }
    ]
   }
  ],

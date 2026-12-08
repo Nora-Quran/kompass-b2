@@ -3039,6 +3039,33 @@
      "ich war / hatte / wurde",
      "در گفتار هم Präteritum"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Leider konnte ich gestern nicht an der Besprechung teilnehmen.",
+     "fa": "متأسفانه دیروز نتوانستم در جلسه شرکت کنم.",
+     "note": "konnte: Präteritum فعل مُدال können"
+    },
+    {
+     "de": "Ich war drei Jahre als Krankenpfleger in Teheran tätig.",
+     "fa": "من سه سال در تهران به‌عنوان پرستار کار کردم.",
+     "note": "war: Präteritum فعل sein؛ رایج در رزومه و مصاحبه"
+    },
+    {
+     "de": "Wir mussten am Freitag länger bleiben, weil der Drucker kaputt war.",
+     "fa": "جمعه مجبور شدیم بیشتر بمانیم، چون پرینتر خراب بود.",
+     "note": "mussten و war: برای sein و مُدال‌ها در گفتار هم Präteritum"
+    },
+    {
+     "de": "Gestern rief ein Kunde an und fragte nach Ihnen.",
+     "fa": "دیروز مشتری‌ای زنگ زد و سراغ شما را گرفت.",
+     "note": "rief an (بی‌قاعده) و fragte (باقاعده با ‑te)"
+    },
+    {
+     "de": "Ich dachte, die Besprechung beginnt erst um zehn.",
+     "fa": "فکر می‌کردم جلسه تازه ساعت ده شروع می‌شود.",
+     "note": "dachte: Präteritum فعل مختلط denken"
+    }
    ]
   },
   {
@@ -3224,6 +3251,33 @@
      "Als ich kam, war er weg.",
      "جمله‌ی اصلی با فعل شروع می‌شود"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Sobald ich die Unterlagen habe, schicke ich sie Ihnen.",
+     "fa": "به محض اینکه مدارک به دستم برسد، آن‌ها را برایتان می‌فرستم.",
+     "note": "sobald = به محض اینکه؛ فعل در آخر جملهٔ فرعی"
+    },
+    {
+     "de": "Bevor du gehst, schalte bitte den Computer aus.",
+     "fa": "قبل از اینکه بروی، لطفاً کامپیوتر را خاموش کن.",
+     "note": "bevor = قبل از اینکه"
+    },
+    {
+     "de": "Während ich telefoniere, kannst du schon die Präsentation vorbereiten.",
+     "fa": "وقتی من دارم تلفن صحبت می‌کنم، تو می‌توانی ارائه را آماده کنی.",
+     "note": "während: دو کار هم‌زمان"
+    },
+    {
+     "de": "Nachdem ich die Probezeit bestanden hatte, bekam ich einen festen Vertrag.",
+     "fa": "بعد از اینکه دورهٔ آزمایشی را با موفقیت گذراندم، قرارداد دائمی گرفتم.",
+     "note": "nachdem + Plusquamperfekt (bestanden hatte) برای کار زودتر"
+    },
+    {
+     "de": "Seit ich in Teilzeit arbeite, habe ich mehr Zeit für meine Kinder.",
+     "fa": "از وقتی پاره‌وقت کار می‌کنم، برای بچه‌هایم وقت بیشتری دارم.",
+     "note": "seit = از وقتی که؛ برای چیزی که هنوز ادامه دارد"
+    }
    ]
   }
  ],

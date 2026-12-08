@@ -681,6 +681,33 @@
      "Du musst nicht kommen.",
      "لازم نیست"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich muss heute länger arbeiten.",
+     "fa": "امروز باید بیشتر کار کنم.",
+     "note": "müssen + مصدر در آخر جمله"
+    },
+    {
+     "de": "Darf ich das Fenster aufmachen?",
+     "fa": "اجازه هست پنجره را باز کنم؟",
+     "note": "darf ich…؟ برای اجازه گرفتن"
+    },
+    {
+     "de": "Sie dürfen hier nicht parken.",
+     "fa": "این‌جا اجازه‌ی پارک ندارید.",
+     "note": "nicht dürfen یعنی ممنوع بودن"
+    },
+    {
+     "de": "Soll ich dich abholen?",
+     "fa": "بیایم دنبالت؟",
+     "note": "soll ich…؟ برای پیشنهاد کمک"
+    },
+    {
+     "de": "Sie müssen dieses Formular ausfüllen.",
+     "fa": "باید این فرم را پر کنید.",
+     "note": "müssen + مصدر فعل جداشدنی در آخر؛ در اداره"
+    }
    ]
   },
   {
@@ -800,6 +827,33 @@
      "Mir tun die Augen weh.",
      "فعل با عضو بدن مطابقت دارد"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Mir tut der Rücken weh.",
+     "fa": "کمرم درد می‌کند.",
+     "note": "mir + wehtun برای گفتن درد به پزشک"
+    },
+    {
+     "de": "Kann ich Ihnen helfen?",
+     "fa": "می‌توانم کمک‌تان کنم؟",
+     "note": "helfen + Dativ: Ihnen؛ جمله‌ی رایج فروشنده"
+    },
+    {
+     "de": "Die Jacke gefällt mir.",
+     "fa": "از این کاپشن خوشم می‌آید.",
+     "note": "gefallen + Dativ: mir"
+    },
+    {
+     "de": "Ich gebe dir morgen das Geld.",
+     "fa": "فردا پول را بهت می‌دهم.",
+     "note": "dir یعنی به تو (Dativ)"
+    },
+    {
+     "de": "Ihm geht es schon besser.",
+     "fa": "حالش بهتر شده است.",
+     "note": "ihm (Dativ er) + geht es؛ برای خبر دادن حال کسی"
+    }
    ]
   }
  ],

@@ -4629,6 +4629,33 @@
      "…, weil ich mich informiere.",
      "جمله‌ی پیرو؛ فعل آخر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich bin krank. Deshalb kann ich heute nicht zur Arbeit kommen.",
+     "fa": "مریضم. برای همین امروز نمی‌توانم سر کار بیایم.",
+     "note": "بعد از deshalb فعل صرف‌شده فوراً می‌آید (Inversion)"
+    },
+    {
+     "de": "Ich war müde, trotzdem habe ich die E-Mail noch beantwortet.",
+     "fa": "خسته بودم، با این حال ایمیل را جواب دادم.",
+     "note": "trotzdem = با این حال؛ فعل در جایگاه دوم"
+    },
+    {
+     "de": "Beeil dich, sonst verpassen wir den Bus!",
+     "fa": "عجله کن، وگرنه به اتوبوس نمی‌رسیم!",
+     "note": "sonst = وگرنه؛ برای هشدار دادن"
+    },
+    {
+     "de": "Die Wohnung ist hell. Außerdem liegt sie nah am Bahnhof.",
+     "fa": "آپارتمان روشن است. به‌علاوه نزدیک ایستگاه قطار است.",
+     "note": "außerdem: افزودن دلیل دیگر؛ فعل بلافاصله بعد از آن"
+    },
+    {
+     "de": "Ich kaufe noch schnell Brot, dann komme ich zu dir.",
+     "fa": "اول سریع نان می‌خرم، بعد پیش تو می‌آیم.",
+     "note": "dann در اول بخش دوم → فعل komme بلافاصله بعد از آن"
+    }
    ]
   },
   {
@@ -4822,6 +4849,33 @@
      "Er antwortete lächelnd. Die Tür ist geschlossen.",
      "بدون پسوند"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Bitte steigen Sie nicht in den abfahrenden Zug ein!",
+     "fa": "لطفاً سوار قطاری که در حال حرکت است نشوید!",
+     "note": "Partizip I (abfahrend) + پایانهٔ صفت: کار در حال انجام"
+    },
+    {
+     "de": "Schicken Sie uns das ausgefüllte Formular bitte per E-Mail zurück.",
+     "fa": "لطفاً فرم پرشده را با ایمیل برای ما برگردانید.",
+     "note": "Partizip II به‌عنوان صفت: das ausgefüllte Formular"
+    },
+    {
+     "de": "Im beigefügten Dokument finden Sie alle Informationen.",
+     "fa": "همهٔ اطلاعات را در فایل پیوست پیدا می‌کنید.",
+     "note": "beigefügt: عبارت رایج در ایمیل‌های رسمی"
+    },
+    {
+     "de": "Für die kommende Woche ist schönes Wetter angesagt.",
+     "fa": "برای هفتهٔ آینده هوای خوب پیش‌بینی شده است.",
+     "note": "kommend (Partizip I) = آینده، پیش رو"
+    },
+    {
+     "de": "Ich habe mein gestohlenes Fahrrad zurückbekommen!",
+     "fa": "دوچرخهٔ دزدیده‌شده‌ام را پس گرفتم!",
+     "note": "Partizip II (gestohlen) مثل صفت پایانه می‌گیرد"
+    }
    ]
   }
  ],

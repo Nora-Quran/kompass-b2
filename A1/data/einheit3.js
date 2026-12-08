@@ -853,6 +853,33 @@
      "Teller, Äpfel",
      "بدون پسوند (گاهی فقط اوملاوت)"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ein Kaffee, bitte!",
+     "fa": "یک قهوه، لطفاً!",
+     "note": "حرف تعریف نامعین ein؛ برای سفارش در کافه"
+    },
+    {
+     "de": "Was kostet die Pizza?",
+     "fa": "پیتزا چند است؟",
+     "note": "die برای اسم مؤنث مشخص"
+    },
+    {
+     "de": "Zwei Äpfel und drei Bananen, bitte.",
+     "fa": "دو سیب و سه موز، لطفاً.",
+     "note": "جمع: Apfel به Äpfel و Banane به Bananen"
+    },
+    {
+     "de": "Die Tomaten sind heute billig.",
+     "fa": "گوجه‌ها امروز ارزان‌اند.",
+     "note": "حرف تعریف جمع همیشه die است"
+    },
+    {
+     "de": "Der Supermarkt ist sonntags geschlossen.",
+     "fa": "سوپرمارکت یکشنبه‌ها بسته است.",
+     "note": "der برای اسم مذکر Supermarkt"
+    }
    ]
   },
   {
@@ -1005,6 +1032,33 @@
      "Ich möchte Fisch essen.",
      "مصدر در آخر جمله"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich möchte einen Termin machen.",
+     "fa": "می‌خواهم وقت بگیرم.",
+     "note": "möchten + مصدر در آخر؛ einen در Akkusativ مذکر"
+    },
+    {
+     "de": "Ich habe keinen Hunger.",
+     "fa": "گرسنه نیستم.",
+     "note": "keinen: منفیِ einen در حالت مفعولی مذکر"
+    },
+    {
+     "de": "Möchten Sie einen Kaffee?",
+     "fa": "قهوه میل دارید؟",
+     "note": "möchten برای تعارف مؤدبانه + Akkusativ"
+    },
+    {
+     "de": "Ich suche den Bahnhof.",
+     "fa": "دنبال ایستگاه قطار می‌گردم.",
+     "note": "den: حرف تعریف معین مذکر در Akkusativ"
+    },
+    {
+     "de": "Ich brauche einen Stift.",
+     "fa": "یک خودکار لازم دارم.",
+     "note": "brauchen + Akkusativ: einen Stift"
+    }
    ]
   }
  ],

@@ -714,6 +714,33 @@
      "Weil es regnet, bleibe ich hier.",
      "فعل جمله‌ی اصلی بلافاصله بعد از ویرگول"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich komme später, weil mein Bus Verspätung hat.",
+     "fa": "دیرتر می‌آیم، چون اتوبوسم تأخیر دارد.",
+     "note": "بعد از weil فعل صرف‌شده در آخر جمله"
+    },
+    {
+     "de": "Ich kann morgen nicht arbeiten, weil ich krank bin.",
+     "fa": "فردا نمی‌توانم سر کار بیایم، چون مریضم.",
+     "note": "weil … bin؛ برای خبر دادن بیماری به محل کار"
+    },
+    {
+     "de": "Ich glaube, dass du recht hast.",
+     "fa": "فکر می‌کنم حق با توست.",
+     "note": "dass بعد از glauben؛ فعل hast در آخر"
+    },
+    {
+     "de": "Vergessen Sie nicht, dass die Praxis mittwochs geschlossen ist.",
+     "fa": "فراموش نکنید که مطب چهارشنبه‌ها تعطیل است.",
+     "note": "dass … ist؛ برای یادآوری"
+    },
+    {
+     "de": "Schön, dass Sie da sind!",
+     "fa": "خوشحالم که تشریف آوردید!",
+     "note": "جمله‌ی رایج خوشامدگویی با dass"
+    }
    ]
   },
   {
@@ -830,6 +857,33 @@
      "…, weil ich krank bin.",
      "فعل در آخر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich bin müde, trotzdem gehe ich zum Sport.",
+     "fa": "خسته‌ام، با این حال به ورزش می‌روم.",
+     "note": "trotzdem + فعل در جایگاه دوم"
+    },
+    {
+     "de": "Der Laden ist zu, deshalb kaufe ich morgen ein.",
+     "fa": "مغازه بسته است، برای همین فردا خرید می‌کنم.",
+     "note": "deshalb + بلافاصله فعل صرف‌شده"
+    },
+    {
+     "de": "Ich rufe Sie morgen an, denn heute bin ich unterwegs.",
+     "fa": "فردا به شما زنگ می‌زنم، چون امروز بیرونم.",
+     "note": "بعد از denn ترتیب عادی جمله"
+    },
+    {
+     "de": "Wir haben wenig Zeit, deshalb fangen wir gleich an.",
+     "fa": "وقت کمی داریم، برای همین همین الان شروع می‌کنیم.",
+     "note": "deshalb در جلسه‌ی کاری؛ فعل بعد از deshalb"
+    },
+    {
+     "de": "Das Wetter war schlecht. Trotzdem hatten wir viel Spaß.",
+     "fa": "هوا بد بود. با این حال خیلی خوش گذشت.",
+     "note": "Trotzdem اول جمله، بعد فعل hatten"
+    }
    ]
   }
  ],

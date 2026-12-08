@@ -662,6 +662,33 @@
      "Ich will ins Kino gehen.",
      "مصدر در آخر جمله"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Können Sie das bitte wiederholen?",
+     "fa": "می‌شود لطفاً تکرار کنید؟",
+     "note": "können + مصدر در آخر؛ درخواست مؤدبانه"
+    },
+    {
+     "de": "Kannst du mir kurz helfen?",
+     "fa": "می‌توانی یک لحظه کمکم کنی؟",
+     "note": "kannst du…؟ برای خواهش از دوست"
+    },
+    {
+     "de": "Ich will mehr Sport machen.",
+     "fa": "می‌خواهم بیشتر ورزش کنم.",
+     "note": "wollen + مصدر در آخر؛ برای تصمیم و برنامه"
+    },
+    {
+     "de": "Magst du Fisch?",
+     "fa": "ماهی دوست داری؟",
+     "note": "mögen معمولاً با اسم می‌آید، بدون مصدر"
+    },
+    {
+     "de": "Ich mag keine Horrorfilme.",
+     "fa": "از فیلم ترسناک خوشم نمی‌آید.",
+     "note": "ich mag + kein برای منفی کردن اسم"
+    }
    ]
   },
   {
@@ -784,6 +811,33 @@
      "mein Lieblingsfilm",
      "… موردعلاقه"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich trinke lieber Tee.",
+     "fa": "من چای را ترجیح می‌دهم.",
+     "note": "lieber یعنی ترجیحاً؛ شکل تفضیلی gern"
+    },
+    {
+     "de": "Was machst du gern in der Freizeit?",
+     "fa": "در وقت آزاد چه کاری دوست داری؟",
+     "note": "gern بعد از فعل؛ برای آشنایی با کسی"
+    },
+    {
+     "de": "Am liebsten koche ich persisch.",
+     "fa": "از همه بیشتر دوست دارم غذای ایرانی بپزم.",
+     "note": "am liebsten اول جمله، فعل در جایگاه دوم"
+    },
+    {
+     "de": "Ich arbeite gern im Team.",
+     "fa": "دوست دارم گروهی کار کنم.",
+     "note": "gern بعد از فعل؛ در مصاحبه‌ی کاری"
+    },
+    {
+     "de": "Sitzen Sie lieber am Fenster?",
+     "fa": "ترجیح می‌دهید کنار پنجره بنشینید؟",
+     "note": "lieber برای پرسیدن ترجیح؛ در رستوران یا قطار"
+    }
    ]
   }
  ],

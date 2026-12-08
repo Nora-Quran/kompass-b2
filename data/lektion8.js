@@ -5585,6 +5585,33 @@
      "Er muss krank gewesen sein.",
      "حدس درباره‌ی گذشته"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Tobias geht nicht ans Telefon, er dürfte noch im Meeting sein.",
+     "fa": "توبیاس تلفن را جواب نمی‌دهد، احتمالاً هنوز در جلسه است.",
+     "note": "dürfte = احتمالاً؛ حدس نسبتاً مطمئن"
+    },
+    {
+     "de": "Das kann nicht stimmen, ich habe die Rechnung doch schon bezahlt.",
+     "fa": "این نمی‌تواند درست باشد، من که صورت‌حساب را پرداخت کرده‌ام.",
+     "note": "kann nicht = امکان ندارد"
+    },
+    {
+     "de": "Anna ist noch nicht da, sie muss den Bus verpasst haben.",
+     "fa": "آنا هنوز نیامده، حتماً اتوبوس را از دست داده.",
+     "note": "muss + Partizip II + haben: حدس قوی دربارهٔ گذشته"
+    },
+    {
+     "de": "Sie könnten recht haben, vielleicht war das nur ein Missverständnis.",
+     "fa": "شاید حق با شما باشد، شاید فقط یک سوءتفاهم بوده.",
+     "note": "könnte = ممکن است؛ حدس ضعیف"
+    },
+    {
+     "de": "Das Paket müsste eigentlich morgen ankommen.",
+     "fa": "بسته قاعدتاً باید فردا برسد.",
+     "note": "müsste = طبق انتظار، با اطمینان نسبتاً زیاد"
+    }
    ]
   },
   {
@@ -5672,6 +5699,33 @@
      "durch tägliches Training",
      "اسم، نه جمله"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Du kannst Geld sparen, indem du dein Abo rechtzeitig kündigst.",
+     "fa": "می‌توانی با لغو به‌موقع اشتراکت پول پس‌انداز کنی.",
+     "note": "indem = با این کار که؛ فعل در آخر"
+    },
+    {
+     "de": "Ich habe Deutsch gelernt, indem ich jeden Tag Podcasts gehört habe.",
+     "fa": "من با گوش دادن هر روزه به پادکست آلمانی یاد گرفتم.",
+     "note": "indem جواب سؤال «چطور؟» است"
+    },
+    {
+     "de": "Sie können den Termin ändern, indem Sie online auf Verschieben klicken.",
+     "fa": "می‌توانید با کلیک روی «جابه‌جایی» در سایت، وقتتان را تغییر دهید.",
+     "note": "indem + فاعل + ... + فعل در آخر"
+    },
+    {
+     "de": "Dadurch, dass der Zug ausgefallen ist, habe ich das Meeting verpasst.",
+     "fa": "به خاطر لغو شدن قطار، جلسه را از دست دادم.",
+     "note": "dadurch, dass در اول جمله؛ بعد فعل جملهٔ اصلی"
+    },
+    {
+     "de": "Man schläft dadurch besser, dass man abends aufs Handy verzichtet.",
+     "fa": "آدم با کنار گذاشتن گوشی در شب بهتر می‌خوابد.",
+     "note": "dadurch در جملهٔ اصلی، dass در جملهٔ فرعی"
+    }
    ]
   },
   {
@@ -5751,6 +5805,33 @@
      "Das ist zwar richtig, aber …",
      "هم‌معنا"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Wohnung mag klein sein, aber die Lage ist perfekt.",
+     "fa": "خانه شاید کوچک باشد، اما موقعیتش عالی است.",
+     "note": "mag + Infinitiv = قبول دارم که...، اما"
+    },
+    {
+     "de": "Du magst recht haben, aber ich sehe das trotzdem anders.",
+     "fa": "شاید حق با تو باشد، اما من باز هم جور دیگری فکر می‌کنم.",
+     "note": "پذیرفتن حرف طرف مقابل و بیان نظر خود"
+    },
+    {
+     "de": "Das Angebot mag günstig klingen, aber lesen Sie das Kleingedruckte.",
+     "fa": "این پیشنهاد شاید ارزان به نظر برسد، اما متن ریز قرارداد را بخوانید.",
+     "note": "mag ... aber برای هشدار مؤدبانه"
+    },
+    {
+     "de": "Der Film mag spannend gewesen sein, aber ich bin trotzdem eingeschlafen.",
+     "fa": "فیلم شاید هیجان‌انگیز بوده، اما من با این حال خوابم برد.",
+     "note": "mag + Partizip II + gewesen sein برای گذشته"
+    },
+    {
+     "de": "Sie mögen das anders gewohnt sein, aber hier gelten andere Regeln.",
+     "fa": "شاید شما به روش دیگری عادت داشته باشید، اما این‌جا قوانین دیگری حاکم است.",
+     "note": "صرف mögen برای Sie: Sie mögen ... sein"
+    }
    ]
   }
  ],

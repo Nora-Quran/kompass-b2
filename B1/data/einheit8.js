@@ -4251,6 +4251,33 @@
      "Wessen Ausweis ist das?",
      "مال چه کسی؟"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Trotz der langen Wartezeit war die Beamtin sehr freundlich.",
+     "fa": "با وجود انتظار طولانی، کارمند اداره خیلی مهربان بود.",
+     "note": "trotz + Genitiv = با وجودِ"
+    },
+    {
+     "de": "Die Kosten werden innerhalb eines Monats zurückerstattet.",
+     "fa": "هزینه‌ها ظرف یک ماه پس داده می‌شوند.",
+     "note": "innerhalb + Genitiv = ظرفِ (مدت زمان)"
+    },
+    {
+     "de": "Wegen eines Feiertags ist das Bürgeramt am Montag geschlossen.",
+     "fa": "به‌خاطر یک روز تعطیل رسمی، اداره روز دوشنبه بسته است.",
+     "note": "wegen + Genitiv: eines Feiertags"
+    },
+    {
+     "de": "Statt eines Gutscheins möchte ich lieber mein Geld zurück.",
+     "fa": "به جای کارت هدیه، ترجیح می‌دهم پولم را پس بگیرم.",
+     "note": "statt + Genitiv؛ جملهٔ رایج هنگام پس دادن جنس"
+    },
+    {
+     "de": "Bitte tragen Sie hier den Namen Ihres Arbeitgebers ein.",
+     "fa": "لطفاً اینجا نام کارفرمایتان را بنویسید.",
+     "note": "Genitiv برای مالکیت: Ihres Arbeitgebers با ‑s"
+    }
    ]
   },
   {
@@ -4476,6 +4503,33 @@
      "der Preis des Käses",
      "شیء است، صرف معمولی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Könnten Sie bitte Ihren Namen buchstabieren?",
+     "fa": "ممکن است لطفاً نامتان را هجی کنید؟",
+     "note": "der Name → Ihren Namen (Akkusativ با ‑n)"
+    },
+    {
+     "de": "Haben Sie schon mit unserem Praktikanten gesprochen?",
+     "fa": "با کارآموز ما صحبت کرده‌اید؟",
+     "note": "der Praktikant → dem Praktikanten (Dativ)"
+    },
+    {
+     "de": "Bitte fragen Sie den Herrn am Schalter drei.",
+     "fa": "لطفاً از آقای پشت باجهٔ سه بپرسید.",
+     "note": "der Herr → den Herrn (فقط ‑n)"
+    },
+    {
+     "de": "Ich habe meinem Kollegen Geld für das Geschenk gegeben.",
+     "fa": "به همکارم برای هدیه پول دادم.",
+     "note": "der Kollege → meinem Kollegen (Dativ)"
+    },
+    {
+     "de": "Ich habe den Automaten benutzt, aber er hat mein Geld nicht zurückgegeben.",
+     "fa": "از دستگاه خودکار استفاده کردم، اما پولم را پس نداد.",
+     "note": "der Automat → den Automaten (Akkusativ)"
+    }
    ]
   }
  ],

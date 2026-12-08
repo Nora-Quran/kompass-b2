@@ -722,6 +722,33 @@
      "zwischen die Häuser",
      "جمع بدون تغییر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich bin gerade im Supermarkt.",
+     "fa": "الان سوپرمارکتم.",
+     "note": "Wo? → in + dem = im (داتیو)"
+    },
+    {
+     "de": "Kommst du heute Abend mit ins Kino?",
+     "fa": "امشب با ما سینما می‌آیی؟",
+     "note": "Wohin? → in + das = ins (آکوزاتیو)"
+    },
+    {
+     "de": "Der Schlüssel liegt unter der Fußmatte.",
+     "fa": "کلید زیر پادری است.",
+     "note": "Wo? → unter + داتیو (der Fußmatte)"
+    },
+    {
+     "de": "Bitte stellen Sie sich hinter die Linie.",
+     "fa": "لطفاً پشت خط بایستید.",
+     "note": "Wohin? → hinter + آکوزاتیو؛ در بانک یا داروخانه"
+    },
+    {
+     "de": "Wir treffen uns vor dem Bahnhof.",
+     "fa": "جلوی ایستگاه قطار همدیگر را می‌بینیم.",
+     "note": "Wo? → vor + داتیو (dem Bahnhof)"
+    }
    ]
   },
   {
@@ -856,6 +883,33 @@
      "Das Bild hängt an der Wand.",
      "آویزان بودن"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wohin kann ich meinen Koffer stellen?",
+     "fa": "چمدانم را کجا بگذارم؟",
+     "note": "stellen: گذاشتن ایستاده، با Wohin و آکوزاتیو"
+    },
+    {
+     "de": "Dein Handy liegt auf dem Küchentisch.",
+     "fa": "گوشی‌ات روی میز آشپزخانه است.",
+     "note": "liegen: حالت، با Wo و داتیو"
+    },
+    {
+     "de": "Setzen Sie sich bitte, der Arzt kommt gleich.",
+     "fa": "لطفاً بنشینید، دکتر الان می‌آید.",
+     "note": "sich setzen: عمل نشستن؛ در مطب و اداره"
+    },
+    {
+     "de": "Ich hänge deine Jacke an die Garderobe.",
+     "fa": "کاپشنت را به جالباسی آویزان می‌کنم.",
+     "note": "hängen + an + آکوزاتیو: عمل آویزان کردن"
+    },
+    {
+     "de": "Wir sitzen schon im Restaurant, wo bist du?",
+     "fa": "ما توی رستوران نشسته‌ایم، کجایی؟",
+     "note": "sitzen: حالت، با in + داتیو"
+    }
    ]
   }
  ],

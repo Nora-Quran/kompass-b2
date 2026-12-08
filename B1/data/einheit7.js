@@ -3818,6 +3818,33 @@
      "Hier wird nicht geraucht.",
      "جمله‌ی مجهول بدون فاعل"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ihr Koffer wird direkt nach Frankfurt weitergeleitet.",
+     "fa": "چمدان شما مستقیم به فرانکفورت فرستاده می‌شود.",
+     "note": "werden + Partizip II: Passiv Präsens"
+    },
+    {
+     "de": "Der Flug wurde wegen des Wetters gestrichen.",
+     "fa": "پرواز به‌خاطر وضع هوا لغو شد.",
+     "note": "wurde + Partizip II: Passiv Präteritum"
+    },
+    {
+     "de": "Mein Fahrrad ist vor dem Bahnhof gestohlen worden.",
+     "fa": "دوچرخه‌ام جلوی ایستگاه قطار دزدیده شده است.",
+     "note": "Passiv Perfekt: ist + Partizip II + worden"
+    },
+    {
+     "de": "Das Ticket muss vor der Fahrt entwertet werden.",
+     "fa": "بلیت باید قبل از سفر باطل شود.",
+     "note": "فعل مُدال + Partizip II + werden در آخر جمله"
+    },
+    {
+     "de": "Die Brücke wird zurzeit von der Stadt saniert, nehmen Sie bitte die Umleitung.",
+     "fa": "پل در حال حاضر توسط شهرداری تعمیر می‌شود، لطفاً از مسیر انحرافی بروید.",
+     "note": "von + Dativ: انجام‌دهندهٔ کار در جملهٔ مجهول"
+    }
    ]
   },
   {
@@ -4017,6 +4044,33 @@
      "Bald kommt der Zug.",
      "به‌زودی / بعداً / به‌زودی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich werde dich vom Bahnhof abholen.",
+     "fa": "از ایستگاه دنبالت می‌آیم.",
+     "note": "werden + Infinitiv در آخر: قول و برنامه"
+    },
+    {
+     "de": "Anna ist noch nicht da, sie wird wohl im Stau stehen.",
+     "fa": "آنا هنوز نیامده، احتمالاً در ترافیک گیر کرده است.",
+     "note": "Futur + wohl: حدس زدن دربارهٔ حال"
+    },
+    {
+     "de": "Morgen wird es im Norden stark regnen.",
+     "fa": "فردا در شمال باران شدیدی خواهد بارید.",
+     "note": "Futur I برای پیش‌بینی، مثلاً پیش‌بینی هوا"
+    },
+    {
+     "de": "Ich werde mir nächsten Monat endlich ein Auto kaufen.",
+     "fa": "ماه بعد بالاخره برای خودم یک ماشین می‌خرم.",
+     "note": "Futur I برای تصمیم؛ Infinitiv در آخر جمله"
+    },
+    {
+     "de": "Keine Sorge, wir werden den Anschlusszug bestimmt noch erreichen.",
+     "fa": "نگران نباش، حتماً به قطار بعدی‌مان می‌رسیم.",
+     "note": "Futur + bestimmt: اطمینان دادن به کسی"
+    }
    ]
   }
  ],

@@ -636,6 +636,33 @@
      "Das wäre schön.",
      "خوب می‌شد / کاش"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Könnten Sie mir bitte kurz helfen?",
+     "fa": "ممکن است لطفاً یک لحظه کمکم کنید؟",
+     "note": "könnten: مؤدبانه‌تر از können"
+    },
+    {
+     "de": "Ich hätte gern einen Termin für nächste Woche.",
+     "fa": "یک نوبت برای هفته‌ی آینده می‌خواستم.",
+     "note": "hätte gern: درخواست مؤدبانه به جای ich will"
+    },
+    {
+     "de": "Wäre es möglich, den Termin zu verschieben?",
+     "fa": "امکانش هست نوبت را عقب بیندازیم؟",
+     "note": "Wäre es möglich: درخواست خیلی مؤدبانه"
+    },
+    {
+     "de": "Würdest du mich vom Bahnhof abholen?",
+     "fa": "می‌شود از ایستگاه قطار دنبالم بیایی؟",
+     "note": "würdest + مصدر در آخر؛ خواهش از دوست"
+    },
+    {
+     "de": "Ich würde gern mit Frau Weber sprechen.",
+     "fa": "می‌خواستم با خانم وبر صحبت کنم.",
+     "note": "würde gern: شروع مؤدبانه‌ی تماس تلفنی"
+    }
    ]
   },
   {
@@ -743,6 +770,33 @@
      "bis 18 Uhr, bis zum Abend",
      "تا"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich lerne seit zwei Jahren Deutsch.",
+     "fa": "دو سال است که آلمانی یاد می‌گیرم.",
+     "note": "seit + داتیو؛ فعل در زمان حال"
+    },
+    {
+     "de": "Die Praxis ist ab Montag wieder geöffnet.",
+     "fa": "مطب از دوشنبه دوباره باز است.",
+     "note": "ab: شروع از زمانی در آینده"
+    },
+    {
+     "de": "Bitte schicken Sie mir die Unterlagen bis Freitag.",
+     "fa": "لطفاً مدارک را تا جمعه برایم بفرستید.",
+     "note": "bis: مهلت و پایان زمان"
+    },
+    {
+     "de": "Wir fahren für eine Woche nach Italien.",
+     "fa": "برای یک هفته به ایتالیا می‌رویم.",
+     "note": "für: مدت زمان برنامه‌ریزی‌شده"
+    },
+    {
+     "de": "Kommst du vor oder nach der Arbeit vorbei?",
+     "fa": "قبل از کار سر می‌زنی یا بعد از کار؟",
+     "note": "vor و nach + داتیو (der Arbeit)"
+    }
    ]
   }
  ],

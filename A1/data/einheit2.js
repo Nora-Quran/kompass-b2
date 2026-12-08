@@ -870,6 +870,33 @@
      "Ich liebe meinen Sohn.",
      "فقط مذکر ‎-en می‌گیرد"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das ist mein Mann.",
+     "fa": "این شوهرم است.",
+     "note": "mein برای اسم مذکر؛ برای معرفی خانواده"
+    },
+    {
+     "de": "Wie ist Ihr Name, bitte?",
+     "fa": "اسم‌تان چیست، لطفاً؟",
+     "note": "Ihr با I بزرگ یعنی مالِ شما (رسمی)"
+    },
+    {
+     "de": "Ist das dein Handy?",
+     "fa": "این گوشی توست؟",
+     "note": "dein برای اسم خنثی (das Handy)"
+    },
+    {
+     "de": "Unsere Tochter geht schon zur Schule.",
+     "fa": "دخترمان دیگر به مدرسه می‌رود.",
+     "note": "unser + پایانه‌ی -e برای اسم مؤنث"
+    },
+    {
+     "de": "Ist das euer Auto?",
+     "fa": "این ماشین شماست؟",
+     "note": "euer یعنی مالِ شما (جمع خودمانی)"
+    }
    ]
   },
   {
@@ -1016,6 +1043,33 @@
      "Sie lädt uns ein.",
      "دعوت کردن"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Hast du heute Abend Zeit?",
+     "fa": "امشب وقت داری؟",
+     "note": "haben برای du می‌شود hast"
+    },
+    {
+     "de": "Sprichst du Persisch?",
+     "fa": "فارسی حرف می‌زنی؟",
+     "note": "sprechen برای du: تغییر e به i (sprichst)"
+    },
+    {
+     "de": "Mein Sohn liest jeden Abend.",
+     "fa": "پسرم هر شب کتاب می‌خواند.",
+     "note": "lesen برای er: تغییر e به ie (liest)"
+    },
+    {
+     "de": "Fährt der Bus zum Bahnhof?",
+     "fa": "این اتوبوس به ایستگاه قطار می‌رود؟",
+     "note": "fahren برای er/sie/es: تغییر a به ä (fährt)"
+    },
+    {
+     "de": "Was isst du zum Frühstück?",
+     "fa": "صبحانه چه می‌خوری؟",
+     "note": "essen برای du: تغییر e به i (isst)"
+    }
    ]
   }
  ],

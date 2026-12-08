@@ -4654,6 +4654,33 @@
      "Weil ich krank bin, bleibe ich …",
      "فعل، فعل (با ویرگول)"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich komme heute später, weil mein Zug Verspätung hat.",
+     "fa": "من امروز دیرتر می‌آیم، چون قطارم تأخیر دارد.",
+     "note": "weil: فعل صرف‌شده به آخر جمله می‌رود"
+    },
+    {
+     "de": "Obwohl ich müde bin, komme ich heute Abend mit.",
+     "fa": "با اینکه خسته‌ام، امشب همراهتان می‌آیم.",
+     "note": "بعد از جملهٔ obwohl، جملهٔ اصلی با فعل شروع می‌شود"
+    },
+    {
+     "de": "Ich hoffe, dass es Ihnen bald besser geht.",
+     "fa": "امیدوارم که حالتان زود بهتر شود.",
+     "note": "dass بعد از hoffen؛ جملهٔ رایج در ایمیل و پیام"
+    },
+    {
+     "de": "Ruf mich bitte an, wenn du zu Hause bist.",
+     "fa": "لطفاً وقتی خانه رسیدی، به من زنگ بزن.",
+     "note": "wenn برای زمان یا شرط؛ فعل bist در آخر"
+    },
+    {
+     "de": "Es tut mir leid, dass ich mich so lange nicht gemeldet habe.",
+     "fa": "ببخشید که این‌قدر طولانی از خودم خبری ندادم.",
+     "note": "در جملهٔ dass، فعل کمکی habe در آخر می‌آید"
+    }
    ]
   },
   {
@@ -4911,6 +4938,33 @@
      "Ich warte auf ihn.",
      "auf ihn، mit ihr"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich freue mich schon auf das Wochenende.",
+     "fa": "از حالا برای آخر هفته لحظه‌شماری می‌کنم.",
+     "note": "sich freuen auf + Akkusativ: شوق برای چیزی در آینده"
+    },
+    {
+     "de": "Kannst du dich bitte um die Getränke kümmern?",
+     "fa": "می‌شود لطفاً تو ترتیب نوشیدنی‌ها را بدهی؟",
+     "note": "sich kümmern um + Akkusativ: مسئولیت چیزی را گرفتن"
+    },
+    {
+     "de": "Ich interessiere mich sehr für diese Stelle.",
+     "fa": "من به این موقعیت شغلی خیلی علاقه دارم.",
+     "note": "sich interessieren für؛ جملهٔ رایج در نامهٔ درخواست کار"
+    },
+    {
+     "de": "Worüber ärgerst du dich so? – Über den Lärm im Treppenhaus.",
+     "fa": "از چه این‌قدر عصبانی هستی؟ – از سروصدای راه‌پله.",
+     "note": "پرسش با wo(r) + حرف اضافه برای چیزها و موضوع‌ها"
+    },
+    {
+     "de": "Vergiss das Treffen nicht! – Keine Sorge, ich denke daran.",
+     "fa": "قرار را فراموش نکن! – نگران نباش، حواسم هست.",
+     "note": "denken an → daran: به جای چیزی که قبلاً گفته شد"
+    }
    ]
   }
  ],

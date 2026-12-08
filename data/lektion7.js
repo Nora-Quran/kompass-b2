@@ -5412,6 +5412,33 @@
      "Soll ich helfen? / Du solltest …",
      "دستور یا توصیه"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das neue Restaurant am Markt soll richtig gut sein.",
+     "fa": "می‌گویند رستوران جدید کنار میدان واقعاً خوب است.",
+     "note": "sollen = می‌گویند؛ گوینده خودش مطمئن نیست"
+    },
+    {
+     "de": "Morgen soll es den ganzen Tag regnen.",
+     "fa": "می‌گویند فردا تمام روز باران می‌بارد.",
+     "note": "نقل پیش‌بینی هوا با sollen"
+    },
+    {
+     "de": "Unser Chef soll nächstes Jahr in Rente gehen.",
+     "fa": "می‌گویند رئیسمان سال بعد بازنشسته می‌شود.",
+     "note": "خبر شنیده‌شده، بدون تأیید"
+    },
+    {
+     "de": "Der Täter soll mit einem roten Auto geflohen sein.",
+     "fa": "گفته می‌شود مجرم با یک ماشین قرمز فرار کرده است.",
+     "note": "sollen + Partizip II + sein برای گذشته"
+    },
+    {
+     "de": "Sie sollen die Prüfung mit Bestnote bestanden haben, herzlichen Glückwunsch!",
+     "fa": "شنیده‌ام امتحان را با بهترین نمره قبول شده‌اید، تبریک می‌گویم!",
+     "note": "sollen + Partizip II + haben: شنیده‌ام که..."
+    }
    ]
   },
   {
@@ -5515,6 +5542,33 @@
      "Er sagt, ich solle warten.",
      "دستور"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Der Techniker sagt, er komme morgen zwischen acht und zwölf Uhr.",
+     "fa": "تکنسین می‌گوید فردا بین ساعت هشت تا دوازده می‌آید.",
+     "note": "Konjunktiv I: er komme"
+    },
+    {
+     "de": "Meine Chefin hat gefragt, ob ich heute länger bleiben könne.",
+     "fa": "رئیسم پرسید آیا می‌توانم امروز بیشتر بمانم.",
+     "note": "سؤال غیرمستقیم با ob و Konjunktiv I: könne"
+    },
+    {
+     "de": "Im Radio hieß es, die Autobahn sei wegen eines Unfalls gesperrt.",
+     "fa": "رادیو گفت اتوبان به خاطر تصادف بسته است.",
+     "note": "sein در Konjunktiv I: sei"
+    },
+    {
+     "de": "Die Vermieterin meint, wir hätten die Kaution schon zurückbekommen.",
+     "fa": "صاحبخانه می‌گوید ما ودیعه را قبلاً پس گرفته‌ایم.",
+     "note": "وقتی Konjunktiv I مثل Indikativ است، Konjunktiv II می‌آید"
+    },
+    {
+     "de": "Der Arzt hat gesagt, du sollest dich ein paar Tage schonen.",
+     "fa": "دکتر گفته باید چند روز استراحت کنی.",
+     "note": "دستور غیرمستقیم با sollen در Konjunktiv I"
+    }
    ]
   }
  ],

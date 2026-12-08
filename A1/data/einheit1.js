@@ -1113,6 +1113,33 @@
      "er antwortet",
      "یک e اضافه می‌شود"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich bin neu hier.",
+     "fa": "من این‌جا تازه‌واردم.",
+     "note": "sein برای ich می‌شود bin؛ برای معرفی خود در محل کار"
+    },
+    {
+     "de": "Sind Sie Frau Schmidt?",
+     "fa": "شما خانم اشمیت هستید؟",
+     "note": "Sie (شمای رسمی) + sind؛ در سؤال فعل اول می‌آید"
+    },
+    {
+     "de": "Arbeitest du auch hier?",
+     "fa": "تو هم این‌جا کار می‌کنی؟",
+     "note": "du + فعل با پایانه‌ی -est (بعد از t)"
+    },
+    {
+     "de": "Sie studiert Medizin in Köln.",
+     "fa": "او در کلن پزشکی می‌خواند.",
+     "note": "sie (او، مؤنث) + فعل با پایانه‌ی -t"
+    },
+    {
+     "de": "Ihr seid aber pünktlich!",
+     "fa": "چه به‌موقع آمدید!",
+     "note": "ihr + seid؛ برای دوستان یا جمع خودمانی"
+    }
    ]
   },
   {
@@ -1232,6 +1259,33 @@
      "Woher kommen Sie?",
      "از کجا؛ جواب با aus"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Sprechen Sie Englisch?",
+     "fa": "انگلیسی صحبت می‌کنید؟",
+     "note": "سؤال بله/نه: فعل در اول جمله"
+    },
+    {
+     "de": "Wie ist Ihre Telefonnummer?",
+     "fa": "شماره‌ی تلفن‌تان چیست؟",
+     "note": "W-Frage: کلمه‌ی پرسشی + فعل؛ در اداره یا مطب"
+    },
+    {
+     "de": "Was machst du beruflich?",
+     "fa": "شغلت چیست؟",
+     "note": "was + فعل + فاعل؛ برای پرسیدن شغل"
+    },
+    {
+     "de": "Wann kommst du nach Hause?",
+     "fa": "کی می‌آیی خانه؟",
+     "note": "wann (کی) + فعل در جایگاه دوم"
+    },
+    {
+     "de": "Ist hier noch frei?",
+     "fa": "این‌جا خالی است؟",
+     "note": "سؤال بله/نه؛ در کافه یا قطار برای جای خالی"
+    }
    ]
   }
  ],

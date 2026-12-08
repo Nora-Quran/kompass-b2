@@ -4380,6 +4380,33 @@
      "Ich hoffe, dass du kommst.",
      "فاعل‌ها متفاوت ← dass"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Vergiss nicht, dich für die Prüfung anzumelden.",
+     "fa": "یادت نرود برای امتحان ثبت‌نام کنی.",
+     "note": "در فعل جداشدنی zu وسط می‌آید: anzumelden"
+    },
+    {
+     "de": "Es ist nicht leicht, neben der Arbeit zu studieren.",
+     "fa": "درس خواندن در کنار کار آسان نیست.",
+     "note": "Es ist + صفت + zu + Infinitiv"
+    },
+    {
+     "de": "Hast du Zeit, mir kurz bei den Hausaufgaben zu helfen?",
+     "fa": "وقت داری کمی در تکلیف‌ها کمکم کنی؟",
+     "note": "Zeit haben + zu + Infinitiv"
+    },
+    {
+     "de": "Ich habe vor, im Herbst einen Deutschkurs zu machen.",
+     "fa": "قصد دارم پاییز در یک کلاس آلمانی شرکت کنم.",
+     "note": "vorhaben + zu: بیان برنامه و قصد"
+    },
+    {
+     "de": "Ich muss heute noch für die Prüfung lernen.",
+     "fa": "امروز هنوز باید برای امتحان درس بخوانم.",
+     "note": "بعد از فعل مُدال (muss) فعل بدون zu می‌آید"
+    }
    ]
   },
   {
@@ -4551,6 +4578,33 @@
      "für die Prüfung",
      "برای + اسم، بدون فعل"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich brauche eine Bescheinigung, um mich an der Uni einzuschreiben.",
+     "fa": "برای ثبت‌نام در دانشگاه به یک گواهی نیاز دارم.",
+     "note": "um … zu: فاعل هر دو بخش یکی است"
+    },
+    {
+     "de": "Ich schicke dir meine Notizen, damit du dich vorbereiten kannst.",
+     "fa": "یادداشت‌هایم را برایت می‌فرستم تا بتوانی آماده شوی.",
+     "note": "damit: فاعل دو بخش فرق دارد"
+    },
+    {
+     "de": "Sprechen Sie bitte etwas langsamer, damit alle Sie verstehen.",
+     "fa": "لطفاً کمی آهسته‌تر صحبت کنید تا همه متوجه شوند.",
+     "note": "damit + جملهٔ فرعی با فعل در آخر"
+    },
+    {
+     "de": "Ich stehe jeden Tag früher auf, um vor dem Unterricht Vokabeln zu wiederholen.",
+     "fa": "هر روز زودتر بیدار می‌شوم تا قبل از کلاس لغت‌ها را مرور کنم.",
+     "note": "um … zu برای هدف؛ zu درست قبل از فعل آخر"
+    },
+    {
+     "de": "Wozu brauchst du den Laptop? – Um meine Bewerbung zu schreiben.",
+     "fa": "لپ‌تاپ را برای چه لازم داری؟ – برای نوشتن درخواست کارم.",
+     "note": "پرسش با wozu؛ جواب کوتاه با um … zu"
+    }
    ]
   }
  ],

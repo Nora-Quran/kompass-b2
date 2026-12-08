@@ -8966,6 +8966,33 @@
      "… ein System eingeführt, das …",
      "وقتی فقط فعل مانده"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Der Kollege, der neben mir sitzt, hilft mir oft bei Computerproblemen.",
+     "fa": "همکاری که کنار من می‌نشیند، اغلب در مشکلات کامپیوتری کمکم می‌کند.",
+     "note": "«der» ضمیر موصولی فاعلی؛ فعل صرف‌شده در آخر جملهٔ موصولی"
+    },
+    {
+     "de": "Ist das die Jacke, die du gestern gekauft hast?",
+     "fa": "این همان کاپشنی است که دیروز خریدی؟",
+     "note": "«die» ضمیر موصولی مفعولی (Akkusativ) برای اسم مؤنث"
+    },
+    {
+     "de": "Wie heißt der Arzt, zu dem du immer gehst?",
+     "fa": "اسم دکتری که همیشه پیشش می‌روی چیست؟",
+     "note": "حرف اضافه + ضمیر موصولی: zu + Dativ → zu dem"
+    },
+    {
+     "de": "Können Sie mir das Formular geben, das ich ausfüllen muss?",
+     "fa": "می‌توانید فرمی را که باید پر کنم به من بدهید؟",
+     "note": "«das» مفعولی؛ فعل مُدال در آخر جملهٔ موصولی"
+    },
+    {
+     "de": "Die Leute, mit denen ich arbeite, sind wirklich nett.",
+     "fa": "آدم‌هایی که با آن‌ها کار می‌کنم، واقعاً مهربان‌اند.",
+     "note": "ضمیر موصولی جمع در Dativ: denen"
+    }
    ]
   },
   {
@@ -9092,6 +9119,33 @@
      "die Ärzte, deren Patienten …",
      "دارنده مؤنث/جمع"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das ist die Kollegin, deren Mann bei uns in der IT arbeitet.",
+     "fa": "این همان همکاری است که شوهرش پیش ما در بخش آی‌تی کار می‌کند.",
+     "note": "deren برای اسم مؤنث؛ یعنی «که ... او»"
+    },
+    {
+     "de": "Ich suche den Kunden, dessen Paket falsch geliefert wurde.",
+     "fa": "دنبال مشتری‌ای می‌گردم که بسته‌اش اشتباه تحویل داده شد.",
+     "note": "dessen برای اسم مذکر یا خنثی"
+    },
+    {
+     "de": "Kennst du den Nachbarn, dessen Hund ständig bellt?",
+     "fa": "همسایه‌ای را که سگش مدام پارس می‌کند می‌شناسی؟",
+     "note": "بعد از dessen اسم بدون حرف تعریف می‌آید"
+    },
+    {
+     "de": "Eltern, deren Kinder krank sind, dürfen heute früher gehen.",
+     "fa": "والدینی که بچه‌هایشان بیمارند، امروز می‌توانند زودتر بروند.",
+     "note": "deren برای اسم جمع"
+    },
+    {
+     "de": "Wir suchen eine Wohnung, deren Miete nicht zu hoch ist.",
+     "fa": "دنبال خانه‌ای هستیم که اجاره‌اش زیاد بالا نباشد.",
+     "note": "deren Miete یعنی اجارهٔ آن خانه"
+    }
    ]
   },
   {
@@ -9243,6 +9297,33 @@
      "das Thema, über das …",
      "اسم مشخص ← ضمیر معمولی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das ist alles, was ich im Moment dazu weiß.",
+     "fa": "این همهٔ چیزی است که فعلاً در این باره می‌دانم.",
+     "note": "بعد از alles، nichts و etwas ضمیر موصولی was می‌آید"
+    },
+    {
+     "de": "Er hat unseren Termin vergessen, was mich ziemlich geärgert hat.",
+     "fa": "او قرارمان را فراموش کرد، و این حسابی ناراحتم کرد.",
+     "note": "was به کل جملهٔ قبل اشاره می‌کند"
+    },
+    {
+     "de": "Das Beste, was du jetzt tun kannst, ist eine kurze Pause.",
+     "fa": "بهترین کاری که الان می‌توانی بکنی، یک استراحت کوتاه است.",
+     "note": "بعد از صفت عالیِ اسم‌شده (das Beste) از was استفاده می‌شود"
+    },
+    {
+     "de": "Es gibt etwas, worüber ich gern mit Ihnen sprechen möchte.",
+     "fa": "موضوعی هست که دوست دارم دربارهٔ آن با شما صحبت کنم.",
+     "note": "sprechen über → worüber"
+    },
+    {
+     "de": "Der Urlaub ist das Einzige, worauf ich mich gerade freue.",
+     "fa": "تعطیلات تنها چیزی است که این روزها ذوقش را دارم.",
+     "note": "sich freuen auf → worauf؛ قبل از حرف صدادار r اضافه می‌شود"
+    }
    ]
   },
   {
@@ -9359,6 +9440,33 @@
      "hat gestreamt, hat gesimst",
      "با haben"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Kannst du mir den Link zum Meeting schicken?",
+     "fa": "می‌توانی لینک جلسه را برایم بفرستی؟",
+     "note": "کلمات انگلیسی با جنس آلمانی: der Link، das Meeting"
+    },
+    {
+     "de": "Ich habe Ihnen die Präsentation gestern Abend gemailt.",
+     "fa": "دیشب ارائه را برایتان ایمیل کردم.",
+     "note": "mailen مثل فعل باقاعده: Partizip II = gemailt"
+    },
+    {
+     "de": "Hast du das Update für die App schon downgeloadet?",
+     "fa": "آپدیت اپ را دانلود کرده‌ای؟",
+     "note": "Partizip II: downgeloadet؛ das Update خنثی است"
+    },
+    {
+     "de": "Am Wochenende chillen wir einfach und streamen ein paar Filme.",
+     "fa": "آخر هفته فقط استراحت می‌کنیم و چند فیلم استریم می‌کنیم.",
+     "note": "chillen و streamen مثل فعل‌های آلمانی صرف می‌شوند"
+    },
+    {
+     "de": "Bitte checken Sie Ihre E-Mails, wir haben den Termin gecancelt.",
+     "fa": "لطفاً ایمیل‌هایتان را چک کنید، ما قرار را کنسل کرده‌ایم.",
+     "note": "checken و canceln → gecancelt؛ die E-Mail مؤنث است"
+    }
    ]
   }
  ],

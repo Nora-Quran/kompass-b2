@@ -901,6 +901,33 @@
      "Doch, ich habe einen Keller.",
      "«چرا» در جواب سؤال منفی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich verstehe das nicht.",
+     "fa": "این را نمی‌فهمم.",
+     "note": "nicht فعل را منفی می‌کند و معمولاً آخر جمله است"
+    },
+    {
+     "de": "Die Heizung funktioniert nicht.",
+     "fa": "شوفاژ کار نمی‌کند.",
+     "note": "nicht بعد از فعل؛ برای گزارش خرابی به صاحب‌خانه"
+    },
+    {
+     "de": "Wir haben kein Internet.",
+     "fa": "ما اینترنت نداریم.",
+     "note": "kein برای اسم خنثی بدون حرف تعریف"
+    },
+    {
+     "de": "Ich bin nicht zu Hause.",
+     "fa": "خانه نیستم.",
+     "note": "nicht قبل از قید مکان"
+    },
+    {
+     "de": "Sie brauchen keinen Termin.",
+     "fa": "لازم نیست وقت قبلی بگیرید.",
+     "note": "keinen برای اسم مذکر در Akkusativ؛ در مطب یا اداره"
+    }
    ]
   },
   {
@@ -1029,6 +1056,33 @@
      "Gibt es einen Aufzug?",
      "سؤال: فعل اول"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Wohnung ist leider zu teuer.",
+     "fa": "آپارتمان متأسفانه خیلی گران است.",
+     "note": "صفت بعد از sein بدون پایانه می‌آید"
+    },
+    {
+     "de": "Gibt es hier einen Supermarkt?",
+     "fa": "این‌جا سوپرمارکت هست؟",
+     "note": "es gibt + Akkusativ: einen"
+    },
+    {
+     "de": "Im Haus gibt es keinen Aufzug.",
+     "fa": "ساختمان آسانسور ندارد.",
+     "note": "es gibt + keinen (Akkusativ مذکر)"
+    },
+    {
+     "de": "Das Zimmer ist klein, aber gemütlich.",
+     "fa": "اتاق کوچک است، ولی دنج.",
+     "note": "دو صفت بعد از sein، بدون پایانه"
+    },
+    {
+     "de": "Ist die Wohnung noch frei?",
+     "fa": "آپارتمان هنوز خالی است؟",
+     "note": "صفت frei بعد از sein؛ هنگام تماس برای آگهی"
+    }
    ]
   }
  ],

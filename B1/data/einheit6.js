@@ -3134,6 +3134,33 @@
      "das Berliner Theater",
      "بدون پسوند"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich suche eine bequeme Hose für den Sport.",
+     "fa": "دنبال یک شلوار راحت برای ورزش هستم.",
+     "note": "بعد از eine (مؤنث، Akkusativ) صفت ‑e می‌گیرد"
+    },
+    {
+     "de": "Hast du heute Abend Lust auf einen spannenden Krimi?",
+     "fa": "امشب حوصلهٔ یک فیلم جنایی هیجان‌انگیز را داری؟",
+     "note": "einen + صفت با ‑en (مذکر، Akkusativ)"
+    },
+    {
+     "de": "Mit dem neuen Fitnessstudio bin ich sehr zufrieden.",
+     "fa": "از باشگاه ورزشی جدید خیلی راضی‌ام.",
+     "note": "بعد از dem (Dativ) صفت همیشه ‑en می‌گیرد"
+    },
+    {
+     "de": "Bei schönem Wetter grillen wir am Wochenende im Park.",
+     "fa": "اگر هوا خوب باشد، آخر هفته در پارک کباب درست می‌کنیم.",
+     "note": "بدون حرف تعریف، صفت پایانهٔ حرف تعریف را می‌گیرد: schönem"
+    },
+    {
+     "de": "Kennst du das kleine Kino in der Altstadt?",
+     "fa": "سینمای کوچک بافت قدیمی شهر را می‌شناسی؟",
+     "note": "بعد از das (خنثی) صفت ‑e می‌گیرد"
+    }
    ]
   },
   {
@@ -3361,6 +3388,33 @@
      "Je länger der Film, desto müder bin ich.",
      "هرچه … تر، … تر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Mit dem Fahrrad bin ich schneller als mit dem Bus.",
+     "fa": "با دوچرخه زودتر از اتوبوس می‌رسم.",
+     "note": "صفت + ‑er + als برای مقایسه"
+    },
+    {
+     "de": "Der Film war nicht so gut wie das Buch.",
+     "fa": "فیلم به خوبیِ کتاب نبود.",
+     "note": "so … wie: برابری؛ nicht so … wie: کمتر"
+    },
+    {
+     "de": "Je öfter du trainierst, desto leichter wird es.",
+     "fa": "هرچه بیشتر تمرین کنی، آسان‌تر می‌شود.",
+     "note": "je + فعل در آخر؛ desto + صفت و بعد فعل"
+    },
+    {
+     "de": "Haben Sie die Schuhe auch eine Nummer größer?",
+     "fa": "این کفش‌ها را یک شماره بزرگ‌تر هم دارید؟",
+     "note": "Komparativ با Umlaut: groß → größer"
+    },
+    {
+     "de": "Am liebsten schaue ich Fußball mit Freunden.",
+     "fa": "از همه بیشتر دوست دارم با دوستانم فوتبال تماشا کنم.",
+     "note": "am liebsten: Superlativ از gern"
+    }
    ]
   }
  ],

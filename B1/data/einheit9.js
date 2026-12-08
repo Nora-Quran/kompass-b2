@@ -3644,6 +3644,33 @@
      "…, aber es verbraucht kein Benzin.",
      "ترتیب جمله تغییر نمی‌کند"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich kann entweder am Montag oder am Mittwoch vorbeikommen.",
+     "fa": "می‌توانم یا دوشنبه یا چهارشنبه سر بزنم.",
+     "note": "entweder … oder = یا … یا"
+    },
+    {
+     "de": "Das Handy ist zwar teuer, aber die Kamera ist super.",
+     "fa": "گوشی گران است، ولی دوربینش عالی است.",
+     "note": "zwar … aber: قبول یک نکته و آوردن نکتهٔ مقابل"
+    },
+    {
+     "de": "Ich habe weder Zeit noch Lust auf eine lange Diskussion.",
+     "fa": "نه وقت دارم، نه حوصلهٔ یک بحث طولانی را.",
+     "note": "weder … noch = نه … نه (بدون nicht)"
+    },
+    {
+     "de": "Der neue Laptop ist nicht nur schneller, sondern auch leichter.",
+     "fa": "لپ‌تاپ جدید نه‌تنها سریع‌تر، بلکه سبک‌تر هم هست.",
+     "note": "nicht nur … sondern auch = نه‌تنها … بلکه"
+    },
+    {
+     "de": "Bitte bringen Sie sowohl den Pass als auch die Meldebescheinigung mit.",
+     "fa": "لطفاً هم پاسپورت و هم گواهی ثبت محل سکونت را همراه بیاورید.",
+     "note": "sowohl … als auch = هم … و هم"
+    }
    ]
   },
   {
@@ -3827,6 +3854,33 @@
      "Glas lässt sich recyceln.",
      "قابل … است"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Lass mich mal kurz deinen Computer anschauen.",
+     "fa": "بگذار یک لحظه کامپیوترت را نگاه کنم.",
+     "note": "lassen به معنای اجازه دادن: Lass mich …"
+    },
+    {
+     "de": "Ich lasse mir morgen die Haare schneiden.",
+     "fa": "فردا می‌روم موهایم را کوتاه کنم.",
+     "note": "sich (Dativ) etwas machen lassen: کاری را برای خود انجام دادن"
+    },
+    {
+     "de": "Wo kann ich mein Handydisplay reparieren lassen?",
+     "fa": "کجا می‌توانم صفحهٔ گوشی‌ام را بدهم تعمیر کنند؟",
+     "note": "lassen + Infinitiv: سپردن کار به دیگری"
+    },
+    {
+     "de": "Lassen Sie den Motor bitte nicht im Stand laufen.",
+     "fa": "لطفاً وقتی ماشین ایستاده، موتور را روشن نگذارید.",
+     "note": "lassen = گذاشتن و رها کردن در یک حالت"
+    },
+    {
+     "de": "Wir haben uns einen neuen Stromzähler einbauen lassen.",
+     "fa": "دادیم برایمان یک کنتور برق جدید نصب کنند.",
+     "note": "Perfekt: haben … einbauen lassen (دو Infinitiv در آخر)"
+    }
    ]
   }
  ],

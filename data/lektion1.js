@@ -8300,6 +8300,33 @@
      "Wegen der Prüfung lerne ich.",
      "اسم است، نه جمله"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich bin heute krank, deshalb komme ich nicht ins Büro.",
+     "fa": "امروز مریضم، برای همین به دفتر نمی‌آیم.",
+     "note": "بعد از deshalb فعل صرف‌شده بلافاصله می‌آید، بعد فاعل."
+    },
+    {
+     "de": "Kannst du mir sagen, wann der nächste Bus fährt?",
+     "fa": "می‌توانی بگویی اتوبوس بعدی کی حرکت می‌کند؟",
+     "note": "در جمله‌ی وابسته با wann فعل صرف‌شده به آخر می‌رود."
+    },
+    {
+     "de": "Der Zug hatte Verspätung, trotzdem bin ich pünktlich angekommen.",
+     "fa": "قطار تأخیر داشت، با این حال سر وقت رسیدم.",
+     "note": "trotzdem جایگاه اول را می‌گیرد؛ فعل کمکی بلافاصله بعد از آن."
+    },
+    {
+     "de": "Ich rufe Sie morgen an, sobald ich die Unterlagen habe.",
+     "fa": "به محض اینکه مدارک به دستم برسد، فردا به شما زنگ می‌زنم.",
+     "note": "جمله‌ی اصلی اول، بعد جمله‌ی وابسته با فعل در آخر."
+    },
+    {
+     "de": "Am Wochenende habe ich leider keine Zeit, weil ich umziehe.",
+     "fa": "آخر هفته متأسفانه وقت ندارم، چون اسباب‌کشی می‌کنم.",
+     "note": "قید زمان در اول جمله، پس فعل در جایگاه دوم و فاعل بعد از آن."
+    }
    ]
   },
   {
@@ -8426,6 +8453,33 @@
      "aus Zeitmangel, aus Angst",
      "احساس و مفهوم انتزاعی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich komme etwas später, weil meine Bahn ausgefallen ist.",
+     "fa": "کمی دیرتر می‌آیم، چون قطارم لغو شده است.",
+     "note": "weil جمله‌ی وابسته می‌سازد؛ فعل صرف‌شده در آخر جمله."
+    },
+    {
+     "de": "Da die Praxis heute geschlossen ist, gehe ich morgen zum Arzt.",
+     "fa": "چون مطب امروز بسته است، فردا پیش دکتر می‌روم.",
+     "note": "da برای دلیلِ معلوم، معمولاً در ابتدای جمله می‌آید."
+    },
+    {
+     "de": "Ich nehme lieber den Mantel mit, denn draußen ist es ziemlich kalt.",
+     "fa": "بهتر است پالتو را بردارم، چون بیرون خیلی سرد است.",
+     "note": "denn ربط هم‌پایه است؛ بعد از آن ترتیب عادی جمله."
+    },
+    {
+     "de": "Kannst du heute einkaufen? Ich muss nämlich länger arbeiten.",
+     "fa": "می‌توانی امروز خرید کنی؟ آخر باید بیشتر کار کنم.",
+     "note": "nämlich دلیل را توضیح می‌دهد و هیچ‌وقت اول جمله نمی‌آید."
+    },
+    {
+     "de": "Ich rufe an, weil ich eine Frage zu meiner Rechnung habe.",
+     "fa": "تماس می‌گیرم، چون درباره‌ی صورت‌حسابم سؤالی دارم.",
+     "note": "جمله‌ی رایج پشت تلفن؛ weil با فعل در آخر."
+    }
    ]
   },
   {
@@ -8546,6 +8600,33 @@
      "trotz des Regens",
      "با وجودِ + اسم"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Obwohl ich früh losgefahren bin, bin ich zu spät gekommen.",
+     "fa": "با اینکه زود راه افتادم، دیر رسیدم.",
+     "note": "بعد از جمله‌ی obwohl، جمله‌ی اصلی با فعل شروع می‌شود."
+    },
+    {
+     "de": "Ich gehe heute zur Arbeit, obwohl ich mich nicht so gut fühle.",
+     "fa": "امروز سر کار می‌روم، با اینکه حالم خیلی خوب نیست.",
+     "note": "obwohl = با اینکه؛ فعل صرف‌شده در آخر جمله."
+    },
+    {
+     "de": "Die Wohnung ist ziemlich teuer. Trotzdem möchten wir sie nehmen.",
+     "fa": "آپارتمان نسبتاً گران است. با این حال می‌خواهیم آن را بگیریم.",
+     "note": "trotzdem قید ربطی است: جایگاه اول، فعل بلافاصله بعد از آن."
+    },
+    {
+     "de": "Obwohl Sie einen Termin haben, müssen Sie leider noch etwas warten.",
+     "fa": "با اینکه وقت قبلی دارید، متأسفانه باید کمی صبر کنید.",
+     "note": "جمله‌ی رایج در مطب؛ obwohl برای نتیجه‌ی خلاف انتظار."
+    },
+    {
+     "de": "Trotz des Regens gehen wir heute Abend spazieren.",
+     "fa": "با وجود باران، امشب به پیاده‌روی می‌رویم.",
+     "note": "trotz + حالت Genitiv، معادل اسمیِ obwohl."
+    }
    ]
   },
   {
@@ -8662,6 +8743,33 @@
      "trotz der Noten",
      "مؤنث و جمع"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wegen einer Störung fährt die U-Bahn heute nicht.",
+     "fa": "به خاطر یک اختلال فنی، مترو امروز کار نمی‌کند.",
+     "note": "wegen + Genitiv به جای جمله‌ی weil؛ اعلان رایج در ایستگاه."
+    },
+    {
+     "de": "Trotz der langen Wartezeit war der Arzt sehr freundlich.",
+     "fa": "با وجود انتظار طولانی، دکتر خیلی مهربان بود.",
+     "note": "trotz + Genitiv به جای جمله‌ی obwohl، بدون فعل."
+    },
+    {
+     "de": "Bei Fragen können Sie mich jederzeit anrufen.",
+     "fa": "اگر سؤالی داشتید، هر وقت خواستید به من زنگ بزنید.",
+     "note": "bei + اسم = wenn Sie Fragen haben؛ پایان رایج ایمیل."
+    },
+    {
+     "de": "Nach dem Essen machen wir noch einen kleinen Spaziergang.",
+     "fa": "بعد از غذا یک پیاده‌روی کوتاه می‌کنیم.",
+     "note": "nach + Dativ به جای جمله‌ی nachdem."
+    },
+    {
+     "de": "Während der Prüfung darfst du dein Handy nicht benutzen.",
+     "fa": "در طول امتحان اجازه نداری از گوشی‌ات استفاده کنی.",
+     "note": "während + Genitiv به جای جمله‌ی während با فعل."
+    }
    ]
   },
   {
@@ -8803,6 +8911,33 @@
      "anstelle von Büchern",
      "اسم بدون حرف تعریف"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Anstatt mit dem Auto zu fahren, nehme ich heute das Fahrrad.",
+     "fa": "به جای اینکه با ماشین بروم، امروز با دوچرخه می‌روم.",
+     "note": "anstatt … zu + مصدر، وقتی فاعل هر دو جمله یکی است."
+    },
+    {
+     "de": "Statt eines Anrufs schreibe ich Ihnen lieber eine E-Mail.",
+     "fa": "به جای تماس تلفنی، ترجیح می‌دهم برایتان ایمیل بنویسم.",
+     "note": "statt + Genitiv، شکل اسمیِ جایگزین."
+    },
+    {
+     "de": "Wir kochen heute nicht. Stattdessen bestellen wir eine Pizza.",
+     "fa": "امروز آشپزی نمی‌کنیم. به جایش پیتزا سفارش می‌دهیم.",
+     "note": "stattdessen در جایگاه اول؛ فعل بلافاصله بعد از آن."
+    },
+    {
+     "de": "Anstatt dass wir uns im Büro treffen, machen wir eine Videokonferenz.",
+     "fa": "به جای اینکه در دفتر همدیگر را ببینیم، جلسه‌ی تصویری می‌گذاریم.",
+     "note": "anstatt dass + فعل در آخر جمله."
+    },
+    {
+     "de": "Du solltest zum Arzt gehen, anstatt im Internet nach Symptomen zu suchen.",
+     "fa": "باید پیش دکتر بروی، به جای اینکه در اینترنت دنبال علائم بگردی.",
+     "note": "anstatt … zu در جمله‌ی دوم؛ توصیه به دوست."
+    }
    ]
   },
   {
@@ -8919,6 +9054,33 @@
      "aktiv, effektiv, optimal, global",
      "شبیه انگلیسی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Entschuldigung, wo ist hier die nächste Bushaltestelle?",
+     "fa": "ببخشید، نزدیک‌ترین ایستگاه اتوبوس این‌جا کجاست؟",
+     "note": "der Bus + die Haltestelle؛ آرتیکل را کلمه‌ی آخر تعیین می‌کند."
+    },
+    {
+     "de": "Für meinen neuen Job brauche ich noch eine Arbeitserlaubnis.",
+     "fa": "برای کار جدیدم هنوز به اجازه‌ی کار نیاز دارم.",
+     "note": "die Arbeit + s + die Erlaubnis؛ s اتصال بین دو اسم."
+    },
+    {
+     "de": "Das war leider nur ein Missverständnis.",
+     "fa": "متأسفانه فقط یک سوءتفاهم بود.",
+     "note": "پیشوند Miss- معنای «اشتباه یا نادرست» می‌دهد."
+    },
+    {
+     "de": "Bringen Sie bitte Ihren Reisepass und die Meldebescheinigung mit.",
+     "fa": "لطفاً گذرنامه و گواهی ثبت محل سکونت‌تان را همراه بیاورید.",
+     "note": "دو اسم مرکب رایج در اداره‌ی ثبت‌نام شهروندان (Bürgeramt)."
+    },
+    {
+     "de": "Bei diesem Unwetter bleiben wir lieber zu Hause.",
+     "fa": "با این هوای طوفانی بهتر است در خانه بمانیم.",
+     "note": "پیشوند Un- اینجا یعنی «بد یا شدید»: das Unwetter."
+    }
    ]
   }
  ],

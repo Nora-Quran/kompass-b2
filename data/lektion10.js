@@ -5398,6 +5398,33 @@
      "…, hätte ich kommen können.",
      "دو مصدر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wenn ich mehr verdienen würde, würde ich mir eine größere Wohnung suchen.",
+     "fa": "اگر درآمد بیشتری داشتم، دنبال خانهٔ بزرگ‌تری می‌گشتم.",
+     "note": "Konjunktiv II حال: würde + Infinitiv"
+    },
+    {
+     "de": "Hätte ich den Wecker gehört, wäre ich nicht zu spät gekommen.",
+     "fa": "اگر صدای زنگ ساعت را شنیده بودم، دیر نمی‌رسیدم.",
+     "note": "بدون wenn: فعل در اول جمله؛ گذشته با hätte/wäre + Partizip II"
+    },
+    {
+     "de": "Wenn Sie früher Bescheid gesagt hätten, hätten wir einen anderen Termin gefunden.",
+     "fa": "اگر زودتر خبر داده بودید، وقت دیگری پیدا می‌کردیم.",
+     "note": "شرط غیرواقعی در گذشته: hätte + Partizip II"
+    },
+    {
+     "de": "Wenn du Zeit hättest, könnten wir heute Abend ins Kino gehen.",
+     "fa": "اگر وقت داشتی، می‌توانستیم امشب سینما برویم.",
+     "note": "könnte + Infinitiv در جملهٔ اصلی"
+    },
+    {
+     "de": "Wenn ich das gewusst hätte, hätte ich dich doch angerufen!",
+     "fa": "اگر این را می‌دانستم، حتماً بهت زنگ می‌زدم!",
+     "note": "gewusst hätte: حسرت دربارهٔ گذشته"
+    }
    ]
   },
   {
@@ -5483,6 +5510,33 @@
      "…, hätte es gelöscht werden können.",
      "سه فعل در آخر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wenn die Heizung endlich repariert würde, müssten wir nicht mehr frieren.",
+     "fa": "اگر شوفاژ بالاخره تعمیر می‌شد، دیگر مجبور نبودیم سرما بکشیم.",
+     "note": "مجهول غیرواقعی حال: Partizip II + würde"
+    },
+    {
+     "de": "Wenn mein Antrag schneller bearbeitet worden wäre, hätte ich die Stelle schon angetreten.",
+     "fa": "اگر درخواستم سریع‌تر بررسی شده بود، تا حالا کارم را شروع کرده بودم.",
+     "note": "مجهول غیرواقعی گذشته: Partizip II + worden wäre"
+    },
+    {
+     "de": "Wäre das Paket richtig adressiert worden, wäre es längst angekommen.",
+     "fa": "اگر آدرس بسته درست نوشته شده بود، خیلی وقت پیش رسیده بود.",
+     "note": "بدون wenn: wäre در اول جمله"
+    },
+    {
+     "de": "Wenn du rechtzeitig informiert worden wärst, hättest du dich anmelden können.",
+     "fa": "اگر به موقع به تو خبر داده شده بود، می‌توانستی ثبت‌نام کنی.",
+     "note": "worden wärst برای du؛ جملهٔ اصلی با فعل مُدال"
+    },
+    {
+     "de": "Wenn hier mehr Radwege gebaut würden, würden mehr Leute Fahrrad fahren.",
+     "fa": "اگر این‌جا مسیرهای دوچرخهٔ بیشتری ساخته می‌شد، آدم‌های بیشتری دوچرخه‌سواری می‌کردند.",
+     "note": "würde + Partizip II: مجهول غیرواقعی در حال"
+    }
    ]
   }
  ],

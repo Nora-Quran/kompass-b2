@@ -3468,6 +3468,33 @@
      "Wenn ich Zeit hätte, würde ich schwimmen.",
      "هر دو بخش Konjunktiv II؛ نه Präteritum"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "An deiner Stelle würde ich zum Arzt gehen.",
+     "fa": "من جای تو بودم، پیش دکتر می‌رفتم.",
+     "note": "An deiner Stelle + würde: توصیه کردن"
+    },
+    {
+     "de": "Könnten Sie mir bitte einen Termin für nächste Woche geben?",
+     "fa": "ممکن است لطفاً برای هفتهٔ بعد به من وقت بدهید؟",
+     "note": "Könnten Sie: درخواست مؤدبانه، مثلاً تلفنی در مطب"
+    },
+    {
+     "de": "Sie sollten weniger Zucker essen und mehr Wasser trinken.",
+     "fa": "بهتر است کمتر شکر بخورید و بیشتر آب بنوشید.",
+     "note": "sollten: توصیهٔ پزشک"
+    },
+    {
+     "de": "Wenn ich mehr Zeit hätte, würde ich jeden Tag joggen.",
+     "fa": "اگر وقت بیشتری داشتم، هر روز می‌دویدم.",
+     "note": "شرط غیرواقعی: wenn + hätte، جملهٔ اصلی با würde"
+    },
+    {
+     "de": "Wäre es möglich, den Termin auf Freitag zu verschieben?",
+     "fa": "امکانش هست وقت را به جمعه منتقل کنیم؟",
+     "note": "Wäre es möglich: درخواست خیلی مؤدبانه"
+    }
    ]
   },
   {
@@ -3669,6 +3696,33 @@
      "Ich weiß nicht, ob … / Wenn …, … / Ich weiß, dass …",
      "ob = آیا، wenn = اگر/وقتی، dass = که (واقعیت)"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Können Sie mir sagen, wie oft ich die Tabletten nehmen muss?",
+     "fa": "می‌توانید به من بگویید قرص‌ها را چند بار باید بخورم؟",
+     "note": "کلمهٔ پرسشی + فعل صرف‌شده در آخر جمله"
+    },
+    {
+     "de": "Ich wollte fragen, ob Sie heute noch einen Termin frei haben.",
+     "fa": "می‌خواستم بپرسم آیا امروز هنوز وقت خالی دارید.",
+     "note": "ob برای پرسش بله/نه؛ هنگام تلفن به مطب"
+    },
+    {
+     "de": "Weißt du, ob die Apotheke am Sonntag geöffnet hat?",
+     "fa": "می‌دانی داروخانه یکشنبه باز است یا نه؟",
+     "note": "ob = آیا؛ فعل hat در آخر"
+    },
+    {
+     "de": "Ich weiß nicht, was ich heute Abend kochen soll.",
+     "fa": "نمی‌دانم امشب چه بپزم.",
+     "note": "was + فعل مُدال در آخر جمله"
+    },
+    {
+     "de": "Darf ich fragen, wie lange die Wartezeit ungefähr ist?",
+     "fa": "می‌توانم بپرسم زمان انتظار تقریباً چقدر است؟",
+     "note": "Darf ich fragen: شروع مؤدبانهٔ پرسش غیرمستقیم"
+    }
    ]
   }
  ],

@@ -769,6 +769,33 @@
      "Ich hoffe, bald zu kommen.",
      "فقط وقتی فاعل یکی است"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich habe vergessen, dich anzurufen. Tut mir leid!",
+     "fa": "یادم رفت بهت زنگ بزنم. ببخشید!",
+     "note": "فعل جداشدنی: zu وسط آن می‌آید، anzurufen"
+    },
+    {
+     "de": "Hast du Lust, heute Abend essen zu gehen?",
+     "fa": "حوصله داری امشب برویم بیرون غذا بخوریم؟",
+     "note": "Lust haben + zu + مصدر"
+    },
+    {
+     "de": "Es ist nicht erlaubt, hier zu parken.",
+     "fa": "پارک کردن اینجا مجاز نیست.",
+     "note": "Es ist … + zu + مصدر؛ روی تابلوها و در قوانین"
+    },
+    {
+     "de": "Ich freue mich, Sie kennenzulernen.",
+     "fa": "از آشنایی با شما خوشحالم.",
+     "note": "kennenzulernen: zu بین دو بخش فعل"
+    },
+    {
+     "de": "Ich habe vor, im Sommer einen Sprachkurs zu machen.",
+     "fa": "قصد دارم تابستان یک دوره‌ی زبان بگذرانم.",
+     "note": "vorhaben + zu + مصدر برای بیان برنامه"
+    }
    ]
   },
   {
@@ -891,6 +918,33 @@
      "…, das ich bekommen habe, …",
      "فعل صرف‌شده در آخر"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das ist die Kollegin, die mir immer hilft.",
+     "fa": "این همان همکاری است که همیشه به من کمک می‌کند.",
+     "note": "die: نومیناتیو مؤنث؛ فعل در آخر"
+    },
+    {
+     "de": "Wie heißt der Film, den wir gestern gesehen haben?",
+     "fa": "اسم فیلمی که دیروز دیدیم چه بود؟",
+     "note": "den: آکوزاتیو مذکر"
+    },
+    {
+     "de": "Ist das der Herr, dem ich das Paket geben soll?",
+     "fa": "این همان آقایی است که باید بسته را به او بدهم؟",
+     "note": "dem: داتیو مذکر، چون geben داتیو می‌خواهد"
+    },
+    {
+     "de": "Ich suche eine Wohnung, die nicht so teuer ist.",
+     "fa": "دنبال آپارتمانی هستم که زیاد گران نباشد.",
+     "note": "die: نومیناتیو مؤنث؛ در جستجوی خانه"
+    },
+    {
+     "de": "Haben Sie das Formular, das ich ausfüllen muss?",
+     "fa": "فرمی را که باید پر کنم دارید؟",
+     "note": "das: آکوزاتیو خنثی؛ در اداره"
+    }
    ]
   }
  ],

@@ -1017,6 +1017,33 @@
      "im Museum, an der Ampel, auf dem Bahnsteig",
      "داخل / کنار / روی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich wohne bei meinen Eltern.",
+     "fa": "پیش پدر و مادرم زندگی می‌کنم.",
+     "note": "bei + Dativ جمع: meinen"
+    },
+    {
+     "de": "Ich fahre mit dem Fahrrad zur Arbeit.",
+     "fa": "با دوچرخه سر کار می‌روم.",
+     "note": "mit dem (Dativ)؛ zur یعنی zu der"
+    },
+    {
+     "de": "Der Schlüssel liegt auf dem Tisch.",
+     "fa": "کلید روی میز است.",
+     "note": "auf + Dativ برای جواب «کجا؟»"
+    },
+    {
+     "de": "Ich bin gerade im Supermarkt.",
+     "fa": "الان در سوپرمارکتم.",
+     "note": "im یعنی in dem (Dativ)"
+    },
+    {
+     "de": "Nach dem Kurs gehe ich nach Hause.",
+     "fa": "بعد از کلاس می‌روم خانه.",
+     "note": "nach + Dativ یعنی بعد از؛ nach Hause یعنی به خانه"
+    }
    ]
   },
   {
@@ -1130,6 +1157,33 @@
      "Steig aus! Rufen Sie an!",
      "پیشوند آخر جمله"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Warten Sie bitte einen Moment!",
+     "fa": "لطفاً یک لحظه صبر کنید!",
+     "note": "امری Sie: فعل اول، بعد Sie"
+    },
+    {
+     "de": "Ruf mich bitte zurück!",
+     "fa": "لطفاً بهم زنگ بزن!",
+     "note": "امری du: فعل بدون -st و بدون du"
+    },
+    {
+     "de": "Kommt doch rein!",
+     "fa": "بیایید تو!",
+     "note": "امری ihr: فعل با -t و بدون ihr"
+    },
+    {
+     "de": "Sprechen Sie bitte langsam!",
+     "fa": "لطفاً آهسته صحبت کنید!",
+     "note": "امری Sie؛ وقتی حرف کسی را نمی‌فهمید"
+    },
+    {
+     "de": "Vergiss deinen Schlüssel nicht!",
+     "fa": "کلیدت را فراموش نکن!",
+     "note": "امری du: vergessen می‌شود vergiss"
+    }
    ]
   }
  ],

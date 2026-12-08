@@ -4488,6 +4488,33 @@
      "der von allen gelobte Chef",
      "متمم بین حرف تعریف و صفت"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wegen des laufenden Projekts habe ich diese Woche keine Zeit.",
+     "fa": "به خاطر پروژهٔ در حال اجرا، این هفته وقت ندارم.",
+     "note": "Partizip I (laufend) = در حال انجام؛ معنای فعال"
+    },
+    {
+     "de": "Die ausgefüllten Formulare legen Sie bitte hier in die Box.",
+     "fa": "فرم‌های پرشده را لطفاً این‌جا در جعبه بگذارید.",
+     "note": "Partizip II (ausgefüllt) = پرشده؛ معنای مجهول"
+    },
+    {
+     "de": "Zum Frühstück nehme ich ein gekochtes Ei und frisch gepressten Orangensaft.",
+     "fa": "برای صبحانه یک تخم‌مرغ آب‌پز و آب‌پرتقال تازه می‌گیرم.",
+     "note": "gekocht و gepresst: Partizip II با پایانهٔ صفت"
+    },
+    {
+     "de": "In der kommenden Woche bleibt die Kantine geschlossen.",
+     "fa": "هفتهٔ آینده سلف بسته می‌ماند.",
+     "note": "kommend (Partizip I) = آینده"
+    },
+    {
+     "de": "Hast du die bestellten Bücher schon abgeholt?",
+     "fa": "کتاب‌های سفارش‌داده‌شده را تحویل گرفته‌ای؟",
+     "note": "die bestellten Bücher = کتاب‌هایی که سفارش داده شده‌اند"
+    }
    ]
   },
   {
@@ -4577,6 +4604,33 @@
      "Man muss das prüfen.",
      "فاعل نامشخص"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Miete ist bis zum dritten Werktag des Monats zu überweisen.",
+     "fa": "اجاره باید تا سومین روز کاری ماه واریز شود.",
+     "note": "sein + zu + Infinitiv = muss ... werden"
+    },
+    {
+     "de": "Dieser Fleck lässt sich leider nicht mehr entfernen.",
+     "fa": "این لکه متأسفانه دیگر پاک نمی‌شود.",
+     "note": "sich lassen + Infinitiv = kann ... werden"
+    },
+    {
+     "de": "Ist das Gerät noch zu reparieren, oder muss ich ein neues kaufen?",
+     "fa": "این دستگاه هنوز قابل تعمیر است، یا باید یکی نو بخرم؟",
+     "note": "sein + zu = kann ... werden"
+    },
+    {
+     "de": "Ihre Handschrift ist leider kaum lesbar.",
+     "fa": "دست‌خط شما متأسفانه تقریباً خوانا نیست.",
+     "note": "پسوند -bar = قابلِ ... شدن: kann gelesen werden"
+    },
+    {
+     "de": "Die Bestellung bekommst du in zwei Tagen geliefert.",
+     "fa": "سفارشت را دو روز دیگر تحویل می‌گیری.",
+     "note": "bekommen + Partizip II به جای Passiv"
+    }
    ]
   }
  ],

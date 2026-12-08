@@ -817,6 +817,33 @@
      "Die Torte ist süß.",
      "بدون پسوند"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich nehme einen großen Kaffee mit Milch.",
+     "fa": "یک قهوه‌ی بزرگ با شیر می‌خواهم.",
+     "note": "einen großen: مذکر آکوزاتیو، پسوند -en"
+    },
+    {
+     "de": "Wie viel kostet die rote Jacke im Schaufenster?",
+     "fa": "آن کاپشن قرمز پشت ویترین چند است؟",
+     "note": "بعد از die در نومیناتیو: rote با -e"
+    },
+    {
+     "de": "Frohe Weihnachten und ein gutes neues Jahr!",
+     "fa": "کریسمس مبارک و سال نو خوبی داشته باشید!",
+     "note": "ein gutes neues Jahr: خنثی، پسوند -es"
+    },
+    {
+     "de": "Wir suchen eine günstige Wohnung in der Nähe.",
+     "fa": "دنبال یک آپارتمان ارزان در همین نزدیکی هستیم.",
+     "note": "eine günstige: مؤنث آکوزاتیو، پسوند -e"
+    },
+    {
+     "de": "Hast du den neuen Kollegen schon kennengelernt?",
+     "fa": "با همکار جدید آشنا شدی؟",
+     "note": "den neuen Kollegen: مذکر آکوزاتیو، پسوند -en"
+    }
    ]
   },
   {
@@ -957,6 +984,33 @@
      "Der Ring gehört meiner Oma.",
      "مفعول فقط Dativ"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Können Sie mir bitte eine Quittung geben?",
+     "fa": "می‌شود لطفاً یک رسید به من بدهید؟",
+     "note": "mir (داتیو، شخص) + eine Quittung (آکوزاتیو، چیز)"
+    },
+    {
+     "de": "Kann ich Ihnen helfen?",
+     "fa": "می‌توانم کمکتان کنم؟",
+     "note": "helfen همیشه با داتیو: Ihnen"
+    },
+    {
+     "de": "Wem gehört der Schirm hier?",
+     "fa": "این چتر مال کیست؟",
+     "note": "gehören + داتیو؛ پرسش با wem"
+    },
+    {
+     "de": "Die Wohnung gefällt mir sehr gut.",
+     "fa": "آپارتمان را خیلی دوست دارم.",
+     "note": "gefallen: چیز فاعل است، شخص داتیو (mir)"
+    },
+    {
+     "de": "Was schenkst du deinem Vater zum Geburtstag?",
+     "fa": "برای تولد پدرت چه هدیه‌ای می‌دهی؟",
+     "note": "schenken: deinem Vater داتیو، was آکوزاتیو"
+    }
    ]
   }
  ],

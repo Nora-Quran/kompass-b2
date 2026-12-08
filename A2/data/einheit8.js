@@ -921,6 +921,33 @@
      "Wenn ich Zeit habe, lerne ich.",
      "جمله‌ی اصلی با فعل شروع می‌شود"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wenn du Zeit hast, ruf mich bitte an.",
+     "fa": "اگر وقت داشتی، لطفاً به من زنگ بزن.",
+     "note": "wenn برای شرط؛ فعل hast در آخر جمله‌ی وابسته"
+    },
+    {
+     "de": "Als ich nach Deutschland kam, sprach ich kein Deutsch.",
+     "fa": "وقتی به آلمان آمدم، اصلاً آلمانی بلد نبودم.",
+     "note": "als: یک بار مشخص در گذشته"
+    },
+    {
+     "de": "Wenn Sie Fragen haben, schreiben Sie mir einfach.",
+     "fa": "اگر سؤالی داشتید، راحت برایم بنویسید.",
+     "note": "پایان رایج ایمیل؛ بعد از جمله‌ی wenn فعل اول می‌آید"
+    },
+    {
+     "de": "Immer wenn ich Deutsch spreche, werde ich nervös.",
+     "fa": "هر وقت آلمانی حرف می‌زنم، دستپاچه می‌شوم.",
+     "note": "immer wenn: کاری که تکرار می‌شود"
+    },
+    {
+     "de": "Als ich angerufen habe, war leider niemand da.",
+     "fa": "وقتی زنگ زدم، متأسفانه کسی نبود.",
+     "note": "als + Perfekt: یک اتفاق مشخص در گذشته"
+    }
    ]
   },
   {
@@ -1028,6 +1055,33 @@
      "…, wann der Kurs beginnt.",
      "نقطه، نه علامت سؤال"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wissen Sie, wann der nächste Bus kommt?",
+     "fa": "می‌دانید اتوبوس بعدی کی می‌آید؟",
+     "note": "کلمه‌ی پرسشی + فعل در آخر جمله"
+    },
+    {
+     "de": "Können Sie mir sagen, wo hier die Toilette ist?",
+     "fa": "می‌شود بگویید دستشویی کجاست؟",
+     "note": "پرسش مؤدبانه: wo … ist"
+    },
+    {
+     "de": "Ich weiß noch nicht, ob ich morgen kommen kann.",
+     "fa": "هنوز نمی‌دانم فردا می‌توانم بیایم یا نه.",
+     "note": "ob برای پرسش بله یا نه؛ فعل صرف‌شده آخر"
+    },
+    {
+     "de": "Weißt du, wie viel das Ticket kostet?",
+     "fa": "می‌دانی بلیت چند است؟",
+     "note": "wie viel … kostet؛ فعل در آخر"
+    },
+    {
+     "de": "Darf ich fragen, ob die Stelle noch frei ist?",
+     "fa": "می‌توانم بپرسم این موقعیت شغلی هنوز خالی است؟",
+     "note": "ob بعد از Darf ich fragen؛ در تماس با شرکت"
+    }
    ]
   }
  ],

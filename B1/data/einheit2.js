@@ -3045,6 +3045,33 @@
      "Die Küche, die wir renoviert haben, ist neu.",
      "فعل آخر؛ دو ویرگول"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ist das der Bus, der zum Hauptbahnhof fährt?",
+     "fa": "این همان اتوبوسی است که به ایستگاه مرکزی می‌رود؟",
+     "note": "der: ضمیر موصولی در حالت فاعلی (Nominativ)"
+    },
+    {
+     "de": "Das ist die Kollegin, von der ich dir erzählt habe.",
+     "fa": "این همان همکاری است که درباره‌اش برایت تعریف کرده بودم.",
+     "note": "حرف اضافه + ضمیر موصولی: von der (Dativ)"
+    },
+    {
+     "de": "Die Frau, der ich die Schlüssel gegeben habe, wohnt im Erdgeschoss.",
+     "fa": "زنی که کلیدها را به او دادم، در طبقهٔ همکف زندگی می‌کند.",
+     "note": "der اینجا Dativ مؤنث است: «به او» دادم"
+    },
+    {
+     "de": "Leider haben wir die Wohnung, die wir gestern besichtigt haben, nicht bekommen.",
+     "fa": "متأسفانه آپارتمانی را که دیروز دیدیم، به ما ندادند.",
+     "note": "die: ضمیر موصولی مفعولی (Akkusativ)؛ فعل در آخر جملهٔ موصولی"
+    },
+    {
+     "de": "Kennst du ein Café, wo man in Ruhe arbeiten kann?",
+     "fa": "کافه‌ای سراغ داری که بشود در آن با آرامش کار کرد؟",
+     "note": "wo برای مکان، به جای in dem"
+    }
    ]
   },
   {
@@ -3254,6 +3281,33 @@
      "über den Tisch",
      "فقط مذکر تغییر می‌کند"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Stell die Milch bitte gleich in den Kühlschrank.",
+     "fa": "لطفاً شیر را همین الان بگذار توی یخچال.",
+     "note": "stellen + wohin؟ → in den (Akkusativ)"
+    },
+    {
+     "de": "Ihr Paket steht im Hausflur neben den Briefkästen.",
+     "fa": "بستهٔ شما در راهروی ساختمان کنار صندوق‌های پست است.",
+     "note": "stehen + wo؟ → Dativ: neben den Briefkästen"
+    },
+    {
+     "de": "Wohin soll ich meine Jacke hängen? – Häng sie einfach an die Garderobe.",
+     "fa": "کاپشنم را کجا آویزان کنم؟ – همین‌طوری به جالباسی آویزانش کن.",
+     "note": "hängen با wohin؟ + Akkusativ: an die Garderobe"
+    },
+    {
+     "de": "Mein Handy lag die ganze Zeit unter dem Sofa.",
+     "fa": "گوشی‌ام تمام مدت زیر مبل بود.",
+     "note": "liegen (lag) + wo؟ → unter dem (Dativ)"
+    },
+    {
+     "de": "Können Sie den Karton bitte auf den Tisch legen?",
+     "fa": "ممکن است لطفاً کارتن را روی میز بگذارید؟",
+     "note": "legen: حرکت → auf den؛ liegen: حالت → auf dem"
+    }
    ]
   }
  ],

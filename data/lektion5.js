@@ -9374,6 +9374,33 @@
      "Infolge von Frost ruhen die Arbeiten.",
      "سبک اسمی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich kann heute nicht kommen, weil mein Kind Fieber hat.",
+     "fa": "امروز نمی‌توانم بیایم، چون بچه‌ام تب دارد.",
+     "note": "بعد از weil فعل صرف‌شده به آخر جمله می‌رود"
+    },
+    {
+     "de": "Der Zug hat Verspätung, deshalb komme ich etwas später.",
+     "fa": "قطار تأخیر دارد، برای همین کمی دیرتر می‌آیم.",
+     "note": "deshalb در جایگاه اول، فعل بلافاصله بعد از آن"
+    },
+    {
+     "de": "Morgen soll es stürmen, trotzdem findet das Fußballspiel statt.",
+     "fa": "قرار است فردا طوفان شود، با این حال مسابقهٔ فوتبال برگزار می‌شود.",
+     "note": "trotzdem جایگاه اول را می‌گیرد؛ پیشوند جداشدنی در آخر"
+    },
+    {
+     "de": "Obwohl es draußen regnet, gehen wir spazieren.",
+     "fa": "با این‌که بیرون باران می‌بارد، به پیاده‌روی می‌رویم.",
+     "note": "اول جملهٔ فرعی، بعد بلافاصله فعل جملهٔ اصلی"
+    },
+    {
+     "de": "Ich weiß nicht, ob die Heizung morgen repariert wird.",
+     "fa": "نمی‌دانم شوفاژ فردا تعمیر می‌شود یا نه.",
+     "note": "ob + فعل صرف‌شده در آخر: repariert wird"
+    }
    ]
   },
   {
@@ -9506,6 +9533,33 @@
      "Bei Frost …",
      "سبک اسمی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wenn Sie Fragen haben, rufen Sie mich einfach an.",
+     "fa": "اگر سؤالی داشتید، راحت به من زنگ بزنید.",
+     "note": "wenn + فعل در آخر؛ جملهٔ اصلی با فعل شروع می‌شود"
+    },
+    {
+     "de": "Falls es morgen schneit, arbeite ich von zu Hause.",
+     "fa": "اگر فردا برف ببارد، از خانه کار می‌کنم.",
+     "note": "falls = در صورتی که؛ برای احتمال کمتر"
+    },
+    {
+     "de": "Bei schlechtem Wetter fällt das Grillfest leider aus.",
+     "fa": "در صورت هوای بد، مهمانی کباب متأسفانه لغو می‌شود.",
+     "note": "bei + Dativ به جای جملهٔ wenn"
+    },
+    {
+     "de": "Sollte der Flug ausfallen, buchen wir sofort ein Hotel.",
+     "fa": "اگر پرواز لغو شود، فوراً یک هتل رزرو می‌کنیم.",
+     "note": "sollte در اول جمله به جای wenn یا falls"
+    },
+    {
+     "de": "Du bekommst Rabatt, vorausgesetzt, dass du einen Studentenausweis hast.",
+     "fa": "تخفیف می‌گیری، به شرط این‌که کارت دانشجویی داشته باشی.",
+     "note": "vorausgesetzt, dass = به شرط این‌که"
+    }
    ]
   },
   {
@@ -9640,6 +9694,33 @@
      "Die Dürre hat zur Folge, dass …",
      "باعث می‌شود که"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich war so müde, dass ich im Bus eingeschlafen bin.",
+     "fa": "آن‌قدر خسته بودم که در اتوبوس خوابم برد.",
+     "note": "so + صفت ... dass برای بیان نتیجه"
+    },
+    {
+     "de": "Die Straße war gesperrt, sodass wir einen Umweg fahren mussten.",
+     "fa": "خیابان بسته بود، در نتیجه مجبور شدیم از راه دیگری برویم.",
+     "note": "sodass + فعل صرف‌شده در آخر جمله"
+    },
+    {
+     "de": "Es hat die ganze Nacht geschneit, deshalb fallen heute viele Züge aus.",
+     "fa": "تمام شب برف بارید، برای همین امروز خیلی از قطارها لغو می‌شوند.",
+     "note": "deshalb: فعل بلافاصله بعد از آن می‌آید"
+    },
+    {
+     "de": "Der Kurs war voll, folglich musste ich mich für den nächsten anmelden.",
+     "fa": "کلاس پر بود، در نتیجه مجبور شدم برای دورهٔ بعدی ثبت‌نام کنم.",
+     "note": "folglich = در نتیجه؛ کمی رسمی‌تر"
+    },
+    {
+     "de": "Der Koffer ist zu schwer, als dass ich ihn allein tragen könnte.",
+     "fa": "چمدان سنگین‌تر از آن است که بتوانم تنهایی حملش کنم.",
+     "note": "zu + صفت، als dass + Konjunktiv II: نتیجهٔ ناممکن"
+    }
    ]
   },
   {
@@ -9783,6 +9864,33 @@
      "Wald [t], Wälder [d]",
      "املا ثابت، صدا سخت"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Vielen Dank für Ihre Freundlichkeit und Ihre Hilfe.",
+     "fa": "از لطف و کمکتان خیلی ممنونم.",
+     "note": "freundlich + -keit → die Freundlichkeit"
+    },
+    {
+     "de": "Pünktlichkeit ist meinem Chef extrem wichtig.",
+     "fa": "وقت‌شناسی برای رئیسم فوق‌العاده مهم است.",
+     "note": "pünktlich + -keit؛ اسم‌های -keit همیشه مؤنث‌اند"
+    },
+    {
+     "de": "Die Gesundheit geht vor, bleib heute lieber zu Hause.",
+     "fa": "سلامتی مقدم است، امروز بهتر است خانه بمانی.",
+     "note": "gesund + -heit → die Gesundheit"
+    },
+    {
+     "de": "Die Schwierigkeit liegt nicht in der Technik, sondern in der Organisation.",
+     "fa": "مشکل در فناوری نیست، بلکه در سازماندهی است.",
+     "note": "schwierig + -keit؛ Technik و Organisation کلمات علمی‌فنی‌اند"
+    },
+    {
+     "de": "Die Geschwindigkeit des Internets ist hier leider eine Katastrophe.",
+     "fa": "سرعت اینترنت این‌جا متأسفانه افتضاح است.",
+     "note": "geschwind + -igkeit → die Geschwindigkeit"
+    }
    ]
   }
  ],

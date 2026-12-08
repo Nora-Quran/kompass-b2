@@ -844,6 +844,33 @@
      "Er hat mich abgeholt.",
      "ge در وسط"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich habe den Termin vergessen.",
+     "fa": "قرار را فراموش کردم.",
+     "note": "haben + Partizip II در آخر جمله (vergessen بدون ge)"
+    },
+    {
+     "de": "Wir sind gestern ins Kino gegangen.",
+     "fa": "دیروز رفتیم سینما.",
+     "note": "فعل حرکتی gehen با sein"
+    },
+    {
+     "de": "Hast du schon gegessen?",
+     "fa": "غذا خوردی؟",
+     "note": "haben + gegessen؛ تعارف رایج بین دوستان"
+    },
+    {
+     "de": "Der Zug ist pünktlich angekommen.",
+     "fa": "قطار به‌موقع رسید.",
+     "note": "فعل جداشدنی: an + ge + kommen، با sein"
+    },
+    {
+     "de": "Haben Sie meine E-Mail bekommen?",
+     "fa": "ایمیلم به دست‌تان رسید؟",
+     "note": "bekommen بدون ge؛ جمله‌ی رایج در تلفن و ایمیل"
+    }
    ]
   },
   {
@@ -951,6 +978,33 @@
      "Sie hatten keinen Koffer.",
      "مثل wir"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Wie war dein Wochenende?",
+     "fa": "آخر هفته‌ات چطور بود؟",
+     "note": "war: گذشته‌ی sein برای er/sie/es"
+    },
+    {
+     "de": "Ich hatte gestern Kopfschmerzen.",
+     "fa": "دیروز سردرد داشتم.",
+     "note": "hatte: گذشته‌ی haben برای ich"
+    },
+    {
+     "de": "Das Essen war sehr lecker.",
+     "fa": "غذا خیلی خوشمزه بود.",
+     "note": "war؛ برای تعریف از غذا بعد از مهمانی"
+    },
+    {
+     "de": "Hatten Sie einen Termin?",
+     "fa": "وقت قبلی داشتید؟",
+     "note": "Sie + hatten؛ در مطب یا اداره"
+    },
+    {
+     "de": "Wir waren letzte Woche krank.",
+     "fa": "ما هفته‌ی پیش مریض بودیم.",
+     "note": "wir + waren"
+    }
    ]
   }
  ],

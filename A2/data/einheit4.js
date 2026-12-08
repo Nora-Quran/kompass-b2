@@ -927,6 +927,33 @@
      "der beliebteste Star",
      "بدون am"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Haben Sie das auch eine Nummer größer?",
+     "fa": "این را یک سایز بزرگ‌تر هم دارید؟",
+     "note": "größer: تفضیلی با Umlaut؛ در فروشگاه لباس"
+    },
+    {
+     "de": "Mit dem Fahrrad bist du schneller als mit dem Bus.",
+     "fa": "با دوچرخه زودتر از اتوبوس می‌رسی.",
+     "note": "صفت تفضیلی + als"
+    },
+    {
+     "de": "Am liebsten trinke ich grünen Tee.",
+     "fa": "از همه بیشتر چای سبز دوست دارم.",
+     "note": "gern → lieber → am liebsten"
+    },
+    {
+     "de": "Welches Handy ist am günstigsten?",
+     "fa": "کدام گوشی از همه ارزان‌تر است؟",
+     "note": "صفت عالی: am + صفت + sten"
+    },
+    {
+     "de": "Können Sie bitte etwas langsamer sprechen?",
+     "fa": "می‌شود لطفاً کمی آهسته‌تر صحبت کنید؟",
+     "note": "langsamer: جمله‌ی نجات‌بخش در گفتگو"
+    }
    ]
   },
   {
@@ -1040,6 +1067,33 @@
      "größer als ich",
      "ضمیر فاعلی"
     ]
+   ],
+   "alltag": [
+    {
+     "de": "Das ist viel teurer als gedacht.",
+     "fa": "این خیلی گران‌تر از چیزی است که فکر می‌کردم.",
+     "note": "تفاوت: صفت تفضیلی + als"
+    },
+    {
+     "de": "Ich bin genauso alt wie du.",
+     "fa": "من هم‌سن تو هستم.",
+     "note": "برابری: genauso + صفت ساده + wie"
+    },
+    {
+     "de": "Der neue Job ist viel besser als der alte.",
+     "fa": "کار جدید خیلی بهتر از قبلی است.",
+     "note": "besser als: تفضیلی بی‌قاعده‌ی gut"
+    },
+    {
+     "de": "Das schmeckt fast so gut wie bei meiner Mutter.",
+     "fa": "تقریباً به خوشمزگی دستپخت مادرم است.",
+     "note": "so + صفت ساده + wie؛ برای تعریف از غذا"
+    },
+    {
+     "de": "Ihr Angebot ist leider nicht so günstig wie das andere.",
+     "fa": "متأسفانه پیشنهاد شما به ارزانی آن یکی نیست.",
+     "note": "نفی برابری: nicht so + صفت + wie"
+    }
    ]
   }
  ],
