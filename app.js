@@ -483,8 +483,44 @@
     ? `<div class="banner"><b>Fehler-Training</b> · <span class="fa">مرور اشتباه‌ها — هر کلمه‌ای را درست جواب بدهی از فهرست حذف می‌شود.</span>
         <button class="link" data-goto="mistakes">Zurück zur Fehlerliste</button></div>` : "";
 
+  // ---------- verb forms on cards (Präteritum, Perfekt) ----------
+  let verbIdx = null;
+  function cardVerb(c) {
+    if (!window.VERBEN || !window.Konjugation) return null;
+    if (!verbIdx) { verbIdx = new Map(); window.VERBEN.forEach(v => { if (!verbIdx.has(v.inf)) verbIdx.set(v.inf, []); verbIdx.get(v.inf).push(v); }); }
+    if (/^(der|die|das)\s/i.test(c.w.trim())) return null;
+    const part = sayWord(c.w).split(",")[0].trim();
+    const refl = /^sich\s/.test(part);
+    const w = part.replace(/^sich\s+/, "").split(/\s+/)[0];
+    const cands = verbIdx.get(w); if (!cands) return null;
+    return cands.find(x => !!x.refl === refl) || cands[0];
+  }
+  const vformCache = new Map();
+  function verbForms(c) {
+    if (vformCache.has(c.id)) return vformCache.get(c.id);
+    let r = null;
+    try {
+      const v = cardVerb(c);
+      if (v) {
+        const k = window.Konjugation.conjugate(v);
+        const row = id => { const t = k.tenses.find(x => x.id === id); return t ? t.rows[2][1] : ""; };
+        r = { prt: row("prt"), perf: row("perf") };
+        if (!r.prt || !r.perf) r = null;
+      }
+    } catch (e) { r = null; }
+    vformCache.set(c.id, r);
+    return r;
+  }
+  function verbFormsHtml(c, compact) {
+    const f = verbForms(c); if (!f) return "";
+    const one = (lab, fa, x) => `<span class="vf"><span class="vf-l">${lab} <span class="fa">${fa}</span></span> <b>er ${esc(x)}</b> ${sayBtn("er " + x)}</span>`;
+    return `<div class="${compact ? "vforms compact" : "row vforms"}">${compact ? "" : `<div class="lab">Verbformen · <span class="fa">شکل‌های فعل</span></div>`}
+      ${one("Präteritum", "گذشته‌ی ساده", f.prt)}${one("Perfekt", "گذشته‌ی نقلی", f.perf)}</div>`;
+  }
+
   function backDetails(c) {
     return `
+      ${verbFormsHtml(c)}
       <div class="row"><div class="lab">Synonym(e) ${sayBtn(sayText(c.syn))}</div><div class="syn">${esc(c.syn)}</div></div>
       <div class="row"><div class="lab">Beispiel ${sayBtn(c.de, "say", "Satz vorlesen (B)")} <span class="hint-tap">· Wort antippen = Bedeutung</span></div>
         <div class="ex">${sent(c.de)}</div><div class="exfa fa">${esc(c.fas)}</div></div>
@@ -796,6 +832,11 @@
             </section>`).join("")}
           ${t.table ? `<div class="lab" style="margin-top:14px">Überblick · <span class="fa">جمع‌بندی</span></div>
             <div class="tbl-wrap"><table class="gtable">${t.table.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td><i>${esc(r[2])}</i> ${sayBtn(r[2].replace(/…/g, " ").replace(/→/g, ". "))}</td><td class="fa">${esc(r[3])}</td></tr>`).join("")}</table></div>` : ""}
+          ${(t.alltag || []).length ? `<div class="alltag">
+            <div class="al-head"><div class="lab">Im Alltag · 5 nützliche Sätze <span class="fa">۵ جمله‌ی کاربردی روزانه با همین گرامر</span></div>
+              <button class="btn small" data-alplay="${t.id}">▶ Alle anhören</button></div>
+            <ol class="al-list">${t.alltag.map(x => `<li><div class="d-de">${sent(x.de)} ${sayBtn(x.de)}</div><div class="fa d-fa">${esc(x.fa)}</div>${x.note ? `<div class="fa d-note">💡 ${esc(x.note)}</div>` : ""}</li>`).join("")}</ol>
+          </div>` : ""}
           <div class="actions-left"><button class="btn primary" data-startq="${t.id}">Übungen zu „${esc(t.title)}“</button></div>
         </article>`).join("") +
         `<div class="actions" style="justify-content:center;display:flex;margin-top:12px"><button class="btn primary" data-startq="">Alle Übungen starten · <span class="fa">شروع همه‌ی تمرین‌ها</span></button></div>`;
@@ -805,6 +846,11 @@
     }
     app.querySelectorAll("[data-gv]").forEach(b => b.onclick = () => { state.gview = b.dataset.gv; if (state.gview === "quiz") state.gquiz = null; renderGrammar(); });
     app.querySelectorAll("[data-startq]").forEach(b => b.onclick = () => startQuiz(b.dataset.startq));
+    app.querySelectorAll("[data-alplay]").forEach(b => b.onclick = async () => {
+      const t = topics.find(x => x.id === b.dataset.alplay); if (!t) return;
+      stopPlay(); const tok = state.play.token;
+      for (const x of t.alltag) { if (tok !== state.play.token || state.mode !== "grammar") return; await utter(x.de); await wait(600 / store.rate); }
+    });
     bindCommon(app);
   }
   function startQuiz(topic, onlyQs) {
@@ -971,7 +1017,7 @@
           <button class="tool star ${store.starred[c.id] ? "on" : ""}" data-star="${c.id}" title="Markieren">★</button>
           <div><div class="w">${esc(c.w)}${store.known[c.id] ? '<span class="known-dot" title="gelernt"></span>' : ""}
             ${hasTTS ? `<button class="say" data-say="${esc(cleanWord(c.w))}">🔊</button>` : ""}</div>
-            <div class="m fa" style="text-align:left">${esc(c.fa)}</div><div class="s">≈ ${esc(c.syn)}</div></div>
+            <div class="m fa" style="text-align:left">${esc(c.fa)}</div><div class="s">≈ ${esc(c.syn)}</div>${verbFormsHtml(c, true)}</div>
           <div class="col2"><div class="e">${sent(c.de)} ${sayBtn(c.de)}</div><div class="ef fa">${esc(c.fas)}</div>${collHtml(c, true)}</div>
         </div>`;
       });
@@ -1521,13 +1567,15 @@
     const add = (set, t) => { t = t && studioKey(t); if (t) set.add(t); };
     for (const L of LESSONS) {
       for (const c of L.cards) {
-        add(de, sayWord(c.w)); add(de, cleanWord(c.w)); add(de, sayText(c.syn)); add(de, c.de); add(fa, c.fa);
+        add(de, sayWord(c.w)); add(de, cleanWord(c.w));
+        const vf = verbForms(c); if (vf) { add(de, "er " + vf.prt); add(de, "er " + vf.perf); } add(de, sayText(c.syn)); add(de, c.de); add(fa, c.fa);
         for (const [d] of c.c || []) add(de, sayText(d));
         const n = parseNoun(c.w); if (n && n.noun) add(de, n.arts[0] + " " + n.noun);
       }
       for (const t of L.grammar || []) {
         for (const r of t.rules || []) for (const [d] of r.ex || []) add(de, d.replace(/…/g, " ").replace(/→/g, ". "));
         for (const r of t.table || []) add(de, String(r[2]).replace(/…/g, " ").replace(/→/g, ". "));
+        for (const x of t.alltag || []) add(de, x.de);
       }
       for (const q of L.quiz || []) add(de, fullSentence(q));
     }

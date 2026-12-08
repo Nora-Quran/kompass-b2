@@ -366,3 +366,20 @@ select, .icon-btn { background: var(--panel); border: 1px solid var(--line); bor
 .hr-opts { display: grid; gap: 6px; }
 .hr-opts .choice { text-align: left; }
 .hr-expl { text-align: right; margin-top: 6px; font-size: 14.5px; color: var(--fa); }
+/* verb forms on cards */
+.vforms { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; }
+.vforms .lab { flex-basis: 100%; }
+.vf { display: inline-flex; align-items: center; gap: 6px; background: var(--brand-soft); border-radius: 10px; padding: 4px 10px; }
+.vf-l { color: var(--muted); font-size: 12.5px; }
+.vf-l .fa { font-size: 11.5px; }
+.vforms.compact { margin-top: 6px; gap: 4px 8px; }
+.vforms.compact .vf { padding: 2px 8px; font-size: 13.5px; }
+/* everyday sentences in grammar topics */
+.alltag { margin-top: 16px; padding: 12px 14px; border-radius: 14px; background: var(--brand-soft); }
+.al-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.al-head .lab { margin: 0; }
+.al-head .lab .fa { display: inline-block; margin-inline-start: 6px; }
+.al-list { margin: 8px 0 0; padding-left: 22px; }
+.al-list li { padding: 8px 0; border-top: 1px solid var(--line); }
+.al-list li:first-child { border-top: 0; }
+.btn.small { padding: 6px 12px; font-size: 13.5px; }
