@@ -1734,5 +1734,372 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Wortbildung: Nomen aus Verben und Adjektiven",
+   "title_fa": "واژه‌سازی: ساختن اسم از فعل و صفت",
+   "goal_de": "Wissenschaftliche Texte verwenden viele Nomen, die aus Verben oder Adjektiven gebildet sind: Aus „forschen“ wird „die Forschung“, aus „erkennen“ „die Erkenntnis“, aus „genau“ „die Genauigkeit“. Wer die wichtigsten Endungen und ihr Genus kennt, versteht Fachtexte schneller und kann selbst im Nominalstil schreiben.",
+   "goal_fa": "متن‌های علمی پر از اسم‌هایی هستند که از فعل یا صفت ساخته شده‌اند: از forschen می‌شود die Forschung، از erkennen می‌شود die Erkenntnis و از genau می‌شود die Genauigkeit. کسی که پسوندهای مهم و جنس دستوری آن‌ها را بشناسد، متن‌های تخصصی را سریع‌تر می‌فهمد و خودش هم می‌تواند به سبک اسمی (Nominalstil) بنویسد.",
+   "rules": [
+    {
+     "head": "Verb + -ung → feminines Nomen",
+     "de": "Die produktivste Endung ist -ung. Man nimmt den Verbstamm und hängt -ung an; das Nomen ist immer feminin und bildet den Plural auf -en. Beispiele aus dem Kapitel: forschen → die Forschung, entdecken → die Entdeckung, entwickeln → die Entwicklung, veröffentlichen → die Veröffentlichung, beobachten → die Beobachtung, fördern → die Förderung, (schluss)folgern → die Schlussfolgerung.",
+     "fa": "پربارترین پسوند ‎-ung‎ است: ستاک فعل را می‌گیریم و ‎-ung‎ را به آن اضافه می‌کنیم. این اسم‌ها همیشه مؤنث‌اند و جمع آن‌ها با ‎-en‎ ساخته می‌شود. نمونه‌های این فصل: forschen → die Forschung، entdecken → die Entdeckung، entwickeln → die Entwicklung، veröffentlichen → die Veröffentlichung، beobachten → die Beobachtung، fördern → die Förderung.",
+     "ex": [
+      [
+       "Die Entdeckung des Virus gelang einem kleinen Team in Hamburg.",
+       "کشف این ویروس کار یک گروه کوچک در هامبورگ بود."
+      ],
+      [
+       "Ihre Beobachtungen hat die Biologin in einem Feldtagebuch festgehalten.",
+       "زیست‌شناس مشاهداتش را در دفترچه‌ی میدانی ثبت کرده است."
+      ]
+     ]
+    },
+    {
+     "head": "Verben auf -ieren → -ation, -e, -at, -ment",
+     "de": "Viele Fremdwörter auf -ieren haben ein Nomen mit eigener Endung: dokumentieren → die Dokumentation, recherchieren → die Recherche, analysieren → die Analyse, zitieren → das Zitat, experimentieren → das Experiment. Nomen auf -ation und -e sind feminin, Nomen auf -at und -ment meist neutral.",
+     "fa": "بسیاری از فعل‌های بیگانه با ‎-ieren‎ اسمی با پسوند خاص خود دارند: dokumentieren → die Dokumentation، recherchieren → die Recherche، analysieren → die Analyse، zitieren → das Zitat، experimentieren → das Experiment. اسم‌های ‎-ation‎ و ‎-e‎ مؤنث‌اند و اسم‌های ‎-at‎ و ‎-ment‎ معمولاً خنثی.",
+     "ex": [
+      [
+       "Eine sorgfältige Recherche in Datenbanken spart später viel Zeit.",
+       "یک جست‌وجوی دقیق در پایگاه‌های داده بعداً وقت زیادی صرفه‌جویی می‌کند."
+      ],
+      [
+       "Das Experiment musste wegen eines Messfehlers wiederholt werden.",
+       "آزمایش به دلیل یک خطای اندازه‌گیری باید تکرار می‌شد."
+      ]
+     ]
+    },
+    {
+     "head": "-nis und Nomen ohne Endung (Verbstamm)",
+     "de": "Manche Nomen enden auf -nis (erkennen → die Erkenntnis, Plural -se). Andere bestehen nur aus dem Verbstamm, oft maskulin und manchmal mit Vokalwechsel: beweisen → der Beweis, belegen → der Beleg, schließen → der Schluss, durchbrechen → der Durchbruch. Diese Formen muss man mit Artikel lernen.",
+     "fa": "برخی اسم‌ها با ‎-nis‎ تمام می‌شوند (erkennen → die Erkenntnis، جمع ‎-se‎). برخی دیگر فقط از ستاک فعل ساخته شده‌اند، اغلب مذکرند و گاهی مصوتشان تغییر می‌کند: beweisen → der Beweis، belegen → der Beleg، schließen → der Schluss، durchbrechen → der Durchbruch. این شکل‌ها را باید همراه حرف تعریف حفظ کرد.",
+     "ex": [
+      [
+       "Die Studie liefert einen klaren Beleg für die Wirkung des Medikaments.",
+       "این پژوهش شاهد روشنی برای اثر این دارو ارائه می‌دهد."
+      ],
+      [
+       "Aus den Messdaten zog das Team einen überraschenden Schluss.",
+       "گروه از داده‌های اندازه‌گیری نتیجه‌ی شگفت‌انگیزی گرفت."
+      ]
+     ]
+    },
+    {
+     "head": "Nomen aus Adjektiven: -heit, -keit, -ität",
+     "de": "Aus Adjektiven entstehen feminine Nomen auf -heit, -keit oder (bei Fremdwörtern) -ität: genau → die Genauigkeit, wissenschaftlich → die Wissenschaftlichkeit, objektiv → die Objektivität, interdisziplinär → die Interdisziplinarität. -keit steht meist nach -ig, -lich, -bar und -sam. Umgekehrt bildet -lich Adjektive aus Nomen: die Naturwissenschaft → naturwissenschaftlich.",
+     "fa": "از صفت‌ها اسم‌های مؤنث با ‎-heit‎، ‎-keit‎ یا در واژه‌های بیگانه ‎-ität‎ ساخته می‌شود: genau → die Genauigkeit، wissenschaftlich → die Wissenschaftlichkeit، objektiv → die Objektivität. ‎-keit‎ معمولاً بعد از ‎-ig‎، ‎-lich‎، ‎-bar‎ و ‎-sam‎ می‌آید. برعکس، ‎-lich‎ از اسم صفت می‌سازد: die Naturwissenschaft → naturwissenschaftlich.",
+     "ex": [
+      [
+       "Gutachter prüfen vor allem die Objektivität und Genauigkeit der Messungen.",
+       "داوران پیش از هر چیز عینیت و دقت اندازه‌گیری‌ها را بررسی می‌کنند."
+      ],
+      [
+       "Die Interdisziplinarität des Projekts verbindet Medizin und Informatik.",
+       "میان‌رشته‌ای بودن این پروژه پزشکی و انفورماتیک را به هم پیوند می‌دهد."
+      ]
+     ]
+    },
+    {
+     "head": "Nominalstil: Verb + Objekt → Nomen + Genitiv",
+     "de": "In wissenschaftlichen Texten wird aus einer Verbgruppe oft eine Nominalgruppe: Das Objekt wird zum Genitivattribut. „Daten auswerten“ → „die Auswertung der Daten“, „eine Studie durchführen“ → „die Durchführung einer Studie“, „Ergebnisse veröffentlichen“ → „die Veröffentlichung der Ergebnisse“.",
+     "fa": "در متن‌های علمی گروه فعلی اغلب به گروه اسمی تبدیل می‌شود و مفعول به مضاف‌الیه (Genitiv) بدل می‌گردد: «Daten auswerten» → «die Auswertung der Daten»، «eine Studie durchführen» → «die Durchführung einer Studie».",
+     "ex": [
+      [
+       "Die Auswertung der Daten dauerte länger als geplant.",
+       "تحلیل داده‌ها بیشتر از برنامه طول کشید."
+      ],
+      [
+       "Nach der Veröffentlichung der Ergebnisse begann eine heftige Debatte.",
+       "پس از انتشار نتایج، بحث داغی درگرفت."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "forschen → die Forschung",
+     "-ung, feminin",
+     "Die Forschung braucht Zeit.",
+     "پسوند ‎-ung‎ همیشه مؤنث"
+    ],
+    [
+     "entdecken → die Entdeckung",
+     "-ung, feminin",
+     "eine bahnbrechende Entdeckung",
+     "کشف"
+    ],
+    [
+     "veröffentlichen → die Veröffentlichung",
+     "-ung, feminin",
+     "die Veröffentlichung der Studie",
+     "انتشار؛ جمع: Veröffentlichungen"
+    ],
+    [
+     "beobachten → die Beobachtung",
+     "-ung, feminin",
+     "genaue Beobachtungen",
+     "مشاهده"
+    ],
+    [
+     "dokumentieren → die Dokumentation",
+     "-ieren → -ation, feminin",
+     "die Dokumentation der Versuche",
+     "مستندسازی"
+    ],
+    [
+     "recherchieren → die Recherche",
+     "-ieren → -e, feminin",
+     "eine gründliche Recherche",
+     "جست‌وجو و تحقیق منابع"
+    ],
+    [
+     "analysieren → die Analyse",
+     "-ieren → -e, feminin",
+     "die Analyse der Proben",
+     "تحلیل"
+    ],
+    [
+     "zitieren → das Zitat",
+     "-ieren → -at, neutral",
+     "ein korrektes Zitat",
+     "نقل قول"
+    ],
+    [
+     "experimentieren → das Experiment",
+     "-ieren → -ment, neutral",
+     "ein Experiment durchführen",
+     "آزمایش"
+    ],
+    [
+     "erkennen → die Erkenntnis",
+     "-nis, feminin, Pl. -se",
+     "neue Erkenntnisse gewinnen",
+     "یافته، شناخت"
+    ],
+    [
+     "beweisen → der Beweis",
+     "Verbstamm, maskulin",
+     "einen Beweis vorlegen",
+     "اثبات، مدرک"
+    ],
+    [
+     "belegen → der Beleg",
+     "Verbstamm, maskulin",
+     "ein Beleg für die These",
+     "شاهد، سند"
+    ],
+    [
+     "genau → die Genauigkeit",
+     "Adjektiv + -keit",
+     "die Genauigkeit der Messung",
+     "دقت"
+    ],
+    [
+     "objektiv → die Objektivität",
+     "Adjektiv + -ität",
+     "wissenschaftliche Objektivität",
+     "عینیت؛ پسوند بیگانه"
+    ],
+    [
+     "die Naturwissenschaft → naturwissenschaftlich",
+     "Nomen + -lich → Adjektiv",
+     "naturwissenschaftliche Fächer",
+     "جهت عکس: از اسم صفت می‌سازد"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Recherche für meine Bachelorarbeit hat fast zwei Monate gedauert.",
+     "fa": "جست‌وجوی منابع برای پایان‌نامه‌ی کارشناسی‌ام نزدیک دو ماه طول کشید.",
+     "note": "Recherche از recherchieren؛ مؤنث."
+    },
+    {
+     "de": "Neue Erkenntnisse der Hirnforschung verändern unser Bild vom Lernen.",
+     "fa": "یافته‌های تازه‌ی پژوهش مغز تصویر ما از یادگیری را تغییر می‌دهند.",
+     "note": "Erkenntnis با ‎-nis‎؛ جمع Erkenntnisse."
+    },
+    {
+     "de": "Für diese Behauptung fehlt bisher jeder Beleg.",
+     "fa": "برای این ادعا تاکنون هیچ شاهدی وجود ندارد.",
+     "note": "Beleg مذکر و فقط ستاک فعل belegen است."
+    },
+    {
+     "de": "Die Durchführung der Umfrage übernimmt ein externes Institut.",
+     "fa": "اجرای این نظرسنجی را یک مؤسسه‌ی بیرونی بر عهده دارد.",
+     "note": "نمونه‌ی سبک اسمی: eine Umfrage durchführen → die Durchführung der Umfrage."
+    },
+    {
+     "de": "Genauigkeit ist im Labor wichtiger als Schnelligkeit.",
+     "fa": "در آزمایشگاه دقت مهم‌تر از سرعت است.",
+     "note": "genau → Genauigkeit، schnell → Schnelligkeit."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L3-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „entdecken“?",
+   "opts": [
+    "die Entdeckung",
+    "die Entdeckheit",
+    "der Entdeck",
+    "die Entdecknis"
+   ],
+   "a": 0,
+   "de": "„entdecken“ bildet das Nomen mit -ung: die Entdeckung.",
+   "fa": "entdecken با ‎-ung‎ اسم می‌سازد: die Entdeckung."
+  },
+  {
+   "id": "L3-g2",
+   "t": "t1",
+   "type": "gap",
+   "q": "erkennen → die ___ (Nomen, Singular)",
+   "a": [
+    "Erkenntnis"
+   ],
+   "de": "Das Nomen zu „erkennen“ endet auf -nis: die Erkenntnis.",
+   "fa": "اسم فعل erkennen با ‎-nis‎ تمام می‌شود: die Erkenntnis."
+  },
+  {
+   "id": "L3-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welchen Artikel hat „Zitat“?",
+   "opts": [
+    "das",
+    "die",
+    "der",
+    "den"
+   ],
+   "a": 0,
+   "de": "Nomen auf -at sind meist neutral: das Zitat.",
+   "fa": "اسم‌های ‎-at‎ معمولاً خنثی‌اند: das Zitat."
+  },
+  {
+   "id": "L3-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "analysieren → die ___",
+   "a": [
+    "Analyse"
+   ],
+   "de": "Zu „analysieren“ gehört „die Analyse“ (Endung -e, feminin).",
+   "fa": "اسم مربوط به analysieren واژه‌ی die Analyse است (پسوند ‎-e‎، مؤنث)."
+  },
+  {
+   "id": "L3-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen ist maskulin?",
+   "opts": [
+    "Beweis",
+    "Veröffentlichung",
+    "Recherche",
+    "Dokumentation"
+   ],
+   "a": 0,
+   "de": "„der Beweis“ ist ein Nomen aus dem Verbstamm (maskulin); die anderen sind feminin.",
+   "fa": "der Beweis از ستاک فعل ساخته شده و مذکر است؛ بقیه مؤنث‌اند."
+  },
+  {
+   "id": "L3-g6",
+   "t": "t1",
+   "type": "gap",
+   "q": "genau → die ___ (Nomen)",
+   "a": [
+    "Genauigkeit"
+   ],
+   "de": "Das Adjektiv „genau“ bildet das Nomen mit -igkeit: die Genauigkeit.",
+   "fa": "صفت genau با ‎-igkeit‎ اسم می‌سازد: die Genauigkeit."
+  },
+  {
+   "id": "L3-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „objektiv“?",
+   "opts": [
+    "die Objektivität",
+    "die Objektivheit",
+    "die Objektivung",
+    "die Objektivnis"
+   ],
+   "a": 0,
+   "de": "Fremdwort-Adjektive bilden das Nomen oft mit -ität.",
+   "fa": "صفت‌های بیگانه اسم را اغلب با ‎-ität‎ می‌سازند."
+  },
+  {
+   "id": "L3-g8",
+   "t": "t1",
+   "type": "mc",
+   "q": "Nominalisieren Sie: „Die Forscher werten die Daten aus.“",
+   "opts": [
+    "die Auswertung der Daten",
+    "das Auswerten die Daten",
+    "die Daten auswertung",
+    "die Auswertung den Daten"
+   ],
+   "a": 0,
+   "de": "Das Akkusativobjekt wird im Nominalstil zum Genitiv: die Auswertung der Daten.",
+   "fa": "در سبک اسمی مفعول رایی به مضاف‌الیه (Genitiv) تبدیل می‌شود: die Auswertung der Daten."
+  },
+  {
+   "id": "L3-g9",
+   "t": "t1",
+   "type": "gap",
+   "q": "experimentieren → das ___",
+   "a": [
+    "Experiment"
+   ],
+   "de": "Das Nomen zu „experimentieren“ ist „das Experiment“ (-ment, neutral).",
+   "fa": "اسم experimentieren واژه‌ی das Experiment است (پسوند ‎-ment‎، خنثی)."
+  },
+  {
+   "id": "L3-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Adjektiv ist richtig aus „die Geisteswissenschaft“ gebildet?",
+   "opts": [
+    "geisteswissenschaftlich",
+    "geisteswissenschaftig",
+    "geisteswissenschaftbar",
+    "geisteswissenschaftsam"
+   ],
+   "a": 0,
+   "de": "Aus Nomen auf -schaft bildet man das Adjektiv mit -lich.",
+   "fa": "از اسم‌های ‎-schaft‎ صفت با ‎-lich‎ ساخته می‌شود."
+  },
+  {
+   "id": "L3-g11",
+   "t": "t1",
+   "type": "gap",
+   "q": "Eine Studie durchführen → die ___ einer Studie",
+   "a": [
+    "Durchführung"
+   ],
+   "de": "„durchführen“ + -ung → die Durchführung; das Objekt steht im Genitiv.",
+   "fa": "durchführen + ‎-ung‎ می‌شود die Durchführung و مفعول به Genitiv می‌رود."
+  },
+  {
+   "id": "L3-g12",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört NICHT zum Verb in Klammern?",
+   "opts": [
+    "der Beleg (beweisen)",
+    "die Dokumentation (dokumentieren)",
+    "der Schluss (schließen)",
+    "die Förderung (fördern)"
+   ],
+   "a": 0,
+   "de": "„der Beleg“ kommt von „belegen“; zu „beweisen“ gehört „der Beweis“.",
+   "fa": "der Beleg از belegen می‌آید؛ اسم beweisen واژه‌ی der Beweis است."
+  }
  ]
 });

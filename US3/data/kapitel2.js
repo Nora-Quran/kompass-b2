@@ -2289,5 +2289,310 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Ratschläge",
+   "title_fa": "عبارت‌های کاربردی: توصیه و پیشنهاد دادن",
+   "goal_de": "Mit diesen Redemitteln geben Sie Kommilitoninnen und Kommilitonen Tipps rund ums Studium: wo man günstig isst, wann man in die Sprechstunde geht oder welche Hochschule zu einem passt. Die meisten Ratschläge stehen im Konjunktiv II und klingen dadurch freundlich und nicht wie ein Befehl.",
+   "goal_fa": "با این عبارت‌ها به هم‌کلاسی‌ها درباره‌ی تحصیل در دانشگاه توصیه می‌کنید: کجا ارزان غذا بخورند، کی به ساعت مشاوره‌ی استاد بروند یا کدام دانشگاه برایشان مناسب است. بیشتر این توصیه‌ها با وجه شرطی (Konjunktiv II) بیان می‌شوند و به همین دلیل دوستانه‌اند، نه دستوری.",
+   "rules": [
+    {
+     "head": "„(Dann) solltest du …“ – der klassische Rat",
+     "de": "„sollte“ ist der Konjunktiv II von „sollen“ und die häufigste Form für einen Rat. Das Modalverb steht auf Position 2, der Infinitiv am Satzende. Mit „Vielleicht solltest du …“ wird der Rat noch etwas vorsichtiger.",
+     "fa": "«sollte» شکل Konjunktiv II فعل sollen و رایج‌ترین شکل توصیه است. فعل وجهی در جایگاه دوم و مصدر در آخر جمله می‌آید. با «Vielleicht solltest du …» توصیه محتاطانه‌تر می‌شود.",
+     "ex": [
+      [
+       "Dann solltest du in die Sprechstunde deines Betreuers gehen.",
+       "پس بهتر است به ساعت مشاوره‌ی استاد راهنمایت بروی."
+      ],
+      [
+       "Vielleicht solltest du dich in die Fachschaft wählen lassen.",
+       "شاید بهتر باشد خودت را برای شورای صنفی رشته نامزد کنی."
+      ]
+     ]
+    },
+    {
+     "head": "„Wenn ich du wäre, würde ich …“ / „An deiner Stelle würde ich …“",
+     "de": "Mit diesen Ausdrücken versetzen Sie sich in die Lage der anderen Person. Beide verwenden „würde + Infinitiv“; der Infinitiv steht am Ende. Bei „Wenn ich du wäre, …“ beginnt der Hauptsatz mit dem Verb „würde“, weil der wenn-Satz Position 1 besetzt.",
+     "fa": "با این عبارت‌ها خودتان را جای طرف مقابل می‌گذارید. هر دو با «würde + مصدر» ساخته می‌شوند و مصدر آخر جمله است. در «Wenn ich du wäre, …» جمله‌ی اصلی با فعل würde شروع می‌شود، چون جمله‌ی wenn جایگاه اول را گرفته است.",
+     "ex": [
+      [
+       "Wenn ich du wäre, würde ich den Excel-Kurs des Rechenzentrums besuchen.",
+       "اگر جای تو بودم، در دوره‌ی اکسل مرکز کامپیوتر دانشگاه شرکت می‌کردم."
+      ],
+      [
+       "An deiner Stelle würde ich mich rechtzeitig für die Exkursion anmelden.",
+       "من جای تو بودم، به‌موقع برای سفر علمی ثبت‌نام می‌کردم."
+      ]
+     ]
+    },
+    {
+     "head": "„Wie wäre es, wenn du … würdest?“ – ein Vorschlag als Frage",
+     "de": "Dieser Ausdruck formuliert den Rat als höfliche Frage. Im wenn-Satz steht „würdest“ am Ende, der Infinitiv direkt davor. Kürzer geht es mit „Wie wäre es mit + Dativ?“.",
+     "fa": "این عبارت توصیه را به شکل پرسشی مؤدبانه بیان می‌کند. در جمله‌ی wenn فعل «würdest» آخر جمله و مصدر درست قبل از آن می‌آید. شکل کوتاه‌تر آن «Wie wäre es mit + Dativ?» است.",
+     "ex": [
+      [
+       "Wie wäre es, wenn du dir eine Stelle als Werkstudent suchen würdest?",
+       "چطور است دنبال یک کار دانشجویی مرتبط با رشته‌ات بگردی؟"
+      ],
+      [
+       "Wie wäre es mit einem Studium an einer Fachhochschule?",
+       "تحصیل در یک دانشگاه علوم کاربردی چطور است؟"
+      ]
+     ]
+    },
+    {
+     "head": "„Du könntest …“ und „… doch …!“ – Möglichkeiten und freundliche Aufforderungen",
+     "de": "„Du könntest …“ zeigt eine Möglichkeit, ohne Druck auszuüben. Unter Freunden ist auch der Imperativ mit „doch“ üblich: „Besorg dir doch …!“ Die Partikel „doch“ macht die Aufforderung weicher und klingt wie ein gut gemeinter Tipp.",
+     "fa": "«Du könntest …» یک امکان را نشان می‌دهد، بی‌آن‌که فشاری وارد کند. میان دوستان فعل امری همراه با «doch» هم رایج است: «Besorg dir doch …!» واژه‌ی doch لحن دستور را نرم می‌کند و آن را به یک توصیه‌ی دلسوزانه شبیه می‌کند.",
+     "ex": [
+      [
+       "Du könntest das aktuelle Hochschulranking lesen, das gerade online erschienen ist.",
+       "می‌توانی جدیدترین رتبه‌بندی دانشگاه‌ها را که تازه آنلاین منتشر شده بخوانی."
+      ],
+      [
+       "Besorg dir doch ein Vorlesungsverzeichnis für das nächste Semester!",
+       "خب یک فهرست دروس ترم بعد بگیر!"
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Dann solltest du …",
+     "direkter, freundlicher Rat",
+     "Dann solltest du in die Mensa gehen.",
+     "رایج‌ترین شکل توصیه؛ مصدر آخر جمله"
+    ],
+    [
+     "Vielleicht solltest du …",
+     "vorsichtiger Rat",
+     "Vielleicht solltest du mit dem Dozenten sprechen.",
+     "محتاطانه‌تر با vielleicht"
+    ],
+    [
+     "Wenn ich du wäre, würde ich …",
+     "sich in die Lage versetzen",
+     "Wenn ich du wäre, würde ich in die Bibliothek gehen.",
+     "«اگر جای تو بودم …»"
+    ],
+    [
+     "An deiner Stelle würde ich …",
+     "sich in die Lage versetzen",
+     "An deiner Stelle würde ich mich früh anmelden.",
+     "«من جای تو بودم …»؛ فعل در جایگاه دوم"
+    ],
+    [
+     "Wie wäre es, wenn du … würdest?",
+     "Vorschlag als Frage",
+     "Wie wäre es, wenn du ein Praktikum machen würdest?",
+     "پیشنهاد مؤدبانه به شکل پرسش"
+    ],
+    [
+     "Wie wäre es mit + D?",
+     "kurzer Vorschlag",
+     "Wie wäre es mit einem Auslandssemester?",
+     "شکل کوتاه با اسم در حالت Dativ"
+    ],
+    [
+     "Du könntest …",
+     "Möglichkeit aufzeigen",
+     "Du könntest im Studierendenwerk nachfragen.",
+     "پیشنهاد بدون فشار"
+    ],
+    [
+     "Besorg dir doch …!",
+     "Imperativ + doch, informell",
+     "Besorg dir doch einen Bibliotheksausweis!",
+     "میان دوستان؛ doch لحن را نرم می‌کند"
+    ],
+    [
+     "Ich rate dir, … zu + Infinitiv",
+     "Rat mit Infinitivsatz",
+     "Ich rate dir, die Prüfung nicht zu verschieben.",
+     "ساختار zu + مصدر"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Wenn du billig essen willst, solltest du in die Mensa gehen.",
+     "fa": "اگر می‌خواهی ارزان غذا بخوری، بهتر است به سلف دانشگاه بروی.",
+     "note": "توصیه‌ی ساده و روزمره با solltest."
+    },
+    {
+     "de": "An deiner Stelle würde ich die Hausarbeit nicht erst am letzten Wochenende schreiben.",
+     "fa": "من جای تو بودم، مقاله‌ی ترم را تا آخرین آخر هفته عقب نمی‌انداختم.",
+     "note": "nicht قبل از بخشی می‌آید که منفی می‌شود."
+    },
+    {
+     "de": "Wie wäre es, wenn wir eine Lerngruppe für die Statistikklausur gründen würden?",
+     "fa": "چطور است برای امتحان آمار یک گروه درسی تشکیل بدهیم؟",
+     "note": "با wir پیشنهاد به جمع است."
+    },
+    {
+     "de": "Du könntest dich bei der Studienberatung über einen Fachwechsel informieren.",
+     "fa": "می‌توانی در مرکز مشاوره‌ی تحصیلی درباره‌ی تغییر رشته اطلاعات بگیری.",
+     "note": "könntest = امکان، نه اجبار."
+    },
+    {
+     "de": "Wenn ich du wäre, würde ich mich um ein Stipendium bewerben.",
+     "fa": "اگر جای تو بودم، برای بورس تحصیلی درخواست می‌دادم.",
+     "note": "sich bewerben um + Akkusativ."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L2-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich möchte billig essen. – Dann ___ du in die Mensa gehen.",
+   "opts": [
+    "solltest",
+    "sollst",
+    "würdest",
+    "wärst"
+   ],
+   "a": 0,
+   "de": "Für einen Rat verwendet man den Konjunktiv II von „sollen“: solltest.",
+   "fa": "برای توصیه از Konjunktiv II فعل sollen استفاده می‌شود: solltest."
+  },
+  {
+   "id": "L2-g2",
+   "t": "t1",
+   "type": "gap",
+   "q": "Wenn ich du ___, würde ich in die Sprechstunde gehen. (Konjunktiv II von „sein“)",
+   "a": [
+    "wäre"
+   ],
+   "de": "„Wenn ich du wäre, …“ – Konjunktiv II von „sein“, 1. Person Singular.",
+   "fa": "«Wenn ich du wäre» با Konjunktiv II فعل sein، اول شخص مفرد."
+  },
+  {
+   "id": "L2-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Satz ist korrekt?",
+   "opts": [
+    "An deiner Stelle würde ich ein Praktikum machen.",
+    "An deiner Stelle ich würde ein Praktikum machen.",
+    "An deiner Stelle würde ich machen ein Praktikum.",
+    "An deiner Stelle ich ein Praktikum machen würde."
+   ],
+   "a": 0,
+   "de": "„An deiner Stelle“ besetzt Position 1, dann folgt „würde“, der Infinitiv steht am Ende.",
+   "fa": "«An deiner Stelle» جایگاه اول است، بعد würde می‌آید و مصدر آخر جمله است."
+  },
+  {
+   "id": "L2-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Wie wäre es, wenn du dir eine Stelle als Werkstudent ___?",
+   "opts": [
+    "suchen würdest",
+    "würdest suchen",
+    "suchst würdest",
+    "sucht würde"
+   ],
+   "a": 0,
+   "de": "Im wenn-Satz steht das konjugierte Verb „würdest“ am Ende, der Infinitiv davor.",
+   "fa": "در جمله‌ی wenn فعل صرف‌شده‌ی würdest آخر جمله و مصدر قبل از آن است."
+  },
+  {
+   "id": "L2-g5",
+   "t": "t1",
+   "type": "gap",
+   "q": "Wie wäre es ___ einem Kurs im Rechenzentrum? (Präposition)",
+   "a": [
+    "mit"
+   ],
+   "de": "Die Kurzform lautet „Wie wäre es mit + Dativ?“.",
+   "fa": "شکل کوتاه «Wie wäre es mit + Dativ?» است."
+  },
+  {
+   "id": "L2-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Ratschlag klingt am vorsichtigsten?",
+   "opts": [
+    "Vielleicht solltest du mit der Studienberatung sprechen.",
+    "Sprich mit der Studienberatung!",
+    "Du musst mit der Studienberatung sprechen.",
+    "Du sprichst jetzt mit der Studienberatung."
+   ],
+   "a": 0,
+   "de": "„Vielleicht“ und der Konjunktiv II „solltest“ machen den Rat vorsichtig; die anderen Sätze sind Befehle oder Feststellungen.",
+   "fa": "«Vielleicht» و Konjunktiv II توصیه را محتاطانه می‌کنند؛ بقیه دستور یا خبرند."
+  },
+  {
+   "id": "L2-g7",
+   "t": "t1",
+   "type": "gap",
+   "q": "Besorg dir ___ ein Vorlesungsverzeichnis! (Partikel, die die Aufforderung freundlicher macht)",
+   "a": [
+    "doch"
+   ],
+   "de": "Die Partikel „doch“ macht den Imperativ zu einem freundlichen Tipp.",
+   "fa": "واژه‌ی doch فعل امری را به یک توصیه‌ی دوستانه تبدیل می‌کند."
+  },
+  {
+   "id": "L2-g8",
+   "t": "t1",
+   "type": "mc",
+   "q": "Du ___ das neueste Hochschulranking lesen.",
+   "opts": [
+    "könntest",
+    "konntest",
+    "kannst zu",
+    "könntest zu"
+   ],
+   "a": 0,
+   "de": "„Du könntest + Infinitiv“ (Konjunktiv II) zeigt eine Möglichkeit; „konntest“ ist Präteritum.",
+   "fa": "«Du könntest + مصدر» امکان را نشان می‌دهد؛ konntest زمان گذشته است."
+  },
+  {
+   "id": "L2-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich rate dir, ___",
+   "opts": [
+    "dich früh für die Exkursion anzumelden.",
+    "dich früh für die Exkursion anmelden.",
+    "du dich früh für die Exkursion anmeldest zu.",
+    "meldest dich früh für die Exkursion an."
+   ],
+   "a": 0,
+   "de": "Nach „Ich rate dir“ folgt ein Infinitivsatz mit „zu“; bei trennbaren Verben steht „zu“ in der Mitte: anzumelden.",
+   "fa": "بعد از «Ich rate dir» جمله‌ی مصدری با zu می‌آید؛ در فعل‌های جداشدنی zu وسط فعل می‌نشیند: anzumelden."
+  },
+  {
+   "id": "L2-g10",
+   "t": "t1",
+   "type": "gap",
+   "q": "Wenn ich du wäre, ___ ich an einer Fachhochschule studieren. (Hilfsverb)",
+   "a": [
+    "würde"
+   ],
+   "de": "Im Hauptsatz steht „würde + Infinitiv“, direkt nach dem wenn-Satz.",
+   "fa": "در جمله‌ی اصلی، بلافاصله بعد از جمله‌ی wenn، «würde + مصدر» می‌آید."
+  },
+  {
+   "id": "L2-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Ausdruck formuliert den Rat als Frage?",
+   "opts": [
+    "Wie wäre es, wenn du …?",
+    "An deiner Stelle würde ich …",
+    "Dann solltest du …",
+    "Wenn ich du wäre, …"
+   ],
+   "a": 0,
+   "de": "„Wie wäre es, wenn …?“ ist eine Frage; die anderen sind Aussagesätze.",
+   "fa": "«Wie wäre es, wenn …?» پرسشی است؛ بقیه جمله‌ی خبری‌اند."
+  }
  ]
 });

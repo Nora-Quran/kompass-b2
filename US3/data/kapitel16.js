@@ -1949,6 +1949,135 @@
      "note": "مناسب جمله‌ی پایانی یک انشا یا ارائه"
     }
    ]
+  },
+  {
+   "id": "t2",
+   "title": "Redemittel: Ratschläge",
+   "title_fa": "عبارت‌های کاربردی: توصیه کردن (موضوع رسانه‌ها)",
+   "goal_de": "Mit diesen Redemitteln geben Sie Tipps rund um Medien, Computer und Internet: ein Virenschutzprogramm herunterladen, eine Zeitung abonnieren, Dateien regelmäßig speichern oder weniger Zeit vor dem Bildschirm verbringen. Sie wählen zwischen dringenden und höflichen Formen und bilden Infinitivsätze mit „zu“ korrekt.",
+   "goal_fa": "با این عبارت‌ها درباره‌ی رسانه‌ها، کامپیوتر و اینترنت توصیه می‌کنید: دانلود یک برنامه‌ی ضدویروس، اشتراک یک روزنامه، ذخیره‌ی منظم فایل‌ها یا گذراندن وقت کمتر جلوی صفحه‌ی نمایش. بین شکل‌های فوری و مؤدبانه انتخاب می‌کنید و جمله‌های مصدری با zu را درست می‌سازید.",
+   "rules": [
+    {
+     "head": "„Ich empfehle dir, … zu …“ / „Ich rate dir, … zu …“",
+     "de": "Nach „empfehlen“ und „raten“ folgt ein Infinitivsatz mit „zu“. Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm: herunterzuladen, nachzuschlagen, abzuschalten. Die Person, der man rät, steht im Dativ (dir, Ihnen).",
+     "fa": "بعد از empfehlen و raten جمله‌ی مصدری با zu می‌آید. در فعل‌های جداشدنی zu بین پیشوند و ستاک قرار می‌گیرد: herunterzuladen، nachzuschlagen، abzuschalten. شخصی که به او توصیه می‌شود در حالت Dativ می‌آید (dir، Ihnen).",
+     "ex": [
+      [
+       "Ich empfehle dir, ein aktuelles Virenschutzprogramm herunterzuladen.",
+       "توصیه می‌کنم یک برنامه‌ی ضدویروس به‌روز دانلود کنی."
+      ],
+      [
+       "Ich rate dir, weniger Zeit vor dem Fernseher zu verbringen.",
+       "توصیه می‌کنم وقت کمتری جلوی تلویزیون بگذرانی."
+      ]
+     ]
+    },
+    {
+     "head": "„Du solltest …“ und „Du musst unbedingt …!“",
+     "de": "„Du solltest …“ ist ein freundlicher Rat. „Du musst unbedingt …!“ klingt dringend und passt, wenn etwas wirklich wichtig ist, zum Beispiel bei Gesundheit oder Datensicherheit. In beiden Fällen steht der Infinitiv am Ende – ohne „zu“.",
+     "fa": "«Du solltest …» توصیه‌ای دوستانه است. «Du musst unbedingt …!» فوری به نظر می‌رسد و وقتی مناسب است که چیزی واقعاً مهم باشد، مثلاً سلامت یا امنیت داده‌ها. در هر دو حالت مصدر بدون zu در آخر جمله می‌آید.",
+     "ex": [
+      [
+       "Du solltest unbekannte Wörter im Wörterbuch nachschlagen.",
+       "بهتر است واژه‌های ناآشنا را در فرهنگ لغت پیدا کنی."
+      ],
+      [
+       "Du musst in deiner Freizeit unbedingt mal abschalten!",
+       "حتماً باید در وقت آزادت کمی از کار فاصله بگیری و استراحت کنی!"
+      ]
+     ]
+    },
+    {
+     "head": "„Wie wäre es, wenn du … würdest?“, „An deiner Stelle würde ich …“, „Wenn ich du wäre, …“",
+     "de": "Diese Formen im Konjunktiv II sind besonders höflich. Bei „Wie wäre es, wenn …“ steht „würdest“ am Ende des Nebensatzes. Bei „An deiner Stelle“ und nach dem wenn-Satz folgt direkt „würde ich“.",
+     "fa": "این شکل‌های Konjunktiv II به‌ویژه مؤدبانه‌اند. در «Wie wäre es, wenn …» فعل würdest در آخر جمله‌ی وابسته می‌آید. بعد از «An deiner Stelle» و بعد از جمله‌ی wenn بلافاصله «würde ich» قرار می‌گیرد.",
+     "ex": [
+      [
+       "Wie wäre es, wenn du die Zeitung online abonnieren würdest?",
+       "چطور است روزنامه را آنلاین مشترک شوی؟"
+      ],
+      [
+       "An deiner Stelle würde ich mir die Übertragung im Fernsehen ansehen.",
+       "من جای تو بودم، پخش زنده را از تلویزیون تماشا می‌کردم."
+      ],
+      [
+       "Wenn ich du wäre, würde ich meine Dateien regelmäßig speichern.",
+       "اگر جای تو بودم، فایل‌هایم را مرتب ذخیره می‌کردم."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Du solltest …",
+     "freundlicher Rat",
+     "Du solltest das Wort nachschlagen.",
+     "مصدر بدون zu"
+    ],
+    [
+     "Ich empfehle dir, … zu …",
+     "Empfehlung",
+     "Ich empfehle dir, ein Update zu installieren.",
+     "empfehlen + Dativ + zu"
+    ],
+    [
+     "Ich rate dir, … zu …",
+     "Rat",
+     "Ich rate dir, abends offline zu gehen.",
+     "raten + Dativ + zu"
+    ],
+    [
+     "Wie wäre es, wenn du … würdest?",
+     "höflicher Vorschlag",
+     "Wie wäre es, wenn du ein E-Paper abonnieren würdest?",
+     "würdest در آخر"
+    ],
+    [
+     "An deiner Stelle würde ich …",
+     "eigene Lösung",
+     "An deiner Stelle würde ich den Laptop neu starten.",
+     "فعل در جایگاه دوم"
+    ],
+    [
+     "Wenn ich du wäre, würde ich …",
+     "eigene Lösung",
+     "Wenn ich du wäre, würde ich ein Backup machen.",
+     "جمله‌ی اصلی با würde"
+    ],
+    [
+     "Du musst unbedingt …!",
+     "dringender Rat",
+     "Du musst unbedingt ein Passwort setzen!",
+     "فوری و قاطع"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich empfehle dir, dein Passwort regelmäßig zu ändern.",
+     "fa": "توصیه می‌کنم رمز عبورت را مرتب عوض کنی.",
+     "note": "zu قبل از مصدر ändern."
+    },
+    {
+     "de": "Du solltest nicht jede Nachricht in sozialen Netzwerken glauben.",
+     "fa": "نباید هر خبری را در شبکه‌های اجتماعی باور کنی.",
+     "note": "nicht + jede = هر … را نه."
+    },
+    {
+     "de": "Wie wäre es, wenn du dein Handy beim Lernen in einen anderen Raum legen würdest?",
+     "fa": "چطور است موقع درس خواندن گوشی‌ات را در اتاق دیگری بگذاری؟",
+     "note": "پیشنهاد مؤدبانه."
+    },
+    {
+     "de": "An deiner Stelle würde ich vor dem Update alle Fotos sichern.",
+     "fa": "من جای تو بودم، قبل از به‌روزرسانی از همه‌ی عکس‌ها نسخه‌ی پشتیبان می‌گرفتم.",
+     "note": "sichern = پشتیبان گرفتن."
+    },
+    {
+     "de": "Du musst unbedingt eine Sicherungskopie deiner Abschlussarbeit machen!",
+     "fa": "حتماً باید از پایان‌نامه‌ات یک نسخه‌ی پشتیبان بگیری!",
+     "note": "برای هشدار جدی."
+    }
+   ]
   }
  ],
  "quiz": [
@@ -2123,6 +2252,21 @@
    ],
    "de": "Die Wendung heißt „eine Reihe von Vorteilen“.",
    "fa": "عبارت درست «eine Reihe von Vorteilen» است."
+  },
+  {
+   "id": "L16-g14",
+   "t": "t2",
+   "type": "mc",
+   "q": "Ich brauche ein neues Virenschutzprogramm. – Ich empfehle dir, eines ___",
+   "opts": [
+    "herunterzuladen.",
+    "zu herunterladen.",
+    "herunterladen.",
+    "herunterzuladest."
+   ],
+   "a": 0,
+   "de": "Nach „Ich empfehle dir“ folgt „zu + Infinitiv“; bei trennbaren Verben steht „zu“ in der Mitte: herunterzuladen.",
+   "fa": "بعد از «Ich empfehle dir» مصدر با zu می‌آید و در فعل‌های جداشدنی zu وسط است: herunterzuladen."
   }
  ]
 });

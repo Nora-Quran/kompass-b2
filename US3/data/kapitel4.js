@@ -1642,5 +1642,378 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Wortbildung: Nominalisierung",
+   "title_fa": "واژه‌سازی: اسم‌سازی (Nominalisierung)",
+   "goal_de": "Im Wortschatz zu Beziehungen und Erziehung stehen viele Verben und Adjektive neben ihren Nomen: sich versöhnen → die Versöhnung, streng → die Strenge, loben → das Lob. Sie lernen, wie diese Nomen gebildet werden, welche Präposition sie mitnehmen und wie man einen Nebensatz in eine kompakte Nominalgruppe verwandelt.",
+   "goal_fa": "در واژگان مربوط به روابط و تربیت، بسیاری از فعل‌ها و صفت‌ها کنار اسم خودشان آمده‌اند: sich versöhnen → die Versöhnung، streng → die Strenge، loben → das Lob. یاد می‌گیرید این اسم‌ها چطور ساخته می‌شوند، کدام حرف اضافه را با خود می‌آورند و چطور یک جمله‌ی وابسته را به یک گروه اسمی فشرده تبدیل کنید.",
+   "rules": [
+    {
+     "head": "Verb + -ung (feminin)",
+     "de": "Viele Verben bilden ihr Nomen mit -ung: sich versöhnen → die Versöhnung, vernachlässigen → die Vernachlässigung, bestrafen → die Bestrafung, erziehen → die Erziehung, betreuen → die Betreuung. Bei „sich scheiden lassen“ wird nur das Hauptverb nominalisiert: die Scheidung.",
+     "fa": "بسیاری از فعل‌ها اسمشان را با ‎-ung‎ می‌سازند: sich versöhnen → die Versöhnung، vernachlässigen → die Vernachlässigung، bestrafen → die Bestrafung، erziehen → die Erziehung، betreuen → die Betreuung. در «sich scheiden lassen» فقط فعل اصلی اسم می‌شود: die Scheidung.",
+     "ex": [
+      [
+       "Nach dem Streit kam es schnell zur Versöhnung der beiden Brüder.",
+       "پس از دعوا، دو برادر خیلی زود آشتی کردند."
+      ],
+      [
+       "Die Vernachlässigung eines Kindes kann schwere Folgen haben.",
+       "بی‌توجهی به یک کودک می‌تواند پیامدهای سنگینی داشته باشد."
+      ]
+     ]
+    },
+    {
+     "head": "Nomen ohne -ung: Verbstamm, -e, Fremdwort-Endungen",
+     "de": "Einige Nomen bestehen nur aus dem Stamm, oft mit Vokalwechsel: streiten → der Streit, umgehen → der Umgang, loben → das Lob. Andere enden auf -e (pflegen → die Pflege) oder auf -tion bei Verben auf -ieren (adoptieren → die Adoption). „Vertrauen“ ist ein nominalisierter Infinitiv: das Vertrauen.",
+     "fa": "برخی اسم‌ها فقط از ستاک فعل ساخته شده‌اند، گاهی با تغییر مصوت: streiten → der Streit، umgehen → der Umgang، loben → das Lob. برخی دیگر با ‎-e‎ تمام می‌شوند (pflegen → die Pflege) یا در فعل‌های ‎-ieren‎ با ‎-tion‎ (adoptieren → die Adoption). Vertrauen مصدری است که اسم شده: das Vertrauen.",
+     "ex": [
+      [
+       "Der respektvolle Umgang mit Jugendlichen erfordert viel Fingerspitzengefühl.",
+       "رفتار محترمانه با نوجوانان ظرافت زیادی می‌طلبد."
+      ],
+      [
+       "Ein ehrliches Lob motiviert Kinder mehr als ständige Kritik.",
+       "یک تعریف صادقانه بیشتر از انتقاد مداوم به بچه‌ها انگیزه می‌دهد."
+      ]
+     ]
+    },
+    {
+     "head": "Adjektiv → Nomen: -e und verwandte Nomen",
+     "de": "Aus „streng“ wird mit -e das feminine Nomen „die Strenge“. Bei vielen Adjektiven ist es umgekehrt: Das Adjektiv ist vom Nomen abgeleitet, und man nimmt einfach das Grundnomen: nachsichtig → die Nachsicht, geduldig → die Geduld, verständnisvoll → das Verständnis.",
+     "fa": "از streng با ‎-e‎ اسم مؤنث die Strenge ساخته می‌شود. در بسیاری از صفت‌ها ماجرا برعکس است: صفت از اسم گرفته شده و کافی است اسم پایه را برداریم: nachsichtig → die Nachsicht، geduldig → die Geduld، verständnisvoll → das Verständnis.",
+     "ex": [
+      [
+       "Zu viel Strenge kann das Verhältnis zwischen Eltern und Kindern belasten.",
+       "سخت‌گیری بیش از حد می‌تواند رابطه‌ی والدین و فرزندان را آسیب بزند."
+      ],
+      [
+       "Mit Geduld und Verständnis lassen sich viele Konflikte lösen.",
+       "با صبر و درک متقابل بسیاری از تنش‌ها حل می‌شوند."
+      ]
+     ]
+    },
+    {
+     "head": "Ergänzungen bei der Nominalisierung: Präposition und Genitiv",
+     "de": "Präpositionen bleiben meist erhalten: sich versöhnen mit → die Versöhnung mit, umgehen mit → der Umgang mit. Ein Dativobjekt wird oft zu einer Präposition: jdm. vertrauen → das Vertrauen zu + D. Ein Akkusativobjekt wird zum Genitiv oder zum ersten Teil eines Kompositums: ein Kind erziehen → die Erziehung eines Kindes / die Kindererziehung.",
+     "fa": "حرف اضافه معمولاً حفظ می‌شود: sich versöhnen mit → die Versöhnung mit، umgehen mit → der Umgang mit. مفعول به‌ای (Dativ) اغلب به حرف اضافه تبدیل می‌شود: jdm. vertrauen → das Vertrauen zu + D. مفعول رایی به Genitiv یا به جزء اول یک اسم مرکب بدل می‌شود: ein Kind erziehen → die Erziehung eines Kindes / die Kindererziehung.",
+     "ex": [
+      [
+       "Das Vertrauen zu den eigenen Eltern wächst durch Ehrlichkeit.",
+       "اعتماد به والدین با صداقت بیشتر می‌شود."
+      ],
+      [
+       "Die Betreuung der Kinder übernimmt am Nachmittag eine Tagesmutter.",
+       "نگهداری بچه‌ها را بعدازظهر یک پرستار خانگی بر عهده می‌گیرد."
+      ]
+     ]
+    },
+    {
+     "head": "Nebensatz → Nominalgruppe",
+     "de": "Im Nominalstil wird aus einem weil- oder wenn-Satz eine Präpositionalgruppe: „weil sich viele Paare scheiden lassen“ → „wegen der vielen Scheidungen“; „wenn man ein Kind adoptiert“ → „bei der Adoption eines Kindes“. Das wirkt kompakt und ist typisch für Zeitungs- und Fachtexte.",
+     "fa": "در سبک اسمی، جمله‌ی weil یا wenn به گروه حرف اضافه‌ای تبدیل می‌شود: «weil sich viele Paare scheiden lassen» → «wegen der vielen Scheidungen»؛ «wenn man ein Kind adoptiert» → «bei der Adoption eines Kindes». این شیوه فشرده است و در متن‌های مطبوعاتی و تخصصی رایج است.",
+     "ex": [
+      [
+       "Bei der Adoption eines Kindes prüft das Jugendamt die Familie genau.",
+       "هنگام فرزندخواندگی، اداره‌ی امور کودکان و نوجوانان خانواده را به‌دقت بررسی می‌کند."
+      ],
+      [
+       "Wegen der steigenden Scheidungsquote gibt es immer mehr Patchworkfamilien.",
+       "به دلیل افزایش نرخ طلاق، خانواده‌های ترکیبی روزبه‌روز بیشتر می‌شوند."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "sich versöhnen mit → die Versöhnung mit",
+     "-ung, Präposition bleibt",
+     "die Versöhnung mit dem Vater",
+     "آشتی؛ mit حفظ می‌شود"
+    ],
+    [
+     "sich streiten → der Streit",
+     "Verbstamm, maskulin",
+     "ein Streit unter Geschwistern",
+     "دعوا؛ جمع: Streitigkeiten"
+    ],
+    [
+     "umgehen mit → der Umgang mit",
+     "Stamm mit Vokalwechsel",
+     "der Umgang mit Kindern",
+     "رفتار، برخورد"
+    ],
+    [
+     "jdm. vertrauen → das Vertrauen zu + D",
+     "nominalisierter Infinitiv",
+     "das Vertrauen zum Arzt",
+     "Dativ به zu تبدیل می‌شود"
+    ],
+    [
+     "sich scheiden lassen → die Scheidung",
+     "-ung",
+     "nach der Scheidung",
+     "طلاق"
+    ],
+    [
+     "vernachlässigen → die Vernachlässigung",
+     "-ung",
+     "die Vernachlässigung der Kinder",
+     "بی‌توجهی، غفلت"
+    ],
+    [
+     "adoptieren → die Adoption",
+     "-ieren → -tion",
+     "die Adoption eines Babys",
+     "فرزندخواندگی"
+    ],
+    [
+     "pflegen → die Pflege",
+     "-e, feminin",
+     "die Pflege der Großeltern",
+     "مراقبت، پرستاری"
+    ],
+    [
+     "ein Kind erziehen → die Kindererziehung",
+     "Objekt → Kompositum",
+     "Fragen der Kindererziehung",
+     "مفعول جزء اول اسم مرکب می‌شود"
+    ],
+    [
+     "streng → die Strenge",
+     "Adjektiv + -e",
+     "mit großer Strenge",
+     "سخت‌گیری"
+    ],
+    [
+     "jdn. bestrafen → die Bestrafung",
+     "-ung",
+     "eine harte Bestrafung",
+     "تنبیه"
+    ],
+    [
+     "nachsichtig → die Nachsicht",
+     "Grundnomen des Adjektivs",
+     "Nachsicht üben",
+     "گذشت، اغماض"
+    ],
+    [
+     "verständnisvoll → das Verständnis",
+     "Grundnomen des Adjektivs",
+     "Verständnis zeigen",
+     "درک، همدلی"
+    ],
+    [
+     "geduldig → die Geduld",
+     "Grundnomen des Adjektivs",
+     "viel Geduld haben",
+     "صبر، حوصله"
+    ],
+    [
+     "jdn. loben → das Lob",
+     "Verbstamm, neutral",
+     "ein großes Lob",
+     "تحسین، تعریف"
+    ],
+    [
+     "ein Kind betreuen → die Kinderbetreuung",
+     "Objekt → Kompositum",
+     "die Kinderbetreuung organisieren",
+     "نگهداری از کودک"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Nach langen Streitigkeiten kam es endlich zur Versöhnung.",
+     "fa": "پس از دعواهای طولانی سرانجام آشتی برقرار شد.",
+     "note": "der Streit در جمع: die Streitigkeiten."
+    },
+    {
+     "de": "Der Umgang mit pubertierenden Kindern verlangt viel Geduld.",
+     "fa": "برخورد با بچه‌های در سن بلوغ صبر زیادی می‌خواهد.",
+     "note": "umgehen mit → der Umgang mit."
+    },
+    {
+     "de": "Ohne Vertrauen zueinander hat keine Beziehung eine Zukunft.",
+     "fa": "بدون اعتماد به یکدیگر هیچ رابطه‌ای آینده ندارد.",
+     "note": "vertrauen + Dativ → Vertrauen zu."
+    },
+    {
+     "de": "Die Kinderbetreuung ist für viele berufstätige Eltern ein großes Problem.",
+     "fa": "نگهداری از کودک برای بسیاری از والدین شاغل مشکل بزرگی است.",
+     "note": "Kind betreuen → Kinderbetreuung."
+    },
+    {
+     "de": "Ein bisschen mehr Nachsicht würde der Erziehung guttun.",
+     "fa": "کمی گذشت بیشتر به تربیت کمک می‌کرد.",
+     "note": "nachsichtig → die Nachsicht."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L4-g1",
+   "t": "t1",
+   "type": "gap",
+   "q": "sich versöhnen → die ___",
+   "a": [
+    "Versöhnung"
+   ],
+   "de": "„versöhnen“ + -ung → die Versöhnung.",
+   "fa": "versöhnen + ‎-ung‎ → die Versöhnung."
+  },
+  {
+   "id": "L4-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „umgehen mit“?",
+   "opts": [
+    "der Umgang",
+    "die Umgehung",
+    "das Umgehentum",
+    "die Umgängnis"
+   ],
+   "a": 0,
+   "de": "Das Nomen besteht aus dem Stamm mit Vokalwechsel: der Umgang (mit + D).",
+   "fa": "اسم از ستاک با تغییر مصوت ساخته می‌شود: der Umgang (mit + D)."
+  },
+  {
+   "id": "L4-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich vertraue meiner Ärztin. → Ich habe Vertrauen ___ meiner Ärztin.",
+   "opts": [
+    "zu",
+    "an",
+    "für",
+    "über"
+   ],
+   "a": 0,
+   "de": "Das Dativobjekt von „vertrauen“ wird beim Nomen zu „zu + D“.",
+   "fa": "مفعول Dativ فعل vertrauen در اسم به «zu + D» تبدیل می‌شود."
+  },
+  {
+   "id": "L4-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "streng → die ___",
+   "a": [
+    "Strenge"
+   ],
+   "de": "Adjektiv + -e → die Strenge.",
+   "fa": "صفت + ‎-e‎ → die Strenge."
+  },
+  {
+   "id": "L4-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „geduldig“?",
+   "opts": [
+    "die Geduld",
+    "die Geduldigkeit",
+    "die Geduldung",
+    "das Geduldige"
+   ],
+   "a": 0,
+   "de": "„geduldig“ ist von „die Geduld“ abgeleitet; man verwendet das Grundnomen.",
+   "fa": "geduldig از die Geduld گرفته شده؛ اسم پایه به کار می‌رود."
+  },
+  {
+   "id": "L4-g6",
+   "t": "t1",
+   "type": "gap",
+   "q": "ein Kind adoptieren → die ___ eines Kindes",
+   "a": [
+    "Adoption"
+   ],
+   "de": "Verben auf -ieren bilden oft Nomen auf -tion: die Adoption.",
+   "fa": "فعل‌های ‎-ieren‎ اغلب اسم ‎-tion‎ می‌سازند: die Adoption."
+  },
+  {
+   "id": "L4-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welchen Artikel hat „Lob“?",
+   "opts": [
+    "das",
+    "der",
+    "die",
+    "den"
+   ],
+   "a": 0,
+   "de": "Es heißt „das Lob“.",
+   "fa": "درست آن «das Lob» است."
+  },
+  {
+   "id": "L4-g8",
+   "t": "t1",
+   "type": "mc",
+   "q": "„Weil die Eltern ihr Kind vernachlässigt haben, …“ → ___ des Kindes …",
+   "opts": [
+    "Wegen der Vernachlässigung",
+    "Wegen dem Vernachlässigen",
+    "Weil die Vernachlässigung",
+    "Trotz der Vernachlässigung"
+   ],
+   "a": 0,
+   "de": "Aus dem weil-Satz wird „wegen + Genitiv“; das Verb wird zum -ung-Nomen.",
+   "fa": "جمله‌ی weil به «wegen + Genitiv» تبدیل می‌شود و فعل به اسم ‎-ung‎."
+  },
+  {
+   "id": "L4-g9",
+   "t": "t1",
+   "type": "gap",
+   "q": "sich streiten → der ___ (Singular)",
+   "a": [
+    "Streit"
+   ],
+   "de": "Das Nomen ist der Verbstamm: der Streit.",
+   "fa": "اسم همان ستاک فعل است: der Streit."
+  },
+  {
+   "id": "L4-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ein Kind erziehen → ___",
+   "opts": [
+    "die Kindererziehung",
+    "die Erziehungkind",
+    "das Kinderziehen",
+    "die Kindeserziehen"
+   ],
+   "a": 0,
+   "de": "Das Objekt wird zum Bestimmungswort des Kompositums: die Kindererziehung.",
+   "fa": "مفعول به جزء اول اسم مرکب تبدیل می‌شود: die Kindererziehung."
+  },
+  {
+   "id": "L4-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen passt zu „verständnisvoll“?",
+   "opts": [
+    "das Verständnis",
+    "die Verständnisvolle",
+    "die Verständung",
+    "der Verstandvoll"
+   ],
+   "a": 0,
+   "de": "Das Grundnomen von „verständnisvoll“ ist „das Verständnis“.",
+   "fa": "اسم پایه‌ی verständnisvoll واژه‌ی das Verständnis است."
+  },
+  {
+   "id": "L4-g12",
+   "t": "t1",
+   "type": "gap",
+   "q": "jdn. pflegen → die ___",
+   "a": [
+    "Pflege"
+   ],
+   "de": "Das Nomen endet auf -e: die Pflege.",
+   "fa": "اسم با ‎-e‎ تمام می‌شود: die Pflege."
+  }
  ]
 });

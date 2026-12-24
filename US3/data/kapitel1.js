@@ -1825,5 +1825,346 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Argumentation",
+   "title_fa": "عبارت‌های کاربردی: استدلال (مزایا و معایب)",
+   "goal_de": "Mit diesen Redemitteln stellen Sie Vor- und Nachteile eines Themas geordnet dar, zum Beispiel in einer Erörterung über Ganztagsschulen, Schuluniformen oder das achtjährige Gymnasium. Sie nennen Vorteile, reihen weitere Argumente an, geben die Meinung von Befürwortern wieder und leiten zu Nachteilen und Risiken über.",
+   "goal_fa": "با این عبارت‌ها مزایا و معایب یک موضوع را منظم بیان می‌کنید؛ مثلاً در یک متن استدلالی درباره‌ی مدرسه‌ی تمام‌وقت، لباس فرم مدرسه یا دبیرستان هشت‌ساله. مزیت‌ها را نام می‌برید، دلیل‌های دیگر را اضافه می‌کنید، نظر موافقان را نقل می‌کنید و بعد به معایب و خطرها می‌پردازید.",
+   "rules": [
+    {
+     "head": "Vorteile nennen: „… hat den Vorteil, dass …“",
+     "de": "Mit „… hat / haben den Vorteil, dass …“ führen Sie das erste positive Argument ein. Für jedes weitere Argument eignet sich „Ein weiterer Vorteil von … besteht darin, dass …“. In beiden Fällen folgt ein dass-Satz, das konjugierte Verb steht also am Ende. Nach „von“ steht der Dativ.",
+     "fa": "با «… hat / haben den Vorteil, dass …» نخستین دلیل مثبت را مطرح می‌کنید. برای دلیل‌های بعدی «Ein weiterer Vorteil von … besteht darin, dass …» مناسب است. در هر دو حالت جمله‌ی dass می‌آید و فعل صرف‌شده به آخر جمله می‌رود. بعد از von حالت به‌ای (Dativ) می‌آید.",
+     "ex": [
+      [
+       "Ganztagsschulen haben den Vorteil, dass schwache Schüler am Nachmittag gezielt gefördert werden.",
+       "مدرسه‌های تمام‌وقت این مزیت را دارند که دانش‌آموزان ضعیف بعدازظهر به‌طور هدفمند تقویت می‌شوند."
+      ],
+      [
+       "Ein weiterer Vorteil von Schuluniformen besteht darin, dass Markenkleidung keine Rolle mehr spielt.",
+       "مزیت دیگر لباس فرم این است که لباس مارک‌دار دیگر اهمیتی ندارد."
+      ]
+     ]
+    },
+    {
+     "head": "Argumente anreihen: „Außerdem …“, „Hinzu kommt, dass …“, „Man muss auch bedenken, dass …“",
+     "de": "„Außerdem“ steht auf Position 1, danach folgt sofort das konjugierte Verb. „Hinzu kommt, dass …“ und „Man muss auch bedenken, dass …“ leiten einen Nebensatz ein (Verb am Ende). Wechseln Sie die Ausdrücke ab, damit Ihr Text nicht eintönig klingt.",
+     "fa": "«Außerdem» در جایگاه اول می‌نشیند و بلافاصله فعل صرف‌شده می‌آید. «Hinzu kommt, dass …» و «Man muss auch bedenken, dass …» جمله‌ی وابسته می‌سازند و فعل آخر جمله است. این عبارت‌ها را به نوبت به کار ببرید تا متن یکنواخت نشود.",
+     "ex": [
+      [
+       "Außerdem haben die Kinder mehr Zeit für Schulprojekte.",
+       "علاوه بر این، بچه‌ها وقت بیشتری برای پروژه‌های مدرسه دارند."
+      ],
+      [
+       "Hinzu kommt, dass berufstätige Eltern am Nachmittag entlastet werden.",
+       "به این نکته اضافه می‌شود که بار والدین شاغل در بعدازظهر سبک‌تر می‌شود."
+      ],
+      [
+       "Man muss auch bedenken, dass ein gesundes Mittagessen die Konzentration verbessert.",
+       "همچنین باید در نظر گرفت که یک ناهار سالم تمرکز را بهتر می‌کند."
+      ]
+     ]
+    },
+    {
+     "head": "Die Meinung anderer wiedergeben: „Befürworter / Gegner von … weisen darauf hin, dass …“",
+     "de": "Wenn Sie nicht Ihre eigene Meinung, sondern die einer Gruppe darstellen, verwenden Sie „Befürworter von … weisen darauf hin, dass …“ (Pro) oder „Gegner von … kritisieren / befürchten, dass …“ (Contra). Das wirkt sachlich und distanziert – typisch für Erörterungen.",
+     "fa": "وقتی نه نظر خودتان، بلکه نظر یک گروه را بیان می‌کنید، از «Befürworter von … weisen darauf hin, dass …» (موافقان) یا «Gegner von … kritisieren / befürchten, dass …» (مخالفان) استفاده کنید. این شیوه بی‌طرف و عینی به نظر می‌رسد و در متن‌های استدلالی رایج است.",
+     "ex": [
+      [
+       "Befürworter von Ganztagsschulen weisen darauf hin, dass die Chancengleichheit steigt.",
+       "موافقان مدرسه‌های تمام‌وقت یادآوری می‌کنند که برابری فرصت‌ها بیشتر می‌شود."
+      ],
+      [
+       "Gegner der Reform befürchten, dass die Eltern weniger Einfluss auf die Erziehung haben.",
+       "مخالفان این اصلاحات نگران‌اند که والدین تأثیر کمتری بر تربیت فرزندان داشته باشند."
+      ]
+     ]
+    },
+    {
+     "head": "Zu Nachteilen überleiten: „Allerdings darf man nicht vergessen, dass …“, „Es besteht die Gefahr, dass …“",
+     "de": "„Allerdings darf man auch nicht vergessen, dass …“ markiert den Wechsel zur Gegenseite. Ein Risiko formulieren Sie mit „Es besteht die Gefahr, dass …“. Beide Ausdrücke verlangen einen dass-Satz mit dem Verb am Ende.",
+     "fa": "«Allerdings darf man auch nicht vergessen, dass …» نشان می‌دهد که به طرف مقابل بحث می‌روید. یک خطر را با «Es besteht die Gefahr, dass …» بیان می‌کنید. هر دو عبارت جمله‌ی dass با فعل در آخر می‌خواهند.",
+     "ex": [
+      [
+       "Allerdings darf man auch nicht vergessen, dass den Kindern weniger Zeit für Hobbys bleibt.",
+       "با این حال نباید فراموش کرد که برای بچه‌ها وقت کمتری برای سرگرمی باقی می‌ماند."
+      ],
+      [
+       "Es besteht die Gefahr, dass Außenseiter den ganzen Tag unter Druck stehen.",
+       "این خطر وجود دارد که دانش‌آموزان منزوی تمام روز تحت فشار باشند."
+      ]
+     ]
+    },
+    {
+     "head": "Weitere Nachteile: „Als weiterer Nachteil wäre zu nennen, dass …“",
+     "de": "Dieser Ausdruck im Konjunktiv II klingt vorsichtig und formell. „Als weiterer Nachteil“ besetzt Position 1, dann folgt „wäre zu nennen“. Er passt gut in schriftliche Texte, wenn Sie mehrere Nachteile hintereinander aufzählen.",
+     "fa": "این عبارت با وجه شرطی (Konjunktiv II) محتاطانه و رسمی است. «Als weiterer Nachteil» جایگاه اول را می‌گیرد و بعد «wäre zu nennen» می‌آید. وقتی چند عیب را پشت سر هم برمی‌شمارید، برای متن نوشتاری مناسب است.",
+     "ex": [
+      [
+       "Als weiterer Nachteil wäre zu nennen, dass der Staat höhere Kosten tragen muss.",
+       "عیب دیگری که باید نام برد این است که دولت باید هزینه‌های بیشتری بپردازد."
+      ],
+      [
+       "Als weiterer Nachteil wäre zu nennen, dass Jugendliche kaum noch Zeit für Nebenjobs haben.",
+       "عیب دیگر این است که نوجوانان تقریباً دیگر وقتی برای کار پاره‌وقت ندارند."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "… hat / haben den Vorteil, dass …",
+     "ersten Vorteil nennen",
+     "Die Ganztagsschule hat den Vorteil, dass …",
+     "معرفی نخستین مزیت؛ فعل آخر جمله"
+    ],
+    [
+     "Ein weiterer Vorteil von … besteht darin, dass …",
+     "weiteren Vorteil nennen",
+     "Ein weiterer Vorteil von Lerngruppen besteht darin, dass …",
+     "von + Dativ؛ «مزیت دیگر … این است که»"
+    ],
+    [
+     "Außerdem …",
+     "Argument anreihen",
+     "Außerdem sinkt der Druck durch Hausaufgaben.",
+     "جایگاه اول؛ فعل بلافاصله بعدش"
+    ],
+    [
+     "Hinzu kommt, dass …",
+     "Argument anreihen (Nebensatz)",
+     "Hinzu kommt, dass der Kontakt zu Lehrern enger wird.",
+     "«به این اضافه می‌شود که»"
+    ],
+    [
+     "Man muss auch bedenken, dass …",
+     "zusätzlichen Aspekt betonen",
+     "Man muss auch bedenken, dass Freizeitangebote Geld kosten.",
+     "«همچنین باید در نظر داشت که»"
+    ],
+    [
+     "Befürworter von … weisen darauf hin, dass …",
+     "Pro-Position wiedergeben",
+     "Befürworter von Schuluniformen weisen darauf hin, dass …",
+     "نقل نظر موافقان؛ لحن بی‌طرف"
+    ],
+    [
+     "Gegner von … kritisieren, dass …",
+     "Contra-Position wiedergeben",
+     "Gegner des Turbo-Abiturs kritisieren, dass …",
+     "نقل نظر مخالفان"
+    ],
+    [
+     "Allerdings darf man auch nicht vergessen, dass …",
+     "zu Nachteilen überleiten",
+     "Allerdings darf man nicht vergessen, dass Lehrer länger arbeiten.",
+     "گذر به معایب"
+    ],
+    [
+     "Es besteht die Gefahr, dass …",
+     "Risiko nennen",
+     "Es besteht die Gefahr, dass Kinder überfordert sind.",
+     "«این خطر وجود دارد که»"
+    ],
+    [
+     "Als weiterer Nachteil wäre zu nennen, dass …",
+     "weiteren Nachteil nennen (formell)",
+     "Als weiterer Nachteil wäre zu nennen, dass …",
+     "Konjunktiv II؛ رسمی و محتاطانه"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Online-Unterricht hat den Vorteil, dass niemand einen weiten Schulweg hat.",
+     "fa": "آموزش آنلاین این مزیت را دارد که هیچ‌کس راه طولانی تا مدرسه ندارد.",
+     "note": "شروع خوب برای بخش مزایا در یک متن استدلالی."
+    },
+    {
+     "de": "Ein weiterer Vorteil von kleinen Klassen besteht darin, dass Lehrkräfte jedes Kind besser kennen.",
+     "fa": "مزیت دیگر کلاس‌های کوچک این است که معلم‌ها هر بچه را بهتر می‌شناسند.",
+     "note": "بعد از von حالت Dativ: von kleinen Klassen."
+    },
+    {
+     "de": "Befürworter von Schulnoten weisen darauf hin, dass Noten Leistungen vergleichbar machen.",
+     "fa": "موافقان نمره‌دهی یادآوری می‌کنند که نمره‌ها عملکردها را قابل مقایسه می‌کنند.",
+     "note": "برای بیان نظر دیگران، نه نظر خودتان."
+    },
+    {
+     "de": "Es besteht die Gefahr, dass Schüler nur noch für Prüfungen lernen.",
+     "fa": "این خطر وجود دارد که دانش‌آموزان فقط برای امتحان درس بخوانند.",
+     "note": "برای هشدار درباره‌ی یک پیامد منفی."
+    },
+    {
+     "de": "Allerdings darf man auch nicht vergessen, dass nicht jede Familie einen Computer besitzt.",
+     "fa": "با این حال نباید فراموش کرد که هر خانواده‌ای کامپیوتر ندارد.",
+     "note": "نشانه‌ی آشکار گذر از مزایا به معایب."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L1-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ganztagsschulen haben den Vorteil, dass ___",
+   "opts": [
+    "die Kinder seltener allein zu Hause sind.",
+    "sind die Kinder seltener allein zu Hause.",
+    "die Kinder sind seltener allein zu Hause.",
+    "seltener sind die Kinder allein zu Hause."
+   ],
+   "a": 0,
+   "de": "Nach „dass“ steht ein Nebensatz: Das konjugierte Verb kommt ans Ende.",
+   "fa": "بعد از dass جمله‌ی وابسته می‌آید و فعل صرف‌شده به آخر جمله می‌رود."
+  },
+  {
+   "id": "L1-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Außerdem ___ die Schüler mehr Zeit für Projekte.",
+   "opts": [
+    "haben",
+    "dass haben",
+    "sie haben",
+    "zu haben"
+   ],
+   "a": 0,
+   "de": "„Außerdem“ besetzt Position 1, das Verb folgt direkt.",
+   "fa": "«Außerdem» جایگاه اول است و فعل بلافاصله بعد از آن می‌آید."
+  },
+  {
+   "id": "L1-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "Ein weiterer Vorteil von Ganztagsschulen besteht ___, dass die Kinder gemeinsam essen. (Pronominaladverb)",
+   "a": [
+    "darin"
+   ],
+   "de": "Die feste Wendung lautet „besteht darin, dass …“ (bestehen in + D).",
+   "fa": "عبارت ثابت «besteht darin, dass …» است (bestehen in + Dativ)."
+  },
+  {
+   "id": "L1-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "Befürworter von Ganztagsschulen weisen ___ hin, dass die Eltern entlastet werden. (Pronominaladverb)",
+   "a": [
+    "darauf"
+   ],
+   "de": "„auf etwas hinweisen“ → „darauf hinweisen, dass …“.",
+   "fa": "فعل hinweisen با auf می‌آید، پس «darauf hinweisen, dass …»."
+  },
+  {
+   "id": "L1-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Ausdruck leitet zu den Nachteilen über?",
+   "opts": [
+    "Allerdings darf man auch nicht vergessen, dass …",
+    "Hinzu kommt, dass …",
+    "Ein weiterer Vorteil besteht darin, dass …",
+    "Befürworter weisen darauf hin, dass …"
+   ],
+   "a": 0,
+   "de": "„Allerdings“ zeigt den Gegensatz; die anderen Ausdrücke führen Pro-Argumente weiter.",
+   "fa": "«Allerdings» تقابل را نشان می‌دهد؛ بقیه دلیل‌های موافق را ادامه می‌دهند."
+  },
+  {
+   "id": "L1-g6",
+   "t": "t1",
+   "type": "gap",
+   "q": "Es besteht die ___, dass Kinder mit Schulangst noch stärker belastet werden. (Nomen)",
+   "a": [
+    "Gefahr"
+   ],
+   "de": "Die Wendung für ein Risiko lautet „Es besteht die Gefahr, dass …“.",
+   "fa": "عبارت مربوط به خطر «Es besteht die Gefahr, dass …» است."
+  },
+  {
+   "id": "L1-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Als weiterer Nachteil ___ zu nennen, dass die Lehrer länger arbeiten müssen.",
+   "opts": [
+    "wäre",
+    "ist es",
+    "würde",
+    "hätte"
+   ],
+   "a": 0,
+   "de": "Die feste Formel heißt „Als weiterer Nachteil wäre zu nennen, dass …“ (Konjunktiv II von sein).",
+   "fa": "فرمول ثابت «Als weiterer Nachteil wäre zu nennen, dass …» است (Konjunktiv II فعل sein)."
+  },
+  {
+   "id": "L1-g8",
+   "t": "t1",
+   "type": "gap",
+   "q": "Hinzu ___, dass die Schüler in der Schule ein gesundes Mittagessen bekommen. (Verb)",
+   "a": [
+    "kommt"
+   ],
+   "de": "Die Wendung lautet „Hinzu kommt, dass …“.",
+   "fa": "عبارت ثابت «Hinzu kommt, dass …» است."
+  },
+  {
+   "id": "L1-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Satz ist korrekt?",
+   "opts": [
+    "Man muss auch bedenken, dass die Kosten für den Staat steigen.",
+    "Man muss auch bedenken, dass steigen die Kosten für den Staat.",
+    "Man muss auch bedenken, die Kosten für den Staat steigen dass.",
+    "Man muss auch bedenken, steigen dass die Kosten für den Staat."
+   ],
+   "a": 0,
+   "de": "Im dass-Satz steht das konjugierte Verb (steigen) am Ende.",
+   "fa": "در جمله‌ی dass فعل صرف‌شده (steigen) آخر جمله است."
+  },
+  {
+   "id": "L1-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "Mit welchem Ausdruck geben Sie die Meinung der Kritiker wieder?",
+   "opts": [
+    "Gegner von Ganztagsschulen kritisieren, dass …",
+    "Ganztagsschulen haben den Vorteil, dass …",
+    "Außerdem …",
+    "Ein weiterer Vorteil besteht darin, dass …"
+   ],
+   "a": 0,
+   "de": "„Gegner … kritisieren“ gibt die Contra-Position einer Gruppe wieder.",
+   "fa": "«Gegner … kritisieren» موضع مخالف یک گروه را نقل می‌کند."
+  },
+  {
+   "id": "L1-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ein weiterer Vorteil ___ Schuluniformen besteht darin, dass sich alle zugehörig fühlen.",
+   "opts": [
+    "von",
+    "für",
+    "über",
+    "an"
+   ],
+   "a": 0,
+   "de": "Die Wendung lautet „ein weiterer Vorteil von + D“.",
+   "fa": "عبارت درست «ein weiterer Vorteil von + Dativ» است."
+  },
+  {
+   "id": "L1-g12",
+   "t": "t1",
+   "type": "gap",
+   "q": "Allerdings darf man auch nicht ___, dass die Kinder weniger Zeit mit ihren Familien verbringen. (Verb, Infinitiv)",
+   "a": [
+    "vergessen"
+   ],
+   "de": "„Allerdings darf man auch nicht vergessen, dass …“ – nach dem Modalverb steht der Infinitiv.",
+   "fa": "در «Allerdings darf man auch nicht vergessen, dass …» بعد از فعل وجهی مصدر می‌آید."
+  }
  ]
 });

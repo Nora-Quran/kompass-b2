@@ -1948,5 +1948,379 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Wortbildung: Fachwörter der Biologie (Komposita und Ableitungen)",
+   "title_fa": "واژه‌سازی: اصطلاحات تخصصی زیست‌شناسی (اسم‌های مرکب و واژه‌های مشتق)",
+   "goal_de": "Viele biologische Fachwörter sind durchschaubar, wenn man ihre Bausteine kennt: Ein Säugetier ist ein Tier, das seine Jungen säugt; die Bestäubung kommt von „Staub“; „genetisch“ von „das Gen“. Sie lernen, Komposita zu entschlüsseln und die wichtigsten Ableitungsmuster zwischen Verb, Nomen und Adjektiv zu erkennen.",
+   "goal_fa": "بسیاری از اصطلاحات تخصصی زیست‌شناسی وقتی اجزایشان را بشناسید قابل فهم‌اند: Säugetier جانوری است که به بچه‌اش شیر می‌دهد؛ Bestäubung از Staub (گرد) می‌آید؛ genetisch از das Gen. یاد می‌گیرید اسم‌های مرکب را رمزگشایی کنید و مهم‌ترین الگوهای اشتقاق میان فعل، اسم و صفت را بشناسید.",
+   "rules": [
+    {
+     "head": "Komposita: Das Grundwort sagt, was es ist",
+     "de": "Das letzte Glied bestimmt Bedeutung und Genus, das erste präzisiert: das Säugetier (ein Tier, das säugt), das Raubtier (ein Tier, das raubt / jagt), der Zugvogel (ein Vogel, der im Herbst wegzieht), der Laubbaum ↔ der Nadelbaum, die Stammzelle, der Zellkern. Vorsicht: Die Fledermaus ist keine Maus und die Schildkröte keine Kröte!",
+     "fa": "جزء آخر معنا و جنس را تعیین می‌کند و جزء اول آن را دقیق‌تر می‌کند: das Säugetier (جانوری که شیر می‌دهد)، das Raubtier (جانوری که شکار می‌کند)، der Zugvogel (پرنده‌ای که در پاییز کوچ می‌کند)، der Laubbaum ↔ der Nadelbaum، die Stammzelle، der Zellkern. مراقب باشید: Fledermaus (خفاش) موش نیست و Schildkröte (لاک‌پشت) وزغ نیست!",
+     "ex": [
+      [
+       "Wale sind keine Fische, sondern Säugetiere.",
+       "نهنگ‌ها ماهی نیستند، بلکه پستاندارند."
+      ],
+      [
+       "Im Herbst verlieren Laubbäume ihre Blätter, Nadelbäume dagegen nicht.",
+       "درختان برگ‌ریز در پاییز برگ‌هایشان را از دست می‌دهند، اما درختان سوزنی‌برگ نه."
+      ]
+     ]
+    },
+    {
+     "head": "Verb → Nomen: -ung, -ation, Stamm und Infinitiv",
+     "de": "Prozesse werden oft mit -ung benannt: bestäuben → die Bestäubung, befruchten → die Befruchtung, sich fortpflanzen → die Fortpflanzung, vererben → die Vererbung, erhalten → die Erhaltung. Verben auf -ieren bilden -ation: mutieren → die Mutation. Manche Nomen bestehen aus dem (veränderten) Stamm: züchten → die Zucht, jagen → die Jagd, blühen → die Blüte. Andere sind nominalisierte Infinitive: das Aussterben, das Klonen.",
+     "fa": "فرایندها اغلب با ‎-ung‎ نام‌گذاری می‌شوند: bestäuben → die Bestäubung، befruchten → die Befruchtung، sich fortpflanzen → die Fortpflanzung، vererben → die Vererbung، erhalten → die Erhaltung. فعل‌های ‎-ieren‎ اسم ‎-ation‎ می‌سازند: mutieren → die Mutation. برخی اسم‌ها از ستاک (تغییریافته‌ی) فعل‌اند: züchten → die Zucht، jagen → die Jagd، blühen → die Blüte. برخی دیگر مصدرهای اسم‌شده‌اند: das Aussterben، das Klonen.",
+     "ex": [
+      [
+       "Ohne die Bestäubung durch Bienen gäbe es viel weniger Obst.",
+       "بدون گرده‌افشانی زنبورها میوه‌ی بسیار کمتری وجود داشت."
+      ],
+      [
+       "Eine zufällige Mutation kann die Eigenschaften eines Lebewesens verändern.",
+       "یک جهش تصادفی می‌تواند ویژگی‌های یک موجود زنده را تغییر دهد."
+      ]
+     ]
+    },
+    {
+     "head": "Nomen → Verb mit be-, er-, ver- und Umlaut",
+     "de": "Aus Nomen entstehen Verben, oft mit Präfix: der Staub → bestäuben, die Frucht → befruchten, die Beute → erbeuten, das Erbe → vererben. Manchmal reicht ein Umlaut: das Futter → füttern. Umgekehrt: keimen ↔ der Keim, weiden ↔ die Weide.",
+     "fa": "از اسم‌ها فعل ساخته می‌شود، اغلب با پیشوند: der Staub → bestäuben، die Frucht → befruchten، die Beute → erbeuten، das Erbe → vererben. گاهی یک اوملاوت کافی است: das Futter → füttern. برعکس هم داریم: keimen ↔ der Keim، weiden ↔ die Weide.",
+     "ex": [
+      [
+       "Der Löwe hat eine Antilope erbeutet.",
+       "شیر یک بز کوهی شکار کرده است."
+      ],
+      [
+       "Im Zoo dürfen Besucher die Tiere nicht füttern.",
+       "در باغ وحش بازدیدکنندگان اجازه ندارند به حیوانات غذا بدهند."
+      ]
+     ]
+    },
+    {
+     "head": "Adjektive: -isch bei Fremdwörtern, Partizipien als Fachadjektive",
+     "de": "Bei Fremdwörtern bildet -isch das Adjektiv: das Gen → genetisch, die Moral → moralisch, die Ethik → ethisch, die Biologie → biologisch. Partizipien werden oft zu Fachadjektiven, auch in Komposita: genmanipuliert (= durch Gentechnik verändert), vom Aussterben bedroht.",
+     "fa": "در واژه‌های بیگانه ‎-isch‎ صفت می‌سازد: das Gen → genetisch، die Moral → moralisch، die Ethik → ethisch، die Biologie → biologisch. وجه‌های وصفی اغلب به صفت تخصصی تبدیل می‌شوند، حتی در اسم‌های مرکب: genmanipuliert (= تغییریافته با مهندسی ژنتیک)، vom Aussterben bedroht.",
+     "ex": [
+      [
+       "Ob man Tiere klonen darf, ist vor allem eine ethische Frage.",
+       "این‌که آیا می‌توان حیوانات را شبیه‌سازی کرد، بیش از هر چیز یک پرسش اخلاقی است."
+      ],
+      [
+       "In der EU müssen genmanipulierte Lebensmittel gekennzeichnet werden.",
+       "در اتحادیه‌ی اروپا مواد غذایی تراریخته باید برچسب‌گذاری شوند."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "saugen / säugen + das Tier",
+     "das Säugetier, -e",
+     "Delfine sind Säugetiere.",
+     "جنس از Tier: خنثی"
+    ],
+    [
+     "rauben + das Tier",
+     "das Raubtier, -e",
+     "Der Wolf ist ein Raubtier.",
+     "جانور شکارچی"
+    ],
+    [
+     "ziehen + der Vogel",
+     "der Zugvogel, -vögel",
+     "Zugvögel fliegen nach Süden.",
+     "پرنده‌ی مهاجر"
+    ],
+    [
+     "das Laub + der Baum",
+     "der Laubbaum, -bäume",
+     "Buchen sind Laubbäume.",
+     "درخت برگ‌ریز"
+    ],
+    [
+     "die Zelle + der Kern",
+     "der Zellkern, -e",
+     "Die DNA liegt im Zellkern.",
+     "هسته‌ی سلول"
+    ],
+    [
+     "die Arten + die Vielfalt",
+     "die Artenvielfalt",
+     "die Artenvielfalt schützen",
+     "جزء اول جمع است"
+    ],
+    [
+     "der Staub → bestäuben",
+     "die Bestäubung",
+     "die Bestäubung durch Insekten",
+     "be- + اسم → فعل"
+    ],
+    [
+     "die Frucht → befruchten",
+     "die Befruchtung",
+     "die Befruchtung der Eizelle",
+     "be- + اسم → فعل"
+    ],
+    [
+     "sich fortpflanzen",
+     "die Fortpflanzung",
+     "die Fortpflanzung der Fische",
+     "تولیدمثل"
+    ],
+    [
+     "das Erbe → vererben",
+     "die Vererbung",
+     "die Vererbung von Merkmalen",
+     "توارث"
+    ],
+    [
+     "mutieren",
+     "die Mutation, -en",
+     "eine genetische Mutation",
+     "‎-ieren → -ation‎"
+    ],
+    [
+     "züchten",
+     "die Zucht",
+     "die Zucht von Rindern",
+     "ستاک با حذف اوملاوت"
+    ],
+    [
+     "jagen",
+     "die Jagd",
+     "auf die Jagd gehen",
+     "اسم بی‌قاعده"
+    ],
+    [
+     "die Beute → erbeuten",
+     "etw. erbeuten",
+     "einen Fisch erbeuten",
+     "er- + اسم → فعل"
+    ],
+    [
+     "das Futter → füttern",
+     "ein Tier füttern",
+     "die Hühner füttern",
+     "اوملاوت: u → ü"
+    ],
+    [
+     "aussterben",
+     "das Aussterben",
+     "vom Aussterben bedroht",
+     "مصدر اسم‌شده"
+    ],
+    [
+     "das Gen → genetisch",
+     "Adjektiv auf -isch",
+     "genetische Merkmale",
+     "‎-isch‎ در واژه‌های بیگانه"
+    ],
+    [
+     "die Ethik → ethisch",
+     "Adjektiv auf -isch",
+     "ethische Bedenken",
+     "اخلاقی"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Durch das Insektensterben ist die Bestäubung vieler Nutzpflanzen gefährdet.",
+     "fa": "به دلیل مرگ گسترده‌ی حشرات، گرده‌افشانی بسیاری از گیاهان زراعی در خطر است.",
+     "note": "Bestäubung از bestäuben ← Staub."
+    },
+    {
+     "de": "Der Eisbär ist vom Aussterben bedroht.",
+     "fa": "خرس قطبی در معرض انقراض است.",
+     "note": "das Aussterben = مصدر اسم‌شده."
+    },
+    {
+     "de": "Augenfarbe ist ein Merkmal, das vererbt wird.",
+     "fa": "رنگ چشم ویژگی‌ای است که به ارث می‌رسد.",
+     "note": "vererben ← das Erbe."
+    },
+    {
+     "de": "Viele Menschen haben moralische Bedenken gegen das Klonen von Tieren.",
+     "fa": "بسیاری از مردم درباره‌ی شبیه‌سازی حیوانات تردید اخلاقی دارند.",
+     "note": "Moral → moralisch."
+    },
+    {
+     "de": "Zugvögel legen jedes Jahr Tausende von Kilometern zurück.",
+     "fa": "پرندگان مهاجر هر سال هزاران کیلومتر را طی می‌کنند.",
+     "note": "Zug (کوچ) + Vogel."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L20-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Was ist ein „Säugetier“?",
+   "opts": [
+    "ein Tier, das seine Jungen mit Milch ernährt",
+    "ein Tier, das Blut saugt",
+    "ein Tier, das im Wasser lebt",
+    "ein Tier, das Pflanzen frisst"
+   ],
+   "a": 0,
+   "de": "„säugen“ = Junge mit Milch ernähren; das Grundwort ist „Tier“.",
+   "fa": "säugen یعنی شیر دادن به بچه؛ جزء پایه Tier است."
+  },
+  {
+   "id": "L20-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welchen Artikel hat „Zellkern“?",
+   "opts": [
+    "der",
+    "die",
+    "das",
+    "den"
+   ],
+   "a": 0,
+   "de": "Das Grundwort „der Kern“ bestimmt das Genus.",
+   "fa": "جزء پایه‌ی der Kern جنس را تعیین می‌کند."
+  },
+  {
+   "id": "L20-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "sich fortpflanzen → die ___",
+   "a": [
+    "Fortpflanzung"
+   ],
+   "de": "Das Nomen zum Prozess endet auf -ung: die Fortpflanzung.",
+   "fa": "اسم این فرایند با ‎-ung‎ تمام می‌شود: die Fortpflanzung."
+  },
+  {
+   "id": "L20-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "mutieren → die ___",
+   "a": [
+    "Mutation"
+   ],
+   "de": "Verben auf -ieren bilden oft Nomen auf -ation.",
+   "fa": "فعل‌های ‎-ieren‎ اغلب اسم ‎-ation‎ می‌سازند."
+  },
+  {
+   "id": "L20-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „züchten“?",
+   "opts": [
+    "die Zucht",
+    "die Züchtungheit",
+    "der Zuch",
+    "das Gezüchtnis"
+   ],
+   "a": 0,
+   "de": "Das Nomen ist der Stamm ohne Umlaut: die Zucht.",
+   "fa": "اسم همان ستاک بدون اوملاوت است: die Zucht."
+  },
+  {
+   "id": "L20-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Aus welchem Nomen ist „bestäuben“ gebildet?",
+   "opts": [
+    "der Staub",
+    "die Stube",
+    "der Stab",
+    "die Staude"
+   ],
+   "a": 0,
+   "de": "be- + Staub + Umlaut → bestäuben.",
+   "fa": "be- + Staub + اوملاوت → bestäuben."
+  },
+  {
+   "id": "L20-g7",
+   "t": "t1",
+   "type": "gap",
+   "q": "die Beute → etw. ___ (Verb mit Präfix: als Beute fangen)",
+   "a": [
+    "erbeuten"
+   ],
+   "de": "Mit dem Präfix er- wird aus „Beute“ das Verb „erbeuten“.",
+   "fa": "با پیشوند er- از Beute فعل erbeuten ساخته می‌شود."
+  },
+  {
+   "id": "L20-g8",
+   "t": "t1",
+   "type": "mc",
+   "q": "Das Futter → ein Tier ___",
+   "opts": [
+    "füttern",
+    "futternung",
+    "befuttern",
+    "verfüttertheit"
+   ],
+   "a": 0,
+   "de": "Aus „Futter“ wird mit Umlaut das Verb „füttern“.",
+   "fa": "از Futter با اوملاوت فعل füttern ساخته می‌شود."
+  },
+  {
+   "id": "L20-g9",
+   "t": "t1",
+   "type": "gap",
+   "q": "das Gen → ___ (Adjektiv)",
+   "a": [
+    "genetisch"
+   ],
+   "de": "Bei Fremdwörtern bildet -isch das Adjektiv: genetisch.",
+   "fa": "در واژه‌های بیگانه ‎-isch‎ صفت می‌سازد: genetisch."
+  },
+  {
+   "id": "L20-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "Was bedeutet „genmanipuliert“?",
+   "opts": [
+    "durch Gentechnik verändert",
+    "von Natur aus krank",
+    "besonders gesund",
+    "nicht vererbbar"
+   ],
+   "a": 0,
+   "de": "Partizip-Kompositum: Gen + manipuliert = durch Eingriff in die Gene verändert.",
+   "fa": "اسم‌صفت مرکب: Gen + manipuliert یعنی با دستکاری ژن‌ها تغییر یافته."
+  },
+  {
+   "id": "L20-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Viele Tierarten sind vom ___ bedroht.",
+   "opts": [
+    "Aussterben",
+    "Aussterbung",
+    "Ausgestorben",
+    "Aussterb"
+   ],
+   "a": 0,
+   "de": "Der nominalisierte Infinitiv lautet „das Aussterben“; nach „vom“ (von dem) im Dativ.",
+   "fa": "مصدر اسم‌شده das Aussterben است و بعد از vom در حالت Dativ می‌آید."
+  },
+  {
+   "id": "L20-g12",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Paar ist FALSCH?",
+   "opts": [
+    "die Ethik → ethlich",
+    "die Moral → moralisch",
+    "das Erbe → vererben",
+    "blühen → die Blüte"
+   ],
+   "a": 0,
+   "de": "Das Adjektiv zu „Ethik“ lautet „ethisch“, nicht „ethlich“.",
+   "fa": "صفت Ethik واژه‌ی ethisch است، نه ethlich."
+  }
  ]
 });

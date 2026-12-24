@@ -1018,5 +1018,347 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Altersangaben",
+   "title_fa": "عبارت‌های کاربردی: بیان سن",
+   "goal_de": "Mit diesen Redemitteln geben Sie das Alter von Personen oder Altersgruppen präzise an – in Statistiken, Gesetzestexten und Alltagsgesprächen: „die 18- bis 35-Jährigen“, „im Alter von sechs Jahren“, „ab dem 17. Lebensjahr“, „Menschen mittleren Alters“, „mit zunehmendem Alter“.",
+   "goal_fa": "با این عبارت‌ها سن افراد یا گروه‌های سنی را دقیق بیان می‌کنید؛ در آمار، متن‌های قانونی و گفت‌وگوهای روزمره: «die 18- bis 35-Jährigen»، «im Alter von sechs Jahren»، «ab dem 17. Lebensjahr»، «Menschen mittleren Alters»، «mit zunehmendem Alter».",
+   "rules": [
+    {
+     "head": "„der / die …-Jährige“: Nomen wie ein Adjektiv dekliniert",
+     "de": "Das Nomen „…-Jährige“ wird großgeschrieben, mit Bindestrich an die Zahl gehängt und wie ein Adjektiv dekliniert: der 20-Jährige, ein 20-Jähriger, die 20-Jährigen, 60 % der 18- bis 35-Jährigen. Das Adjektiv schreibt man dagegen klein: ein zehnjähriges / 10-jähriges Kind.",
+     "fa": "اسم «…-Jährige» با حرف بزرگ نوشته می‌شود، با خط تیره به عدد می‌چسبد و مثل صفت صرف می‌شود: der 20-Jährige، ein 20-Jähriger، die 20-Jährigen، ‎60 %‎ der 18- bis 35-Jährigen. اما صفت با حرف کوچک نوشته می‌شود: ein zehnjähriges / 10-jähriges Kind.",
+     "ex": [
+      [
+       "Fast alle 14- bis 19-Jährigen besitzen heute ein Smartphone.",
+       "امروزه تقریباً همه‌ی نوجوانان ۱۴ تا ۱۹ ساله گوشی هوشمند دارند."
+      ],
+      [
+       "Ein 75-Jähriger hat den Stadtmarathon in unter vier Stunden beendet.",
+       "یک مرد ۷۵ ساله ماراتن شهر را در کمتر از چهار ساعت به پایان رساند."
+      ],
+      [
+       "Meine zehnjährige Nichte spielt schon seit drei Jahren Klavier.",
+       "خواهرزاده‌ی ده‌ساله‌ام از سه سال پیش پیانو می‌نوازد."
+      ]
+     ]
+    },
+    {
+     "head": "„mit … Jahren“ und „im Alter von … Jahren“",
+     "de": "Beide Ausdrücke nennen das Alter, in dem etwas geschieht. Nach „mit“ und „von“ steht der Dativ, deshalb heißt es „Jahren“ mit -n. „im Alter von“ klingt etwas formeller und ist in Nachrichten und Biografien häufig.",
+     "fa": "هر دو عبارت سنی را که در آن اتفاقی می‌افتد بیان می‌کنند. بعد از mit و von حالت Dativ می‌آید، پس «Jahren» با ‎-n‎ است. «im Alter von» کمی رسمی‌تر است و در اخبار و زندگی‌نامه‌ها زیاد دیده می‌شود.",
+     "ex": [
+      [
+       "Mit 18 Jahren darf man in Deutschland den Bundestag wählen.",
+       "در آلمان از ۱۸ سالگی می‌توان در انتخابات مجلس فدرال رأی داد."
+      ],
+      [
+       "Die Schriftstellerin ist im Alter von 91 Jahren gestorben.",
+       "این نویسنده در ۹۱ سالگی درگذشت."
+      ]
+     ]
+    },
+    {
+     "head": "„ab dem / bis zum … Lebensjahr“",
+     "de": "Mit „Lebensjahr“ steht eine Ordinalzahl: ab dem 17. (siebzehnten) Lebensjahr, bis zum 18. Lebensjahr. Im Alltag meint „ab dem 18. Lebensjahr“ meist einfach „ab 18“. Juristisch genau heißt es „nach Vollendung des 18. Lebensjahres“ – also ab dem 18. Geburtstag.",
+     "fa": "با Lebensjahr عدد ترتیبی می‌آید: ab dem 17. (siebzehnten) Lebensjahr، bis zum 18. Lebensjahr. در زبان روزمره «ab dem 18. Lebensjahr» معمولاً یعنی «از ۱۸ سالگی». در زبان حقوقی دقیق می‌گویند «nach Vollendung des 18. Lebensjahres»، یعنی از روز تولد ۱۸ سالگی.",
+     "ex": [
+      [
+       "Ab dem 16. Lebensjahr dürfen Jugendliche in einigen Bundesländern an Kommunalwahlen teilnehmen.",
+       "در برخی ایالت‌ها نوجوانان از ۱۶ سالگی می‌توانند در انتخابات محلی شرکت کنند."
+      ],
+      [
+       "Bis zum sechsten Lebensjahr entwickelt sich das Sprachvermögen besonders schnell.",
+       "توانایی زبانی تا شش‌سالگی به‌ویژه سریع رشد می‌کند."
+      ]
+     ]
+    },
+    {
+     "head": "Altersgruppen und Entwicklungen: „Menschen mittleren Alters“, „mit zunehmendem Alter“",
+     "de": "„Menschen mittleren Alters“ (Genitiv) bezeichnet etwa die 40- bis 60-Jährigen. „mit zunehmendem Alter“ bedeutet „je älter man wird“ und beschreibt eine Entwicklung. Weitere Ausdrücke: „im hohen Alter“, „in jungen Jahren“, „im Kindesalter“.",
+     "fa": "«Menschen mittleren Alters» (حالت Genitiv) تقریباً به افراد ۴۰ تا ۶۰ ساله گفته می‌شود. «mit zunehmendem Alter» یعنی «هرچه آدم مسن‌تر می‌شود» و یک روند را توصیف می‌کند. عبارت‌های دیگر: «im hohen Alter»، «in jungen Jahren»، «im Kindesalter».",
+     "ex": [
+      [
+       "Mit zunehmendem Alter steigt das Risiko für Herz-Kreislauf-Erkrankungen.",
+       "با بالا رفتن سن، خطر بیماری‌های قلبی‌عروقی افزایش می‌یابد."
+      ],
+      [
+       "Viele Menschen mittleren Alters denken über einen beruflichen Neuanfang nach.",
+       "بسیاری از افراد میان‌سال به شروعی تازه در کارشان فکر می‌کنند."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "die …-Jährigen",
+     "Altersgruppe als Nomen",
+     "die 18- bis 35-Jährigen",
+     "مثل صفت صرف می‌شود؛ با حرف بزرگ"
+    ],
+    [
+     "ein …-Jähriger / eine …-Jährige",
+     "einzelne Person",
+     "ein 30-Jähriger aus Köln",
+     "بعد از ein پسوند ‎-er‎ برای مذکر"
+    ],
+    [
+     "…jährig (Adjektiv)",
+     "Alter als Eigenschaft",
+     "ein zehnjähriges Mädchen",
+     "صفت با حرف کوچک"
+    ],
+    [
+     "mit … Jahren",
+     "Alter bei einem Ereignis",
+     "Mit 18 Jahren ist man volljährig.",
+     "Dativ: Jahren"
+    ],
+    [
+     "im Alter von … Jahren",
+     "Alter, formeller",
+     "im Alter von sechs Jahren",
+     "رسمی‌تر؛ در اخبار رایج"
+    ],
+    [
+     "ab dem … Lebensjahr",
+     "Beginn einer Altersgrenze",
+     "ab dem 17. Lebensjahr",
+     "عدد ترتیبی"
+    ],
+    [
+     "bis zum … Lebensjahr",
+     "Ende einer Altersgrenze",
+     "bis zum 14. Lebensjahr",
+     "عدد ترتیبی؛ zum = zu dem"
+    ],
+    [
+     "nach Vollendung des … Lebensjahres",
+     "juristisch genau",
+     "nach Vollendung des 18. Lebensjahres",
+     "یعنی پس از تولد … سالگی"
+    ],
+    [
+     "Menschen mittleren Alters",
+     "Altersgruppe ca. 40–60",
+     "Kurse für Menschen mittleren Alters",
+     "میان‌سال؛ Genitiv"
+    ],
+    [
+     "mit zunehmendem Alter",
+     "Entwicklung = je älter",
+     "Mit zunehmendem Alter schläft man weniger.",
+     "«با افزایش سن»"
+    ],
+    [
+     "im hohen Alter",
+     "sehr alt",
+     "noch im hohen Alter aktiv",
+     "در سنین بالا"
+    ],
+    [
+     "in jungen Jahren",
+     "jung",
+     "schon in jungen Jahren erfolgreich",
+     "در جوانی"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Laut Umfrage nutzen 90 Prozent der 20- bis 29-Jährigen täglich soziale Netzwerke.",
+     "fa": "بر اساس یک نظرسنجی، ۹۰ درصد افراد ۲۰ تا ۲۹ ساله هر روز از شبکه‌های اجتماعی استفاده می‌کنند.",
+     "note": "در توصیف نمودار و آمار بسیار رایج است."
+    },
+    {
+     "de": "Ich habe mit sechs Jahren angefangen, Geige zu spielen.",
+     "fa": "من از شش‌سالگی ویولن زدن را شروع کردم.",
+     "note": "mit + Zahl + Jahren."
+    },
+    {
+     "de": "Kinder bis zum zwölften Lebensjahr müssen im Auto einen Kindersitz benutzen.",
+     "fa": "کودکان تا دوازده‌سالگی باید در خودرو از صندلی کودک استفاده کنند.",
+     "note": "bis zum + عدد ترتیبی + Lebensjahr."
+    },
+    {
+     "de": "Mit zunehmendem Alter wird man oft gelassener.",
+     "fa": "با بالا رفتن سن، آدم اغلب آرام‌تر می‌شود.",
+     "note": "= Je älter man wird, desto gelassener wird man."
+    },
+    {
+     "de": "Die Teilnehmer sind überwiegend Menschen mittleren Alters.",
+     "fa": "شرکت‌کنندگان بیشتر افراد میان‌سال هستند.",
+     "note": "mittleren Alters بدون حرف تعریف."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L7-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "60 % der 18- bis 35-___ kaufen regelmäßig online ein.",
+   "opts": [
+    "Jährigen",
+    "jährigen",
+    "Jährige",
+    "Jahren"
+   ],
+   "a": 0,
+   "de": "Nach „der“ (Genitiv Plural) heißt es „Jährigen“, großgeschrieben, weil es ein Nomen ist.",
+   "fa": "بعد از der (Genitiv جمع) شکل درست «Jährigen» است و چون اسم است با حرف بزرگ نوشته می‌شود."
+  },
+  {
+   "id": "L7-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welche Schreibweise ist richtig?",
+   "opts": [
+    "ein zehnjähriges Kind",
+    "ein Zehnjähriges Kind",
+    "ein zehn-Jähriges Kind",
+    "ein zehn Jähriges Kind"
+   ],
+   "a": 0,
+   "de": "Als Adjektiv vor einem Nomen schreibt man „zehnjährig“ klein und zusammen.",
+   "fa": "به‌عنوان صفت پیش از اسم، zehnjährig با حرف کوچک و سرهم نوشته می‌شود."
+  },
+  {
+   "id": "L7-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die meisten Kinder kommen im Alter ___ sechs Jahren in die Schule. (Präposition)",
+   "a": [
+    "von"
+   ],
+   "de": "Die Wendung lautet „im Alter von + D“.",
+   "fa": "عبارت درست «im Alter von + Dativ» است."
+  },
+  {
+   "id": "L7-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Mit 18 ___ darf man in Deutschland wählen.",
+   "opts": [
+    "Jahren",
+    "Jahre",
+    "Jahr",
+    "Jahres"
+   ],
+   "a": 0,
+   "de": "Nach „mit“ steht der Dativ Plural: Jahren.",
+   "fa": "بعد از mit حالت Dativ جمع می‌آید: Jahren."
+  },
+  {
+   "id": "L7-g5",
+   "t": "t1",
+   "type": "gap",
+   "q": "Ab ___ 17. Lebensjahr darf man in Begleitung Auto fahren. (Artikel)",
+   "a": [
+    "dem"
+   ],
+   "de": "„ab dem … Lebensjahr“ – „ab“ verlangt hier den Dativ.",
+   "fa": "در «ab dem … Lebensjahr» حرف اضافه‌ی ab با Dativ می‌آید."
+  },
+  {
+   "id": "L7-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "„Je älter man wird, desto schwerer lernt man Vokabeln.“ = ___ lernt man Vokabeln schwerer.",
+   "opts": [
+    "Mit zunehmendem Alter",
+    "Im Alter von",
+    "Bis zum Lebensjahr",
+    "Mittleren Alters"
+   ],
+   "a": 0,
+   "de": "„mit zunehmendem Alter“ = je älter man wird.",
+   "fa": "«mit zunehmendem Alter» یعنی «هرچه مسن‌تر شود»."
+  },
+  {
+   "id": "L7-g7",
+   "t": "t1",
+   "type": "gap",
+   "q": "Menschen ___ Alters sollten regelmäßig Sport treiben. (Adjektiv: zwischen jung und alt)",
+   "a": [
+    "mittleren"
+   ],
+   "de": "Die feste Wendung im Genitiv lautet „Menschen mittleren Alters“.",
+   "fa": "عبارت ثابت با Genitiv «Menschen mittleren Alters» است."
+  },
+  {
+   "id": "L7-g8",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ein 25-___ hat den Wettbewerb gewonnen.",
+   "opts": [
+    "Jähriger",
+    "Jährige",
+    "Jährigen",
+    "jähriger"
+   ],
+   "a": 0,
+   "de": "Nach dem unbestimmten Artikel „ein“ (maskulin, Nominativ) endet das Nomen auf -er.",
+   "fa": "بعد از ein (مذکر، Nominativ) اسم با ‎-er‎ تمام می‌شود."
+  },
+  {
+   "id": "L7-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welche Formulierung ist juristisch am genauesten?",
+   "opts": [
+    "nach Vollendung des 18. Lebensjahres",
+    "mit 18 Jahren ungefähr",
+    "so um die 18",
+    "im 18. Jahr herum"
+   ],
+   "a": 0,
+   "de": "In Gesetzestexten heißt es „nach Vollendung des … Lebensjahres“.",
+   "fa": "در متن‌های قانونی گفته می‌شود «nach Vollendung des … Lebensjahres»."
+  },
+  {
+   "id": "L7-g10",
+   "t": "t1",
+   "type": "gap",
+   "q": "Bis ___ 14. Lebensjahr gelten Kinder in Deutschland als strafunmündig. (zu + dem)",
+   "a": [
+    "zum"
+   ],
+   "de": "„bis zum … Lebensjahr“; zum = zu dem.",
+   "fa": "«bis zum … Lebensjahr»؛ zum کوتاه‌شده‌ی zu dem است."
+  },
+  {
+   "id": "L7-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Der Komponist starb ___ 93 Jahren.",
+   "opts": [
+    "im Alter von",
+    "im Alter mit",
+    "mit Alter von",
+    "am Alter von"
+   ],
+   "a": 0,
+   "de": "Die feste Wendung ist „im Alter von + Zahl + Jahren“.",
+   "fa": "عبارت ثابت «im Alter von + عدد + Jahren» است."
+  },
+  {
+   "id": "L7-g12",
+   "t": "t1",
+   "type": "mc",
+   "q": "Was bedeutet „in jungen Jahren“?",
+   "opts": [
+    "als man jung war",
+    "in den nächsten Jahren",
+    "seit wenigen Jahren",
+    "in Schaltjahren"
+   ],
+   "a": 0,
+   "de": "„in jungen Jahren“ = in der Jugend.",
+   "fa": "«in jungen Jahren» یعنی در جوانی."
+  }
  ]
 });

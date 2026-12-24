@@ -1015,5 +1015,487 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Vorlieben",
+   "title_fa": "عبارت‌های کاربردی: بیان ترجیح و علاقه",
+   "goal_de": "Mit diesen Redemitteln sagen Sie, welche Freizeitbeschäftigung Sie einer anderen vorziehen: „Ich gehe lieber ins Kabarett, als ins Ballett zu gehen“, „Ich ziehe es vor, zu wandern“, „Ich bevorzuge Brettspiele“, „Ich ziehe das Lesen dem Fernsehen vor“. Wichtig sind dabei die richtigen Kasus und der Infinitiv mit „zu“.",
+   "goal_fa": "با این عبارت‌ها می‌گویید کدام سرگرمی را به سرگرمی دیگر ترجیح می‌دهید: «Ich gehe lieber ins Kabarett, als ins Ballett zu gehen»، «Ich ziehe es vor, zu wandern»، «Ich bevorzuge Brettspiele»، «Ich ziehe das Lesen dem Fernsehen vor». نکته‌ی مهم، حالت‌های دستوری درست و مصدر با zu است.",
+   "rules": [
+    {
+     "head": "„Ich … lieber …, als … zu …“",
+     "de": "„lieber“ ist der Komparativ von „gern“. Im Hauptsatz steht das konjugierte Verb mit „lieber“; der Vergleich folgt mit „als … zu + Infinitiv“. Ohne Verb im zweiten Teil genügt „als“: „Ich spiele lieber Schach als Karten.“",
+     "fa": "«lieber» صفت تفضیلی gern است. در جمله‌ی اصلی فعل صرف‌شده با lieber می‌آید و مقایسه با «als … zu + مصدر» دنبال می‌شود. اگر بخش دوم فعل نداشته باشد، als کافی است: «Ich spiele lieber Schach als Karten.»",
+     "ex": [
+      [
+       "Ich unternehme lieber eine Radtour, als den ganzen Tag zu faulenzen.",
+       "ترجیح می‌دهم دوچرخه‌سواری بروم تا این‌که تمام روز تنبلی کنم."
+      ],
+      [
+       "Ich gehe lieber ins Konzert als ins Theater.",
+       "کنسرت رفتن را به تئاتر رفتن ترجیح می‌دهم."
+      ]
+     ]
+    },
+    {
+     "head": "„Ich ziehe es vor, … zu …“",
+     "de": "Nach „Ich ziehe es vor“ folgt ein Infinitivsatz mit „zu“. „es“ verweist auf diesen Infinitivsatz. Bei trennbaren Verben steht „zu“ in der Mitte: „Ich ziehe es vor, am Wochenende auszugehen.“",
+     "fa": "بعد از «Ich ziehe es vor» جمله‌ی مصدری با zu می‌آید و es به همین جمله‌ی مصدری اشاره دارد. در فعل‌های جداشدنی zu وسط فعل قرار می‌گیرد: «Ich ziehe es vor, am Wochenende auszugehen.»",
+     "ex": [
+      [
+       "Ich ziehe es vor, meine Freizeit in der Natur zu verbringen.",
+       "ترجیح می‌دهم وقت آزادم را در طبیعت بگذرانم."
+      ],
+      [
+       "Ich ziehe es vor, abends auszugehen, statt fernzusehen.",
+       "ترجیح می‌دهم شب‌ها بیرون بروم تا این‌که تلویزیون ببینم."
+      ]
+     ]
+    },
+    {
+     "head": "„Ich bevorzuge + Akkusativ“",
+     "de": "„bevorzugen“ verlangt ein Akkusativobjekt, also meist ein Nomen. Aktivitäten werden deshalb nominalisiert: wandern → das Wandern, zeichnen → das Zeichnen; eine Radtour unternehmen → eine Radtour. Der Ausdruck klingt etwas formeller als „lieber“.",
+     "fa": "bevorzugen مفعول رایی (Akkusativ) می‌خواهد، یعنی معمولاً یک اسم. به همین دلیل فعالیت‌ها اسم می‌شوند: wandern → das Wandern، zeichnen → das Zeichnen؛ eine Radtour unternehmen → eine Radtour. این عبارت کمی رسمی‌تر از lieber است.",
+     "ex": [
+      [
+       "Im Urlaub bevorzuge ich das Wandern.",
+       "در تعطیلات کوه‌پیمایی را ترجیح می‌دهم."
+      ],
+      [
+       "Viele Jugendliche bevorzugen Computerspiele.",
+       "بسیاری از نوجوانان بازی‌های کامپیوتری را ترجیح می‌دهند."
+      ]
+     ]
+    },
+    {
+     "head": "„Ich ziehe A (Akk.) D (Dat.) vor“",
+     "de": "Bei „etwas einer Sache vorziehen“ steht das, was man lieber mag, im Akkusativ, die Alternative im Dativ. Das Präfix „vor“ steht am Satzende. Achten Sie auf die Dativformen: dem Wandern, der Gartenarbeit, den Brettspielen.",
+     "fa": "در «etwas einer Sache vorziehen» چیزی که بیشتر دوست دارید در حالت رایی (Akkusativ) و گزینه‌ی دیگر در حالت به‌ای (Dativ) می‌آید. پیشوند vor در آخر جمله می‌نشیند. به شکل‌های Dativ دقت کنید: dem Wandern، der Gartenarbeit، den Brettspielen.",
+     "ex": [
+      [
+       "Ich ziehe eine Fahrradtour dem Wandern vor.",
+       "دوچرخه‌سواری را به پیاده‌روی ترجیح می‌دهم."
+      ],
+      [
+       "Meine Schwester zieht das Kabarett dem Ballett vor.",
+       "خواهرم کاباره را به باله ترجیح می‌دهد."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Ich … lieber …, als … zu …",
+     "Vorliebe mit zwei Verben",
+     "Ich lese lieber, als fernzusehen.",
+     "lieber = تفضیلی gern"
+    ],
+    [
+     "Ich … lieber … als …",
+     "Vorliebe ohne zweites Verb",
+     "Ich spiele lieber Tennis als Golf.",
+     "بدون zu"
+    ],
+    [
+     "Am liebsten …",
+     "stärkste Vorliebe",
+     "Am liebsten male ich.",
+     "عالی‌ترین درجه‌ی gern"
+    ],
+    [
+     "Ich ziehe es vor, … zu …",
+     "Vorliebe + Infinitiv",
+     "Ich ziehe es vor, zu Hause zu bleiben.",
+     "es به جمله‌ی مصدری اشاره دارد"
+    ],
+    [
+     "Ich bevorzuge + Akk.",
+     "Vorliebe + Nomen",
+     "Ich bevorzuge das Zeichnen.",
+     "فعالیت را اسم کنید"
+    ],
+    [
+     "Ich ziehe A dem / der D vor.",
+     "zwei Dinge vergleichen",
+     "Ich ziehe Jazz der Klassik vor.",
+     "ترجیح‌یافته Akk.، دیگری Dat."
+    ],
+    [
+     "Mir gefällt … besser als …",
+     "Vorliebe, Alltag",
+     "Mir gefällt Kino besser als Theater.",
+     "فاعل همان چیزی است که خوشایند است"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Am Wochenende schlafe ich lieber aus, als früh joggen zu gehen.",
+     "fa": "آخر هفته ترجیح می‌دهم تا دیر بخوابم تا این‌که صبح زود بروم بدوم.",
+     "note": "ausschlafen جداشدنی است: schlafe … aus."
+    },
+    {
+     "de": "Ich ziehe es vor, Filme im Kino statt auf dem Handy anzusehen.",
+     "fa": "ترجیح می‌دهم فیلم‌ها را در سینما ببینم، نه روی گوشی.",
+     "note": "sich etw. ansehen → anzusehen."
+    },
+    {
+     "de": "Bei schlechtem Wetter bevorzuge ich Brettspiele mit Freunden.",
+     "fa": "در هوای بد بازی‌های رومیزی با دوستان را ترجیح می‌دهم.",
+     "note": "bevorzugen + Akkusativ."
+    },
+    {
+     "de": "Mein Vater zieht die Gartenarbeit jedem Fitnessstudio vor.",
+     "fa": "پدرم کار در باغچه را به هر باشگاه بدنسازی ترجیح می‌دهد.",
+     "note": "jedem Fitnessstudio = Dativ."
+    },
+    {
+     "de": "Am liebsten verbringe ich meine freien Abende mit Lesen.",
+     "fa": "بیشتر از همه دوست دارم عصرهای آزادم را با کتاب خواندن بگذرانم.",
+     "note": "am liebsten = بیشترین علاقه."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Redemittel: Vergleiche",
+   "title_fa": "عبارت‌های کاربردی: مقایسه کردن",
+   "goal_de": "Mit diesen Redemitteln vergleichen Sie Daten, zum Beispiel das Freizeitverhalten junger Erwachsener früher und heute. Sie stellen zwei Aussagen mit „im Vergleich dazu“, „dagegen“ oder „demgegenüber“ gegenüber und nutzen Strukturen wie „im Vergleich zu + D“ und „während“.",
+   "goal_fa": "با این عبارت‌ها داده‌ها را مقایسه می‌کنید؛ مثلاً رفتار اوقات فراغت جوانان در گذشته و امروز. دو گزاره را با «im Vergleich dazu»، «dagegen» یا «demgegenüber» در برابر هم قرار می‌دهید و از ساختارهایی مثل «im Vergleich zu + D» و «während» استفاده می‌کنید.",
+   "rules": [
+    {
+     "head": "„Im Vergleich dazu“, „Dagegen“, „Demgegenüber“ auf Position 1",
+     "de": "Diese drei Ausdrücke verbinden zwei Hauptsätze. Sie beziehen sich auf den vorherigen Satz und stehen am Anfang des zweiten Satzes; danach folgt sofort das konjugierte Verb. „Dagegen“ kann auch im Mittelfeld stehen: „Heute treiben junge Leute dagegen mehr Sport.“",
+     "fa": "این سه عبارت دو جمله‌ی اصلی را به هم وصل می‌کنند. به جمله‌ی قبلی اشاره دارند و در آغاز جمله‌ی دوم می‌آیند؛ بلافاصله بعد از آن‌ها فعل صرف‌شده قرار می‌گیرد. dagegen می‌تواند وسط جمله هم بیاید: «Heute treiben junge Leute dagegen mehr Sport.»",
+     "ex": [
+      [
+       "1960 sahen junge Erwachsene sechs Stunden pro Woche fern. Im Vergleich dazu sind es heute zehn Stunden.",
+       "در سال ۱۹۶۰ جوانان هفته‌ای شش ساعت تلویزیون تماشا می‌کردند. در مقایسه با آن، امروز این رقم ده ساعت است."
+      ],
+      [
+       "Früher gingen viele am Wochenende tanzen. Demgegenüber bleiben heute mehr junge Leute zu Hause.",
+       "در گذشته بسیاری آخر هفته به رقص می‌رفتند. در مقابل، امروز جوانان بیشتری در خانه می‌مانند."
+      ]
+     ]
+    },
+    {
+     "head": "„im Vergleich zu + D“ / „verglichen mit + D“",
+     "de": "Diese Präpositionalgruppen vergleichen innerhalb eines Satzes. Danach steht der Dativ: im Vergleich zum Jahr 1960, verglichen mit der Elterngeneration.",
+     "fa": "این گروه‌های حرف اضافه‌ای در درون یک جمله مقایسه می‌کنند و بعد از آن‌ها Dativ می‌آید: im Vergleich zum Jahr 1960، verglichen mit der Elterngeneration.",
+     "ex": [
+      [
+       "Im Vergleich zu 1960 verbringen junge Leute heute deutlich mehr Zeit im Internet.",
+       "در مقایسه با ۱۹۶۰، جوانان امروز به‌مراتب زمان بیشتری را در اینترنت می‌گذرانند."
+      ],
+      [
+       "Verglichen mit ihren Eltern treiben die Jugendlichen mehr Sport.",
+       "در مقایسه با والدینشان، نوجوانان بیشتر ورزش می‌کنند."
+      ]
+     ]
+    },
+    {
+     "head": "„während“ als Konjunktion des Gegensatzes",
+     "de": "„während“ verbindet zwei gegensätzliche Aussagen in einem Satz. Der während-Satz ist ein Nebensatz, das Verb steht am Ende. Steht er vorne, beginnt der Hauptsatz mit dem Verb.",
+     "fa": "«während» دو گزاره‌ی متضاد را در یک جمله به هم وصل می‌کند. جمله‌ی während وابسته است و فعل آن آخر جمله است. اگر اول بیاید، جمله‌ی اصلی با فعل شروع می‌شود.",
+     "ex": [
+      [
+       "Während junge Erwachsene 1960 kaum Sport trieben, sind sie heute vier Stunden pro Woche aktiv.",
+       "در حالی که جوانان در سال ۱۹۶۰ تقریباً ورزش نمی‌کردند، امروز هفته‌ای چهار ساعت فعال‌اند."
+      ],
+      [
+       "Die Zeit mit der Familie ist gesunken, während die Zeit am Computer stark gestiegen ist.",
+       "زمانی که با خانواده می‌گذرد کم شده، در حالی که زمان پای کامپیوتر به‌شدت بالا رفته است."
+      ]
+     ]
+    },
+    {
+     "head": "Komparativ und Mengenangaben",
+     "de": "Für den Vergleich brauchen Sie den Komparativ mit „als“ (mehr als, weniger als, länger als) und Angaben zum Unterschied: doppelt so viel wie, deutlich / etwas mehr, genauso viel wie. Bei Gleichheit steht „so … wie“, bei Ungleichheit „…er als“.",
+     "fa": "برای مقایسه به صفت تفضیلی با als (mehr als، weniger als، länger als) و بیان اندازه‌ی تفاوت نیاز دارید: doppelt so viel wie، deutlich / etwas mehr، genauso viel wie. برای برابری «so … wie» و برای نابرابری «…er als» به کار می‌رود.",
+     "ex": [
+      [
+       "Heute surfen junge Leute fast doppelt so lange im Internet wie vor zehn Jahren.",
+       "امروز جوانان تقریباً دو برابر ده سال پیش در اینترنت وقت می‌گذرانند."
+      ],
+      [
+       "Für die Familie bleibt heute etwas weniger Zeit als früher.",
+       "امروز برای خانواده کمی کمتر از گذشته وقت می‌ماند."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Im Vergleich dazu …",
+     "Gegenüberstellung, Position 1",
+     "Im Vergleich dazu sind es heute 4 Stunden.",
+     "به جمله‌ی قبل اشاره دارد"
+    ],
+    [
+     "Dagegen …",
+     "Gegensatz, Position 1 oder Mittelfeld",
+     "Dagegen sehen Ältere mehr fern.",
+     "«در مقابل»"
+    ],
+    [
+     "Demgegenüber …",
+     "Gegensatz, formell",
+     "Demgegenüber ist der Anteil gesunken.",
+     "رسمی و نوشتاری"
+    ],
+    [
+     "im Vergleich zu + D",
+     "Vergleich im Satz",
+     "im Vergleich zu 1960",
+     "zu + dem = zum"
+    ],
+    [
+     "verglichen mit + D",
+     "Vergleich im Satz",
+     "verglichen mit früher",
+     "معادل im Vergleich zu"
+    ],
+    [
+     "während …",
+     "Gegensatz, Nebensatz",
+     "Während A steigt, sinkt B.",
+     "فعل آخر جمله‌ی وابسته"
+    ],
+    [
+     "mehr / weniger … als",
+     "Komparativ",
+     "mehr Zeit als früher",
+     "نابرابری"
+    ],
+    [
+     "doppelt so viel / lange wie",
+     "Unterschied quantifizieren",
+     "doppelt so lange wie 1960",
+     "برابری/چند برابر: so … wie"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "1960 lasen junge Leute fünf Stunden pro Woche. Im Vergleich dazu lesen sie heute nur noch zwei Stunden.",
+     "fa": "در سال ۱۹۶۰ جوانان هفته‌ای پنج ساعت مطالعه می‌کردند. در مقایسه با آن، امروز فقط دو ساعت می‌خوانند.",
+     "note": "الگوی رایج در توصیف نمودار."
+    },
+    {
+     "de": "Meine Großeltern spielten viel Karten. Wir dagegen treffen uns lieber online.",
+     "fa": "پدربزرگ و مادربزرگم زیاد ورق بازی می‌کردند. ما در مقابل ترجیح می‌دهیم آنلاین همدیگر را ببینیم.",
+     "note": "dagegen در میانه‌ی جمله."
+    },
+    {
+     "de": "Im Vergleich zum letzten Jahr gehe ich viel häufiger ins Fitnessstudio.",
+     "fa": "در مقایسه با پارسال خیلی بیشتر به باشگاه می‌روم.",
+     "note": "zum = zu dem؛ Dativ."
+    },
+    {
+     "de": "Während ich am Wochenende gern ausgehe, bleibt mein Mitbewohner lieber zu Hause.",
+     "fa": "در حالی که من آخر هفته دوست دارم بیرون بروم، هم‌خانه‌ام ترجیح می‌دهد در خانه بماند.",
+     "note": "während = در حالی که؛ فعل در آخر."
+    },
+    {
+     "de": "Demgegenüber hat die gemeinsame Zeit mit der Familie deutlich abgenommen.",
+     "fa": "در مقابل، زمان مشترک با خانواده به‌طور محسوسی کاهش یافته است.",
+     "note": "Demgegenüber برای متن نوشتاری."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L8-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich gehe lieber ins Kino, als ___",
+   "opts": [
+    "fernzusehen.",
+    "fernsehen.",
+    "zu fernsehen.",
+    "fernsehen zu."
+   ],
+   "a": 0,
+   "de": "Nach „als“ folgt „zu + Infinitiv“; bei trennbaren Verben steht „zu“ in der Mitte: fernzusehen.",
+   "fa": "بعد از als، «zu + مصدر» می‌آید و در فعل‌های جداشدنی zu وسط است: fernzusehen."
+  },
+  {
+   "id": "L8-g2",
+   "t": "t1",
+   "type": "gap",
+   "q": "Ich ziehe ___ vor, am Wochenende zu wandern. (Pronomen)",
+   "a": [
+    "es"
+   ],
+   "de": "„Ich ziehe es vor, … zu …“ – „es“ verweist auf den Infinitivsatz.",
+   "fa": "در «Ich ziehe es vor, … zu …» ضمیر es به جمله‌ی مصدری اشاره دارد."
+  },
+  {
+   "id": "L8-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich bevorzuge ___",
+   "opts": [
+    "das Zeichnen.",
+    "zu zeichnen.",
+    "zeichnen.",
+    "dem Zeichnen."
+   ],
+   "a": 0,
+   "de": "„bevorzugen“ braucht ein Akkusativobjekt: das (nominalisierte) Zeichnen.",
+   "fa": "bevorzugen مفعول رایی می‌خواهد: das Zeichnen (فعلی که اسم شده)."
+  },
+  {
+   "id": "L8-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich ziehe eine Radtour ___ Wandern vor.",
+   "opts": [
+    "dem",
+    "das",
+    "den",
+    "des"
+   ],
+   "a": 0,
+   "de": "Die Alternative steht im Dativ: dem Wandern.",
+   "fa": "گزینه‌ی دیگر در حالت Dativ می‌آید: dem Wandern."
+  },
+  {
+   "id": "L8-g5",
+   "t": "t1",
+   "type": "gap",
+   "q": "Ich spiele ___ Schach als Karten. (Komparativ von „gern“)",
+   "a": [
+    "lieber"
+   ],
+   "de": "Der Komparativ von „gern“ ist „lieber“.",
+   "fa": "صفت تفضیلی gern واژه‌ی lieber است."
+  },
+  {
+   "id": "L8-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Satz ist korrekt?",
+   "opts": [
+    "Ich ziehe Theater dem Kino vor.",
+    "Ich ziehe Theater das Kino vor.",
+    "Ich ziehe dem Theater das Kino.",
+    "Ich vor ziehe Theater dem Kino."
+   ],
+   "a": 0,
+   "de": "Akkusativ (Theater) + Dativ (dem Kino) + „vor“ am Ende.",
+   "fa": "Akkusativ (Theater) + Dativ (dem Kino) و vor در آخر جمله."
+  },
+  {
+   "id": "L8-g7",
+   "t": "t1",
+   "type": "gap",
+   "q": "Ich ziehe es vor, mit Freunden ___. (ausgehen, Infinitiv mit zu)",
+   "a": [
+    "auszugehen"
+   ],
+   "de": "Trennbares Verb: aus + zu + gehen = auszugehen.",
+   "fa": "فعل جداشدنی: aus + zu + gehen = auszugehen."
+  },
+  {
+   "id": "L8-g8",
+   "t": "t2",
+   "type": "mc",
+   "q": "1960 trieben junge Leute eine Stunde Sport pro Woche. ___ sind es heute vier Stunden.",
+   "opts": [
+    "Im Vergleich dazu",
+    "Im Vergleich zu",
+    "Während",
+    "Als"
+   ],
+   "a": 0,
+   "de": "„Im Vergleich dazu“ bezieht sich auf den vorherigen Satz und steht auf Position 1.",
+   "fa": "«Im Vergleich dazu» به جمله‌ی قبل اشاره دارد و در جایگاه اول می‌آید."
+  },
+  {
+   "id": "L8-g9",
+   "t": "t2",
+   "type": "mc",
+   "q": "Früher sah man wenig fern. Dagegen ___",
+   "opts": [
+    "verbringen junge Leute heute viel Zeit vor dem Bildschirm.",
+    "junge Leute verbringen heute viel Zeit vor dem Bildschirm.",
+    "junge Leute heute viel Zeit vor dem Bildschirm verbringen.",
+    "heute viel Zeit junge Leute vor dem Bildschirm."
+   ],
+   "a": 0,
+   "de": "Nach „Dagegen“ auf Position 1 folgt direkt das Verb.",
+   "fa": "بعد از Dagegen در جایگاه اول، فعل بلافاصله می‌آید."
+  },
+  {
+   "id": "L8-g10",
+   "t": "t2",
+   "type": "gap",
+   "q": "Im Vergleich ___ 1960 gehen junge Leute heute seltener tanzen. (Präposition)",
+   "a": [
+    "zu"
+   ],
+   "de": "Die Wendung lautet „im Vergleich zu + D“.",
+   "fa": "عبارت درست «im Vergleich zu + Dativ» است."
+  },
+  {
+   "id": "L8-g11",
+   "t": "t2",
+   "type": "mc",
+   "q": "___ die Zeit am Computer gestiegen ist, ist die Zeit mit der Familie gesunken.",
+   "opts": [
+    "Während",
+    "Dagegen",
+    "Demgegenüber",
+    "Im Vergleich dazu"
+   ],
+   "a": 0,
+   "de": "Nur „während“ leitet einen Nebensatz ein (Verb am Ende).",
+   "fa": "فقط während جمله‌ی وابسته (با فعل در آخر) می‌سازد."
+  },
+  {
+   "id": "L8-g12",
+   "t": "t2",
+   "type": "mc",
+   "q": "Heute sind junge Erwachsene fast doppelt so lange online ___ vor zehn Jahren.",
+   "opts": [
+    "wie",
+    "als",
+    "dann",
+    "denn so"
+   ],
+   "a": 0,
+   "de": "Nach „doppelt so … “ steht „wie“.",
+   "fa": "بعد از «doppelt so …» واژه‌ی wie می‌آید."
+  },
+  {
+   "id": "L8-g13",
+   "t": "t2",
+   "type": "gap",
+   "q": "Die Zahl der Kinobesuche ist gesunken. ___ ist die Zahl der Streaming-Abos gestiegen. (formell: „im Gegensatz dazu“)",
+   "a": [
+    "Demgegenüber",
+    "Dagegen",
+    "Im Vergleich dazu"
+   ],
+   "de": "„Demgegenüber“ (formell), „Dagegen“ oder „Im Vergleich dazu“ stellen einen Gegensatz her.",
+   "fa": "Demgegenüber (رسمی)، Dagegen یا Im Vergleich dazu تقابل را نشان می‌دهند."
+  },
+  {
+   "id": "L8-g14",
+   "t": "t2",
+   "type": "mc",
+   "q": "Welcher Ausdruck verlangt den Dativ?",
+   "opts": [
+    "verglichen mit",
+    "dagegen",
+    "demgegenüber",
+    "während (Konjunktion)"
+   ],
+   "a": 0,
+   "de": "„verglichen mit“ ist eine Präpositionalgruppe mit Dativ; die anderen sind Adverbien bzw. eine Konjunktion.",
+   "fa": "«verglichen mit» گروه حرف اضافه‌ای با Dativ است؛ بقیه قید یا حرف ربط‌اند."
+  }
  ]
 });

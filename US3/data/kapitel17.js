@@ -1818,5 +1818,393 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Wortbildung: Nominalisierung und Funktionsverbgefüge im Rechtswortschatz",
+   "title_fa": "واژه‌سازی: اسم‌سازی و ترکیب‌های فعلی‌اسمی (Funktionsverbgefüge) در واژگان حقوقی",
+   "goal_de": "Die Sprache von Polizei, Justiz und Presse ist stark nominal: Aus „jdn. festnehmen“ wird „die Festnahme“, aus „betrügen“ „der Betrug“ und „der Betrüger“, aus „anklagen“ „Anklage erheben“. Sie lernen die wichtigsten Muster der Nominalisierung, die Bildung von Personenbezeichnungen und typische Funktionsverbgefüge aus dem Rechtswesen.",
+   "goal_fa": "زبان پلیس، دستگاه قضایی و مطبوعات به‌شدت اسمی است: از «jdn. festnehmen» می‌شود «die Festnahme»، از betrügen می‌شود «der Betrug» و «der Betrüger»، و از anklagen می‌شود «Anklage erheben». مهم‌ترین الگوهای اسم‌سازی، ساختن اسم‌های شخص و ترکیب‌های فعلی‌اسمی رایج در حوزه‌ی حقوق را یاد می‌گیرید.",
+   "rules": [
+    {
+     "head": "Verb → Nomen: -ung, -e und Verbstamm",
+     "de": "Viele Verben bilden ein feminines Nomen auf -ung: ermitteln → die Ermittlung, verhaften → die Verhaftung, verteidigen → die Verteidigung, verurteilen → die Verurteilung. Bei anderen endet das Nomen auf -e (anzeigen → die Anzeige, anklagen → die Anklage, festnehmen → die Festnahme) oder es besteht aus dem Stamm, oft maskulin: betrügen → der Betrug, beweisen → der Beweis, freisprechen → der Freispruch, einbrechen → der Einbruch.",
+     "fa": "بسیاری از فعل‌ها اسم مؤنث با ‎-ung‎ می‌سازند: ermitteln → die Ermittlung، verhaften → die Verhaftung، verteidigen → die Verteidigung، verurteilen → die Verurteilung. در برخی دیگر اسم با ‎-e‎ تمام می‌شود (anzeigen → die Anzeige، anklagen → die Anklage، festnehmen → die Festnahme) یا فقط از ستاک ساخته می‌شود و اغلب مذکر است: betrügen → der Betrug، beweisen → der Beweis، freisprechen → der Freispruch، einbrechen → der Einbruch.",
+     "ex": [
+      [
+       "Nach der Festnahme wurde der Verdächtige sofort verhört.",
+       "پس از دستگیری، مظنون بلافاصله بازجویی شد."
+      ],
+      [
+       "Der Freispruch kam für viele Prozessbeobachter überraschend.",
+       "حکم تبرئه برای بسیاری از ناظران دادگاه غیرمنتظره بود."
+      ]
+     ]
+    },
+    {
+     "head": "Unregelmäßige Nomen: stehlen → der Diebstahl, ermorden → der Mord",
+     "de": "Einige Nomen haben einen anderen Stamm als das Verb und müssen extra gelernt werden: stehlen → der Diebstahl / der Dieb, ermorden → der Mord / der Mörder, verdächtigen → der Verdacht, urteilen → das Urteil.",
+     "fa": "برخی اسم‌ها ستاکی متفاوت با فعل دارند و باید جداگانه حفظ شوند: stehlen → der Diebstahl / der Dieb، ermorden → der Mord / der Mörder، verdächtigen → der Verdacht، urteilen → das Urteil.",
+     "ex": [
+      [
+       "Die Zahl der Fahrraddiebstähle ist in diesem Jahr gestiegen.",
+       "تعداد سرقت‌های دوچرخه امسال افزایش یافته است."
+      ],
+      [
+       "Gegen den Nachbarn besteht ein dringender Verdacht.",
+       "سوءظن جدی علیه همسایه وجود دارد."
+      ]
+     ]
+    },
+    {
+     "head": "Personen: -er / -erin und substantivierte Partizipien",
+     "de": "Wer eine Handlung ausführt, bekommt oft die Endung -er / -erin: der Betrüger, der Einbrecher, der Entführer, der Verteidiger. Personen, mit denen etwas geschieht, werden oft mit dem Partizip II gebildet und wie Adjektive dekliniert: der / die Angeklagte, ein Angeklagter; der / die Verdächtige, eine Verdächtige.",
+     "fa": "کسی که کاری را انجام می‌دهد اغلب پسوند ‎-er / -erin‎ می‌گیرد: der Betrüger، der Einbrecher، der Entführer، der Verteidiger. کسانی که کاری روی آن‌ها انجام می‌شود اغلب با وجه وصفی گذشته (Partizip II) نام‌گذاری می‌شوند و مثل صفت صرف می‌شوند: der / die Angeklagte، ein Angeklagter؛ der / die Verdächtige، eine Verdächtige.",
+     "ex": [
+      [
+       "Der Verteidiger beantragte einen Freispruch für seinen Mandanten.",
+       "وکیل مدافع برای موکلش درخواست تبرئه کرد."
+      ],
+      [
+       "Ein Angeklagter hat das Recht zu schweigen.",
+       "متهم حق دارد سکوت کند."
+      ]
+     ]
+    },
+    {
+     "head": "Adjektiv → Nomen: Schuld, Unschuld, Gerechtigkeit",
+     "de": "Aus Adjektiven werden abstrakte Nomen: schuldig → die Schuld, unschuldig → die Unschuld (hier ist das Adjektiv vom Nomen abgeleitet), gerecht → die Gerechtigkeit, ungerecht → die Ungerechtigkeit, strafbar → die Strafbarkeit.",
+     "fa": "از صفت‌ها اسم‌های انتزاعی ساخته می‌شود: schuldig → die Schuld، unschuldig → die Unschuld (در این‌جا صفت از اسم گرفته شده است)، gerecht → die Gerechtigkeit، ungerecht → die Ungerechtigkeit، strafbar → die Strafbarkeit.",
+     "ex": [
+      [
+       "Die Anwältin will die Unschuld ihrer Mandantin beweisen.",
+       "وکیل می‌خواهد بی‌گناهی موکلش را ثابت کند."
+      ],
+      [
+       "Viele empfinden das milde Urteil als Ungerechtigkeit.",
+       "بسیاری این حکم سبک را بی‌عدالتی می‌دانند."
+      ]
+     ]
+    },
+    {
+     "head": "Funktionsverbgefüge: Nomen + „leeres“ Verb",
+     "de": "In Justiz und Presse ersetzt man ein Verb oft durch Nomen + Funktionsverb. Die Bedeutung trägt das Nomen: Anzeige erstatten (= anzeigen), Anklage erheben (= anklagen), Ermittlungen aufnehmen / einleiten (= zu ermitteln beginnen), ein Urteil fällen / verkünden (= urteilen), eine Straftat begehen / verüben, unter Verdacht stehen (= verdächtigt werden), vor Gericht stellen, in Berufung gehen.",
+     "fa": "در زبان دادگاه و مطبوعات فعل اغلب با «اسم + فعل کمکی» جایگزین می‌شود و بار معنایی بر دوش اسم است: Anzeige erstatten (= anzeigen)، Anklage erheben (= anklagen)، Ermittlungen aufnehmen / einleiten (= شروع به تحقیق کردن)، ein Urteil fällen / verkünden (= urteilen)، eine Straftat begehen / verüben، unter Verdacht stehen (= مظنون بودن)، vor Gericht stellen، in Berufung gehen.",
+     "ex": [
+      [
+       "Die Geschädigte hat bei der Polizei Anzeige gegen den Betrüger erstattet.",
+       "زن زیان‌دیده نزد پلیس علیه کلاهبردار شکایت کرده است."
+      ],
+      [
+       "Die Staatsanwaltschaft hat gegen drei Manager Anklage erhoben.",
+       "دادستانی علیه سه مدیر کیفرخواست صادر کرده است."
+      ],
+      [
+       "Der Bürgermeister steht unter Verdacht, Bestechungsgeld angenommen zu haben.",
+       "شهردار مظنون است که رشوه گرفته باشد."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "gegen ein Gesetz verstoßen → der Gesetzesverstoß",
+     "Stamm + Kompositum",
+     "ein schwerer Gesetzesverstoß",
+     "تخلف از قانون"
+    ],
+    [
+     "jdn. betrügen → der Betrug / der Betrüger",
+     "Stamm / -er",
+     "Betrug im Internet",
+     "کلاهبرداری / کلاهبردار"
+    ],
+    [
+     "etw. stehlen → der Diebstahl / der Dieb",
+     "unregelmäßig",
+     "einen Diebstahl anzeigen",
+     "سرقت / دزد"
+    ],
+    [
+     "einbrechen → der Einbruch / der Einbrecher",
+     "Stamm / -er",
+     "ein Einbruch in der Nacht",
+     "سرقت از منزل / سارق"
+    ],
+    [
+     "jdn. ermorden → der Mord / der Mörder",
+     "unregelmäßig",
+     "einen Mord aufklären",
+     "قتل / قاتل"
+    ],
+    [
+     "jdn. anzeigen → die Anzeige",
+     "-e",
+     "Anzeige erstatten",
+     "شکایت؛ FVG: Anzeige erstatten"
+    ],
+    [
+     "ermitteln → die Ermittlung",
+     "-ung",
+     "Ermittlungen einleiten",
+     "تحقیقات"
+    ],
+    [
+     "jdn. verdächtigen → der Verdacht / der Verdächtige",
+     "unregelmäßig / Partizip",
+     "unter Verdacht stehen",
+     "سوءظن / مظنون"
+    ],
+    [
+     "jdn. festnehmen → die Festnahme",
+     "-e (Stammwechsel)",
+     "nach der Festnahme",
+     "دستگیری"
+    ],
+    [
+     "jdn. anklagen → die Anklage / der Angeklagte",
+     "-e / Partizip II",
+     "Anklage erheben",
+     "کیفرخواست / متهم"
+    ],
+    [
+     "jdn. verteidigen → die Verteidigung / der Verteidiger",
+     "-ung / -er",
+     "die Verteidigung übernehmen",
+     "دفاع / وکیل مدافع"
+    ],
+    [
+     "jdn. freisprechen → der Freispruch",
+     "Stamm mit Vokalwechsel",
+     "auf Freispruch plädieren",
+     "تبرئه"
+    ],
+    [
+     "urteilen → das Urteil",
+     "Stamm, neutral",
+     "ein Urteil fällen / verkünden",
+     "حکم؛ FVG"
+    ],
+    [
+     "schuldig → die Schuld",
+     "Grundnomen",
+     "seine Schuld eingestehen",
+     "تقصیر، گناه"
+    ],
+    [
+     "gerecht → die Gerechtigkeit",
+     "-igkeit",
+     "für Gerechtigkeit sorgen",
+     "عدالت"
+    ],
+    [
+     "eine Straftat begehen / verüben",
+     "Funktionsverbgefüge",
+     "ein Verbrechen verüben",
+     "مرتکب جرم شدن"
+    ],
+    [
+     "in Berufung gehen",
+     "Funktionsverbgefüge",
+     "gegen das Urteil in Berufung gehen",
+     "درخواست تجدیدنظر"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Wenn dir das Fahrrad gestohlen wird, solltest du sofort Anzeige erstatten.",
+     "fa": "اگر دوچرخه‌ات را بدزدند، بهتر است فوراً شکایت کنی.",
+     "note": "Anzeige erstatten = anzeigen."
+    },
+    {
+     "de": "Die Polizei hat die Ermittlungen gegen die Einbrecherbande aufgenommen.",
+     "fa": "پلیس تحقیقات علیه باند سارقان را آغاز کرده است.",
+     "note": "Ermittlungen aufnehmen = شروع تحقیقات."
+    },
+    {
+     "de": "Das Urteil wird voraussichtlich nächste Woche verkündet.",
+     "fa": "حکم احتمالاً هفته‌ی آینده اعلام می‌شود.",
+     "note": "ein Urteil verkünden."
+    },
+    {
+     "de": "Die Angeklagte beteuert bis heute ihre Unschuld.",
+     "fa": "متهم تا امروز بر بی‌گناهی خود پافشاری می‌کند.",
+     "note": "die Angeklagte: Partizip II به‌عنوان اسم."
+    },
+    {
+     "de": "Der Verteidiger kündigte an, gegen das Urteil in Berufung zu gehen.",
+     "fa": "وکیل مدافع اعلام کرد که به حکم اعتراض و درخواست تجدیدنظر می‌کند.",
+     "note": "in Berufung gehen."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L17-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „stehlen“?",
+   "opts": [
+    "der Diebstahl",
+    "die Stehlung",
+    "der Stahl",
+    "das Gestehl"
+   ],
+   "a": 0,
+   "de": "Das Nomen zu „stehlen“ ist unregelmäßig: der Diebstahl.",
+   "fa": "اسم stehlen بی‌قاعده است: der Diebstahl."
+  },
+  {
+   "id": "L17-g2",
+   "t": "t1",
+   "type": "gap",
+   "q": "jdn. festnehmen → die ___",
+   "a": [
+    "Festnahme"
+   ],
+   "de": "Das Nomen zu „festnehmen“ endet auf -e: die Festnahme.",
+   "fa": "اسم festnehmen با ‎-e‎ تمام می‌شود: die Festnahme."
+  },
+  {
+   "id": "L17-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Wie heißt die Person, die einbricht?",
+   "opts": [
+    "der Einbrecher",
+    "der Einbruch",
+    "der Eingebrochene",
+    "die Einbrechung"
+   ],
+   "a": 0,
+   "de": "Die handelnde Person bekommt -er: der Einbrecher.",
+   "fa": "شخص انجام‌دهنده پسوند ‎-er‎ می‌گیرد: der Einbrecher."
+  },
+  {
+   "id": "L17-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Vor Gericht steht ein ___.",
+   "opts": [
+    "Angeklagter",
+    "Angeklagte",
+    "Angeklagten",
+    "Anklager"
+   ],
+   "a": 0,
+   "de": "Nach „ein“ (maskulin, Nominativ) wird das substantivierte Partizip wie ein Adjektiv dekliniert: ein Angeklagter.",
+   "fa": "بعد از ein (مذکر، Nominativ) وجه وصفی اسم‌شده مثل صفت صرف می‌شود: ein Angeklagter."
+  },
+  {
+   "id": "L17-g5",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die Staatsanwaltschaft hat gegen den Manager Anklage ___. (Partizip II: Funktionsverb)",
+   "a": [
+    "erhoben"
+   ],
+   "de": "Das Funktionsverbgefüge lautet „Anklage erheben“ (= anklagen).",
+   "fa": "ترکیب فعلی‌اسمی «Anklage erheben» است (= anklagen)."
+  },
+  {
+   "id": "L17-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "„Sie hat ihn bei der Polizei angezeigt.“ = Sie hat gegen ihn Anzeige ___",
+   "opts": [
+    "erstattet.",
+    "gestellt.",
+    "erhoben.",
+    "gefällt."
+   ],
+   "a": 0,
+   "de": "„Anzeige erstatten“ = anzeigen.",
+   "fa": "«Anzeige erstatten» یعنی شکایت کردن (anzeigen)."
+  },
+  {
+   "id": "L17-g7",
+   "t": "t1",
+   "type": "gap",
+   "q": "Der Richter hat ein mildes Urteil ___. (Partizip II: fällen)",
+   "a": [
+    "gefällt",
+    "verkündet"
+   ],
+   "de": "„ein Urteil fällen / verkünden“.",
+   "fa": "«ein Urteil fällen / verkünden»."
+  },
+  {
+   "id": "L17-g8",
+   "t": "t1",
+   "type": "mc",
+   "q": "„Der Politiker wird verdächtigt.“ = Der Politiker steht ___ Verdacht.",
+   "opts": [
+    "unter",
+    "im",
+    "auf",
+    "vor"
+   ],
+   "a": 0,
+   "de": "Die Wendung lautet „unter Verdacht stehen“.",
+   "fa": "عبارت درست «unter Verdacht stehen» است."
+  },
+  {
+   "id": "L17-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Nomen gehört zu „freisprechen“?",
+   "opts": [
+    "der Freispruch",
+    "die Freisprechung",
+    "das Freisprech",
+    "die Freiheit"
+   ],
+   "a": 0,
+   "de": "Das Nomen hat einen Vokalwechsel: sprechen → Spruch; der Freispruch.",
+   "fa": "اسم تغییر مصوت دارد: sprechen → Spruch؛ der Freispruch."
+  },
+  {
+   "id": "L17-g10",
+   "t": "t1",
+   "type": "gap",
+   "q": "gerecht → die ___",
+   "a": [
+    "Gerechtigkeit"
+   ],
+   "de": "Aus „gerecht“ wird mit -igkeit „die Gerechtigkeit“.",
+   "fa": "از gerecht با ‎-igkeit‎ اسم die Gerechtigkeit ساخته می‌شود."
+  },
+  {
+   "id": "L17-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Gegen das Urteil will der Verteidiger in ___ gehen.",
+   "opts": [
+    "Berufung",
+    "Beruf",
+    "Anklage",
+    "Verhaftung"
+   ],
+   "a": 0,
+   "de": "„in Berufung gehen“ = ein höheres Gericht anrufen.",
+   "fa": "«in Berufung gehen» یعنی درخواست رسیدگی در دادگاه بالاتر."
+  },
+  {
+   "id": "L17-g12",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Paar ist FALSCH?",
+   "opts": [
+    "ermorden → die Ermordnis",
+    "ermitteln → die Ermittlung",
+    "verhaften → die Verhaftung",
+    "beweisen → der Beweis"
+   ],
+   "a": 0,
+   "de": "Zu „ermorden“ gehören „der Mord“ bzw. „die Ermordung“, nicht „Ermordnis“.",
+   "fa": "اسم ermorden واژه‌ی der Mord یا die Ermordung است، نه Ermordnis."
+  }
  ]
 });

@@ -1812,6 +1812,164 @@
      "note": "برای مخالفت مؤدبانه و سپس بیان نظر خود."
     }
    ]
+  },
+  {
+   "id": "t2",
+   "title": "Redemittel: Grafikbeschreibung",
+   "title_fa": "عبارت‌های کاربردی: توصیف نمودار",
+   "goal_de": "Mit diesen Redemitteln beschreiben Sie eine Grafik, etwa zu den Fremdsprachenkenntnissen der Deutschen: Sie nennen Thema, Quelle und Zeitraum, beschreiben die wichtigsten Werte in einer sinnvollen Reihenfolge (Spitze – Mittelfeld – letzter Platz) und vergleichen sie miteinander.",
+   "goal_fa": "با این عبارت‌ها یک نمودار را توصیف می‌کنید؛ مثلاً نموداری درباره‌ی دانش زبان خارجی آلمانی‌ها. موضوع، منبع و بازه‌ی زمانی را نام می‌برید، مهم‌ترین ارقام را به ترتیبی منطقی (صدر – میانه – جایگاه آخر) شرح می‌دهید و آن‌ها را با هم مقایسه می‌کنید.",
+   "rules": [
+    {
+     "head": "Einleitung: Thema, Quelle, Zeitraum",
+     "de": "Beginnen Sie mit dem Thema: „Die vorliegende Grafik zeigt …“ oder „Das Schaubild stellt dar, …“. Danach nennen Sie die Quelle („Als Quelle ist … genannt.“ / „Die Daten stammen von …“) und, falls angegeben, Jahr und Einheit („Die Angaben sind in Prozent.“).",
+     "fa": "با موضوع شروع کنید: «Die vorliegende Grafik zeigt …» یا «Das Schaubild stellt dar, …». سپس منبع را بگویید («Als Quelle ist … genannt.» / «Die Daten stammen von …») و اگر ذکر شده، سال و واحد را («Die Angaben sind in Prozent.»).",
+     "ex": [
+      [
+       "Die vorliegende Grafik zeigt die Fremdsprachenkenntnisse der Deutschen im Jahr 2012.",
+       "نمودار حاضر دانش زبان خارجی آلمانی‌ها را در سال ۲۰۱۲ نشان می‌دهد."
+      ],
+      [
+       "Als Quelle ist eine Umfrage der Europäischen Kommission genannt.",
+       "منبع آن یک نظرسنجی کمیسیون اروپا ذکر شده است."
+      ]
+     ]
+    },
+    {
+     "head": "Die wichtigste Aussage: „Aus der Grafik geht hervor, dass …“",
+     "de": "Mit „Aus der Grafik geht hervor, dass …“ oder „Der Grafik zufolge …“ fassen Sie das Hauptergebnis zusammen. „hervorgehen“ ist trennbar: „geht … hervor“. Nach „dass“ steht das Verb am Ende.",
+     "fa": "با «Aus der Grafik geht hervor, dass …» یا «Der Grafik zufolge …» نتیجه‌ی اصلی را خلاصه می‌کنید. hervorgehen جداشدنی است: «geht … hervor». بعد از dass فعل آخر جمله است.",
+     "ex": [
+      [
+       "Aus der Grafik geht hervor, dass Englisch mit Abstand die bekannteste Fremdsprache ist.",
+       "از نمودار برمی‌آید که انگلیسی با فاصله‌ی زیاد شناخته‌شده‌ترین زبان خارجی است."
+      ],
+      [
+       "Der Grafik zufolge spricht nur jeder siebte Deutsche Französisch.",
+       "بر اساس نمودار، فقط از هر هفت آلمانی یک نفر فرانسه صحبت می‌کند."
+      ]
+     ]
+    },
+    {
+     "head": "Rangfolge: Spitze, Mittelfeld, letzter Platz",
+     "de": "Beschreiben Sie die Werte geordnet: „An der Spitze steht / liegt …“, „… liegen mit jeweils ca. … % im Mittelfeld“, „Den letzten Platz belegt …“. Bei „Den letzten Platz belegt …“ steht das Objekt vorn, das Subjekt (die Sprache) folgt nach dem Verb.",
+     "fa": "ارقام را به ترتیب توصیف کنید: «An der Spitze steht / liegt …»، «… liegen mit jeweils ca. … % im Mittelfeld»، «Den letzten Platz belegt …». در «Den letzten Platz belegt …» مفعول اول جمله آمده و فاعل (زبان) بعد از فعل می‌آید.",
+     "ex": [
+      [
+       "An der Spitze steht Englisch: 85 Prozent der Deutschen beherrschen diese Sprache.",
+       "انگلیسی در صدر است: ۸۵ درصد آلمانی‌ها به این زبان مسلط‌اند."
+      ],
+      [
+       "Den letzten Platz unter den dargestellten Sprachen belegt Italienisch.",
+       "در میان زبان‌های نمایش داده‌شده، ایتالیایی در جایگاه آخر قرار دارد."
+      ]
+     ]
+    },
+    {
+     "head": "Werte vergleichen",
+     "de": "Für Vergleiche eignen sich „Im Vergleich dazu …“, „Dagegen …“ und „während“. Unterschiede beschreiben Sie mit „deutlich weniger / mehr“, „nur etwa …“ oder „fast doppelt so viele wie“. Prozentangaben stehen ohne Artikel: „15 % der Befragten“.",
+     "fa": "برای مقایسه «Im Vergleich dazu …»، «Dagegen …» و «während» مناسب‌اند. تفاوت‌ها را با «deutlich weniger / mehr»، «nur etwa …» یا «fast doppelt so viele wie» بیان می‌کنید. درصدها بدون حرف تعریف می‌آیند: «15 % der Befragten».",
+     "ex": [
+      [
+       "Im Vergleich dazu sprechen nur etwa 15 Prozent der Bundesbürger Französisch.",
+       "در مقایسه با آن، فقط حدود ۱۵ درصد شهروندان آلمان فرانسه صحبت می‌کنند."
+      ],
+      [
+       "Während Englisch weit verbreitet ist, sprechen nur wenige Deutsche Russisch.",
+       "در حالی که انگلیسی بسیار رایج است، فقط شمار کمی از آلمانی‌ها روسی صحبت می‌کنند."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Die vorliegende Grafik zeigt …",
+     "Thema nennen",
+     "Die vorliegende Grafik zeigt die Sprachkenntnisse …",
+     "جمله‌ی آغازین استاندارد"
+    ],
+    [
+     "Das Schaubild stellt dar, …",
+     "Thema nennen (Variante)",
+     "Das Schaubild stellt dar, welche Sprachen …",
+     "darstellen جداشدنی است"
+    ],
+    [
+     "Als Quelle ist … genannt.",
+     "Quelle angeben",
+     "Als Quelle ist das Goethe-Institut genannt.",
+     "ذکر منبع"
+    ],
+    [
+     "Die Daten beziehen sich auf …",
+     "Zeitraum / Gruppe",
+     "Die Daten beziehen sich auf das Jahr 2012.",
+     "sich beziehen auf + Akk."
+    ],
+    [
+     "Aus der Grafik geht hervor, dass …",
+     "Hauptaussage",
+     "Aus der Grafik geht hervor, dass …",
+     "«از نمودار برمی‌آید که»"
+    ],
+    [
+     "Der Grafik zufolge …",
+     "Hauptaussage",
+     "Der Grafik zufolge …",
+     "zufolge بعد از اسم؛ Dativ"
+    ],
+    [
+     "An der Spitze steht / liegt …",
+     "höchster Wert",
+     "An der Spitze liegt Englisch.",
+     "رتبه‌ی اول"
+    ],
+    [
+     "… liegt / liegen im Mittelfeld.",
+     "mittlere Werte",
+     "Spanisch liegt im Mittelfeld.",
+     "رتبه‌های میانی"
+    ],
+    [
+     "Den letzten Platz belegt …",
+     "niedrigster Wert",
+     "Den letzten Platz belegt Italienisch.",
+     "مفعول اول، فاعل بعد از فعل"
+    ],
+    [
+     "Im Vergleich dazu …",
+     "vergleichen",
+     "Im Vergleich dazu sprechen nur 15 % …",
+     "جایگاه اول؛ فعل بلافاصله"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Die vorliegende Grafik zeigt, wie viele Studierende ein Auslandssemester machen.",
+     "fa": "نمودار حاضر نشان می‌دهد چند دانشجو یک ترم را در خارج می‌گذرانند.",
+     "note": "بعد از zeigt می‌توان جمله‌ی پرسشی وابسته آورد."
+    },
+    {
+     "de": "Die Daten stammen vom Statistischen Bundesamt und beziehen sich auf das Jahr 2020.",
+     "fa": "داده‌ها از اداره‌ی آمار فدرال است و به سال ۲۰۲۰ مربوط می‌شود.",
+     "note": "ذکر منبع و سال در جمله‌ی دوم."
+    },
+    {
+     "de": "Aus der Grafik geht hervor, dass die meisten Befragten zwei Fremdsprachen sprechen.",
+     "fa": "از نمودار برمی‌آید که بیشتر پاسخ‌دهندگان دو زبان خارجی صحبت می‌کنند.",
+     "note": "hervorgehen: geht … hervor."
+    },
+    {
+     "de": "Spanisch und Russisch liegen mit jeweils rund sechs Prozent im Mittelfeld.",
+     "fa": "اسپانیایی و روسی هر کدام با حدود شش درصد در میانه‌ی جدول قرار دارند.",
+     "note": "jeweils = هر کدام."
+    },
+    {
+     "de": "Zusammenfassend lässt sich sagen, dass Englisch eindeutig dominiert.",
+     "fa": "در جمع‌بندی می‌توان گفت که انگلیسی به‌روشنی غالب است.",
+     "note": "جمله‌ی پایانی مناسب برای توصیف نمودار."
+    }
+   ]
   }
  ],
  "quiz": [
@@ -1978,6 +2136,32 @@
    "a": 2,
    "de": "Im dass-Satz steht das konjugierte Verb (sind) am Ende.",
    "fa": "در جمله‌ی dass فعل صرف‌شده (sind) آخر جمله است."
+  },
+  {
+   "id": "L10-g13",
+   "t": "t2",
+   "type": "mc",
+   "q": "Aus der Grafik geht ___, dass Englisch an der Spitze steht.",
+   "opts": [
+    "hervor",
+    "heraus",
+    "vor",
+    "aus"
+   ],
+   "a": 0,
+   "de": "Das trennbare Verb heißt „hervorgehen“: Aus der Grafik geht … hervor.",
+   "fa": "فعل جداشدنی hervorgehen است: Aus der Grafik geht … hervor."
+  },
+  {
+   "id": "L10-g14",
+   "t": "t2",
+   "type": "gap",
+   "q": "Den letzten ___ unter den dargestellten Sprachen belegt Italienisch. (Nomen)",
+   "a": [
+    "Platz"
+   ],
+   "de": "Die Wendung lautet „den letzten Platz belegen“.",
+   "fa": "عبارت درست «den letzten Platz belegen» است."
   }
  ]
 });

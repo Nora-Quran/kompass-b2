@@ -1957,5 +1957,336 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Folgen",
+   "title_fa": "عبارت‌های کاربردی: بیان پیامدها",
+   "goal_de": "Mit diesen Redemitteln beschreiben Sie Ketten von Ursachen und Folgen, wie sie etwa die industrielle Revolution ausgelöst hat: schnellere Produktion → Preisverfall → steigender Kohleverbrauch. Sie verwenden Präpositionen (infolge), Adverbien (infolgedessen) und Verbausdrücke (zur Folge haben, führen zu, mit sich bringen, nach sich ziehen) und wechseln sie ab.",
+   "goal_fa": "با این عبارت‌ها زنجیره‌ای از علت‌ها و پیامدها را توصیف می‌کنید، مانند آن‌چه انقلاب صنعتی به راه انداخت: تولید سریع‌تر ← کاهش قیمت‌ها ← افزایش مصرف زغال‌سنگ. از حرف اضافه (infolge)، قید (infolgedessen) و عبارت‌های فعلی (zur Folge haben، führen zu، mit sich bringen، nach sich ziehen) استفاده می‌کنید و آن‌ها را به نوبت به کار می‌برید.",
+   "rules": [
+    {
+     "head": "„infolge + Genitiv“ – die Ursache als Präpositionalgruppe",
+     "de": "„infolge“ ist eine Präposition mit Genitiv. Sie steht vor der Ursache; der Rest des Satzes beschreibt die Folge. Ohne Artikel verwendet man „infolge von + D“.",
+     "fa": "infolge حرف اضافه‌ای با Genitiv است. قبل از علت می‌آید و بقیه‌ی جمله پیامد را توصیف می‌کند. بدون حرف تعریف از «infolge von + Dativ» استفاده می‌شود.",
+     "ex": [
+      [
+       "Infolge der Industrialisierung konnten Waren viel billiger hergestellt werden.",
+       "در نتیجه‌ی صنعتی شدن، کالاها را می‌شد بسیار ارزان‌تر تولید کرد."
+      ],
+      [
+       "Infolge von Automatisierung fallen in vielen Fabriken Arbeitsplätze weg.",
+       "در پی خودکارسازی، در بسیاری از کارخانه‌ها شغل‌ها از بین می‌روند."
+      ]
+     ]
+    },
+    {
+     "head": "„infolgedessen“ – ein Adverb, das zwei Hauptsätze verbindet",
+     "de": "„infolgedessen“ bezieht sich auf den vorherigen Satz und bedeutet „als Folge davon“. Es steht meist auf Position 1, danach kommt sofort das konjugierte Verb. Verwechseln Sie es nicht mit der Präposition „infolge“.",
+     "fa": "infolgedessen به جمله‌ی قبل اشاره دارد و یعنی «در نتیجه‌ی آن». معمولاً در جایگاه اول می‌آید و بلافاصله بعد از آن فعل صرف‌شده قرار می‌گیرد. آن را با حرف اضافه‌ی infolge اشتباه نگیرید.",
+     "ex": [
+      [
+       "Die Handwerker waren nicht mehr konkurrenzfähig. Infolgedessen verloren viele ihre Existenz.",
+       "صنعتگران دیگر توان رقابت نداشتند. در نتیجه بسیاری از آن‌ها معاش خود را از دست دادند."
+      ],
+      [
+       "Die Maschinen wurden immer leistungsfähiger. Infolgedessen stieg der Kohleverbrauch stark an.",
+       "ماشین‌ها روزبه‌روز قوی‌تر شدند. در نتیجه مصرف زغال‌سنگ به‌شدت بالا رفت."
+      ]
+     ]
+    },
+    {
+     "head": "„A hat B zur Folge“ / „B ist eine Folge von A“ / „Eine Folge von A war, dass …“",
+     "de": "Bei „zur Folge haben“ ist die Ursache Subjekt, die Folge Akkusativobjekt; „zur Folge“ steht am Ende. Bei „eine / die Folge sein“ ist die Folge Subjekt. Mit „Eine weitere Folge dieser Entwicklung war, dass …“ leiten Sie einen dass-Satz ein.",
+     "fa": "در «zur Folge haben» علت فاعل و پیامد مفعول رایی است و «zur Folge» در آخر جمله می‌آید. در «eine / die Folge sein» پیامد فاعل است. با «Eine weitere Folge dieser Entwicklung war, dass …» یک جمله‌ی dass را آغاز می‌کنید.",
+     "ex": [
+      [
+       "Die Landflucht hatte zur Folge, dass die Städte schnell wuchsen.",
+       "مهاجرت از روستا به شهر باعث شد شهرها به‌سرعت رشد کنند."
+      ],
+      [
+       "Die Wohnungsnot war eine direkte Folge des schnellen Bevölkerungswachstums.",
+       "کمبود مسکن پیامد مستقیم رشد سریع جمعیت بود."
+      ],
+      [
+       "Eine weitere Folge dieser Entwicklung war, dass Kinder in Fabriken arbeiten mussten.",
+       "پیامد دیگر این روند این بود که کودکان مجبور بودند در کارخانه‌ها کار کنند."
+      ]
+     ]
+    },
+    {
+     "head": "„führen zu + D“, „mit sich bringen“, „nach sich ziehen“",
+     "de": "Alle drei Ausdrücke haben die Ursache als Subjekt. „führen zu“ verlangt den Dativ. „etwas mit sich bringen“ und „etwas nach sich ziehen“ verlangen den Akkusativ; „mit sich“ bzw. „nach sich“ stehen am Satzende. „nach sich ziehen“ betont oft negative oder unerwünschte Folgen.",
+     "fa": "در هر سه عبارت علت فاعل است. «führen zu» حالت Dativ می‌خواهد. «etwas mit sich bringen» و «etwas nach sich ziehen» حالت Akkusativ می‌خواهند و «mit sich» یا «nach sich» در آخر جمله قرار می‌گیرند. «nach sich ziehen» اغلب بر پیامدهای منفی یا ناخواسته تأکید دارد.",
+     "ex": [
+      [
+       "Die Erfindung der Dampfmaschine führte zu einem enormen Produktionsanstieg.",
+       "اختراع ماشین بخار به افزایش عظیم تولید انجامید."
+      ],
+      [
+       "Die billigere Produktion brachte einen Preisverfall mit sich.",
+       "تولید ارزان‌تر کاهش شدید قیمت‌ها را به همراه آورد."
+      ],
+      [
+       "Die Überbevölkerung der Städte zog große hygienische Probleme nach sich.",
+       "ازدحام جمعیت در شهرها مشکلات بهداشتی بزرگی در پی داشت."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "infolge + G",
+     "Ursache als Präposition",
+     "Infolge der Krise sanken die Löhne.",
+     "حرف اضافه با Genitiv"
+    ],
+    [
+     "infolge von + D",
+     "Ursache ohne Artikel",
+     "infolge von Rationalisierung",
+     "بدون حرف تعریف"
+    ],
+    [
+     "Infolgedessen …",
+     "Folge, Adverb, Position 1",
+     "Infolgedessen stieg die Arbeitslosigkeit.",
+     "به جمله‌ی قبل اشاره دارد"
+    ],
+    [
+     "A hat B (Akk.) zur Folge",
+     "Ursache = Subjekt",
+     "Das hatte Proteste zur Folge.",
+     "zur Folge در آخر جمله"
+    ],
+    [
+     "B ist eine / die Folge von A",
+     "Folge = Subjekt",
+     "Armut war eine Folge der Arbeitslosigkeit.",
+     "پیامد فاعل است"
+    ],
+    [
+     "Eine (weitere) Folge … war, dass …",
+     "Folge im dass-Satz",
+     "Eine Folge war, dass viele umzogen.",
+     "جمله‌ی dass"
+    ],
+    [
+     "A führt zu + D",
+     "Ursache = Subjekt",
+     "Das führte zu Armut.",
+     "zu + Dativ"
+    ],
+    [
+     "A bringt B (Akk.) mit sich",
+     "Ursache = Subjekt",
+     "Das brachte Vorteile mit sich.",
+     "به همراه آوردن"
+    ],
+    [
+     "A zieht B (Akk.) nach sich",
+     "Ursache = Subjekt, oft negativ",
+     "Das zog Streiks nach sich.",
+     "در پی داشتن؛ اغلب منفی"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Digitalisierung bringt für viele Berufe tiefgreifende Veränderungen mit sich.",
+     "fa": "دیجیتالی شدن برای بسیاری از مشاغل تغییرات بنیادینی به همراه دارد.",
+     "note": "mit sich در آخر جمله."
+    },
+    {
+     "de": "Ein Fehler in der Software kann einen Systemausfall nach sich ziehen.",
+     "fa": "یک خطا در نرم‌افزار می‌تواند از کار افتادن کل سیستم را در پی داشته باشد.",
+     "note": "nach sich ziehen برای پیامد ناخواسته."
+    },
+    {
+     "de": "Infolge des technischen Fortschritts ist die Lebenserwartung deutlich gestiegen.",
+     "fa": "در نتیجه‌ی پیشرفت فنی، امید به زندگی به‌طور چشمگیری افزایش یافته است.",
+     "note": "infolge + Genitiv: des Fortschritts."
+    },
+    {
+     "de": "Der Server war überlastet. Infolgedessen konnten wir die Daten nicht hochladen.",
+     "fa": "سرور بیش از حد بار داشت. در نتیجه نتوانستیم داده‌ها را بارگذاری کنیم.",
+     "note": "بعد از Infolgedessen فعل می‌آید."
+    },
+    {
+     "de": "Der Einsatz von Robotern hat zur Folge, dass weniger Menschen am Fließband arbeiten.",
+     "fa": "به کارگیری ربات‌ها باعث می‌شود افراد کمتری پشت خط تولید کار کنند.",
+     "note": "zur Folge haben, dass …"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L15-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "___ der industriellen Revolution konnten Waren schneller produziert werden.",
+   "opts": [
+    "Infolge",
+    "Infolgedessen",
+    "Folglich",
+    "Zur Folge"
+   ],
+   "a": 0,
+   "de": "Vor einer Nominalgruppe im Genitiv steht die Präposition „infolge“.",
+   "fa": "پیش از گروه اسمی در Genitiv حرف اضافه‌ی infolge می‌آید."
+  },
+  {
+   "id": "L15-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die Handwerker waren nicht mehr konkurrenzfähig. Infolgedessen ___",
+   "opts": [
+    "verarmten viele von ihnen.",
+    "viele von ihnen verarmten.",
+    "viele von ihnen verarmt.",
+    "dass viele von ihnen verarmten."
+   ],
+   "a": 0,
+   "de": "„Infolgedessen“ steht auf Position 1, das Verb folgt direkt.",
+   "fa": "Infolgedessen جایگاه اول را می‌گیرد و فعل بلافاصله می‌آید."
+  },
+  {
+   "id": "L15-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die billigere Produktion brachte einen Preisverfall mit ___. (Pronomen)",
+   "a": [
+    "sich"
+   ],
+   "de": "Die Wendung lautet „etwas mit sich bringen“.",
+   "fa": "عبارت درست «etwas mit sich bringen» است."
+  },
+  {
+   "id": "L15-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die Landflucht hatte zur ___, dass die Städte überfüllt waren. (Nomen)",
+   "a": [
+    "Folge"
+   ],
+   "de": "„zur Folge haben, dass …“.",
+   "fa": "«zur Folge haben, dass …»."
+  },
+  {
+   "id": "L15-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die neue Technik führte ___ starken Anstieg des Kohleverbrauchs.",
+   "opts": [
+    "zu einem",
+    "zu einen",
+    "auf einen",
+    "zum einen"
+   ],
+   "a": 0,
+   "de": "„führen zu + D“: zu einem starken Anstieg.",
+   "fa": "«führen zu + Dativ»: zu einem starken Anstieg."
+  },
+  {
+   "id": "L15-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die Wohnungsnot zog soziale Probleme ___",
+   "opts": [
+    "nach sich.",
+    "mit sich.",
+    "zur Folge.",
+    "zu sich."
+   ],
+   "a": 0,
+   "de": "Die Wendung mit „ziehen“ lautet „nach sich ziehen“.",
+   "fa": "عبارت با ziehen «nach sich ziehen» است."
+  },
+  {
+   "id": "L15-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "In welchem Satz ist die FOLGE das Subjekt?",
+   "opts": [
+    "Die Armut war eine Folge der Arbeitslosigkeit.",
+    "Die Arbeitslosigkeit führte zu Armut.",
+    "Die Arbeitslosigkeit hatte Armut zur Folge.",
+    "Die Arbeitslosigkeit zog Armut nach sich."
+   ],
+   "a": 0,
+   "de": "Bei „eine Folge von / + G sein“ ist die Folge (die Armut) Subjekt.",
+   "fa": "در «eine Folge … sein» پیامد (die Armut) فاعل است."
+  },
+  {
+   "id": "L15-g8",
+   "t": "t1",
+   "type": "gap",
+   "q": "Infolge ___ Automatisierung gingen viele Arbeitsplätze verloren. (Präposition, ohne Artikel)",
+   "a": [
+    "von"
+   ],
+   "de": "Ohne Artikel verwendet man „infolge von + D“.",
+   "fa": "بدون حرف تعریف «infolge von + Dativ» به کار می‌رود."
+  },
+  {
+   "id": "L15-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Eine weitere Folge dieser Entwicklung war, dass Kinder in Fabriken ___",
+   "opts": [
+    "arbeiten mussten.",
+    "mussten arbeiten.",
+    "arbeiten müssen zu.",
+    "mussten zu arbeiten."
+   ],
+   "a": 0,
+   "de": "Im dass-Satz steht das konjugierte Modalverb am Ende, der Infinitiv davor.",
+   "fa": "در جمله‌ی dass فعل وجهی صرف‌شده در آخر و مصدر قبل از آن است."
+  },
+  {
+   "id": "L15-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Ausdruck betont oft eine negative oder unerwünschte Folge?",
+   "opts": [
+    "nach sich ziehen",
+    "mit sich bringen",
+    "infolge",
+    "führen zu"
+   ],
+   "a": 0,
+   "de": "„nach sich ziehen“ wird häufig für unerwünschte Folgen gebraucht.",
+   "fa": "«nach sich ziehen» اغلب برای پیامدهای ناخواسته به کار می‌رود."
+  },
+  {
+   "id": "L15-g11",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die Maschinen arbeiteten billiger als die Handwerker. ___ verloren viele Handwerker ihre Arbeit. (Adverb: als Folge davon)",
+   "a": [
+    "Infolgedessen",
+    "Deshalb",
+    "Daher",
+    "Folglich"
+   ],
+   "de": "Ein Adverb wie „Infolgedessen“ verbindet die Sätze; das Verb folgt direkt.",
+   "fa": "قیدی مانند Infolgedessen دو جمله را وصل می‌کند و فعل بلافاصله می‌آید."
+  },
+  {
+   "id": "L15-g12",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welche Präposition verlangt den Genitiv?",
+   "opts": [
+    "infolge",
+    "zu (in „führen zu“)",
+    "mit (in „mit sich bringen“)",
+    "nach (in „nach sich ziehen“)"
+   ],
+   "a": 0,
+   "de": "„infolge“ steht mit Genitiv; „zu“, „mit“ und „nach“ verlangen den Dativ.",
+   "fa": "infolge با Genitiv می‌آید؛ zu، mit و nach حالت Dativ می‌خواهند."
+  }
  ]
 });

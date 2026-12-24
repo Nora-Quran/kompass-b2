@@ -1571,5 +1571,517 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Grafikbeschreibung",
+   "title_fa": "عبارت‌های کاربردی: توصیف نمودار (روندها و تغییرات)",
+   "goal_de": "Mit diesen Redemitteln beschreiben Sie ein Diagramm über Verkehrsmittel, etwa welche Verkehrsmittel Schüler und Studenten für lange Wege nutzen. Neben Einleitung und Rangfolge geht es hier vor allem darum, Veränderungen zwischen zwei Jahren genau zu beschreiben: steigen, sinken, „um“ und „auf“, deutlich oder geringfügig.",
+   "goal_fa": "با این عبارت‌ها نموداری درباره‌ی وسایل نقلیه را توصیف می‌کنید؛ مثلاً این‌که دانش‌آموزان و دانشجویان برای مسیرهای طولانی از کدام وسیله استفاده می‌کنند. در این‌جا علاوه بر مقدمه و رتبه‌بندی، تمرکز بر توصیف دقیق تغییرات میان دو سال است: افزایش و کاهش، تفاوت um و auf، و تغییر چشمگیر یا جزئی.",
+   "rules": [
+    {
+     "head": "Einleitung: Diagramm, Einheit, Zeitraum",
+     "de": "„Das vorliegende Diagramm stellt dar, welche / wie viele …“ leitet die Beschreibung ein; nach „welche“ folgt ein indirekter Fragesatz mit dem Verb am Ende. Danach nennen Sie Einheit und Zeitraum: „Die Daten sind in Prozent angegeben und beziehen sich auf die Jahre 1996 und 2008.“",
+     "fa": "«Das vorliegende Diagramm stellt dar, welche / wie viele …» توصیف را آغاز می‌کند؛ بعد از welche یک پرسش غیرمستقیم با فعل در آخر می‌آید. سپس واحد و بازه‌ی زمانی را می‌گویید: «Die Daten sind in Prozent angegeben und beziehen sich auf die Jahre 1996 und 2008.»",
+     "ex": [
+      [
+       "Das vorliegende Diagramm stellt dar, welche Verkehrsmittel Pendler in Großstädten nutzen.",
+       "نمودار حاضر نشان می‌دهد رفت‌وآمدکنندگان در شهرهای بزرگ از کدام وسایل نقلیه استفاده می‌کنند."
+      ],
+      [
+       "Die Angaben sind in Prozent und beziehen sich auf die Jahre 2000 und 2020.",
+       "ارقام به درصد است و به سال‌های ۲۰۰۰ و ۲۰۲۰ مربوط می‌شود."
+      ]
+     ]
+    },
+    {
+     "head": "Hauptaussage und Belege: „Aus der Grafik geht hervor …“, „Wie die Daten zeigen, …“",
+     "de": "Nach der Einleitung nennen Sie die wichtigste Tendenz: „Aus der Grafik geht hervor, dass …“. Mit „Wie die Daten zeigen, …“ beginnt ein Satz, in dem der Hauptsatz direkt mit dem Verb weitergeht: „Wie die Daten zeigen, gehen viele Schüler zu Fuß.“",
+     "fa": "بعد از مقدمه مهم‌ترین روند را بیان می‌کنید: «Aus der Grafik geht hervor, dass …». جمله‌ای که با «Wie die Daten zeigen, …» شروع شود، در جمله‌ی اصلی مستقیماً با فعل ادامه می‌یابد: «Wie die Daten zeigen, gehen viele Schüler zu Fuß.»",
+     "ex": [
+      [
+       "Aus der Grafik geht hervor, dass die meisten Jugendlichen öffentliche Verkehrsmittel benutzen.",
+       "از نمودار برمی‌آید که بیشتر نوجوانان از وسایل حمل‌ونقل عمومی استفاده می‌کنند."
+      ],
+      [
+       "Wie die Daten zeigen, fahren immer weniger Schüler mit dem Fahrrad.",
+       "همان‌طور که داده‌ها نشان می‌دهند، دانش‌آموزان کمتر و کمتری با دوچرخه رفت‌وآمد می‌کنند."
+      ]
+     ]
+    },
+    {
+     "head": "Veränderungen beschreiben: steigen / sinken + um / auf",
+     "de": "Für Entwicklungen verwenden Sie „steigen, zunehmen, sich erhöhen“ bzw. „sinken, abnehmen, zurückgehen“. „um“ nennt die Differenz, „auf“ den neuen Endwert, „von … auf …“ beide Werte: Der Anteil ist von 40 % auf 46 % gestiegen (= um 6 Prozentpunkte).",
+     "fa": "برای روندها از steigen، zunehmen، sich erhöhen یا sinken، abnehmen، zurückgehen استفاده می‌کنید. um مقدار تفاوت را نشان می‌دهد، auf مقدار نهایی را و «von … auf …» هر دو را: Der Anteil ist von 40 % auf 46 % gestiegen (یعنی ۶ واحد درصد افزایش).",
+     "ex": [
+      [
+       "Der Anteil der Fußgänger ist von 31 auf 23,6 Prozent gesunken.",
+       "سهم کسانی که پیاده می‌روند از ۳۱ به ۲۳٫۶ درصد کاهش یافته است."
+      ],
+      [
+       "Die Nutzung von Bus und Bahn hat um sechs Prozentpunkte zugenommen.",
+       "استفاده از اتوبوس و قطار شش واحد درصد افزایش یافته است."
+      ]
+     ]
+    },
+    {
+     "head": "Stärke der Veränderung und Vergleich",
+     "de": "Mit Adverbien bewerten Sie die Veränderung: deutlich, stark, erheblich ↔ leicht, geringfügig, kaum. Werte vergleichen Sie mit „vergleichsweise niedrig / hoch“, „Im Vergleich dazu …“ oder „während“: „Während 1996 noch 31 % zu Fuß gingen, waren es 2008 nur noch 23,6 %.“",
+     "fa": "با قیدها شدت تغییر را ارزیابی می‌کنید: deutlich، stark، erheblich ↔ leicht، geringfügig، kaum. ارقام را با «vergleichsweise niedrig / hoch»، «Im Vergleich dazu …» یا «während» مقایسه می‌کنید: «Während 1996 noch 31 % zu Fuß gingen, waren es 2008 nur noch 23,6 %.»",
+     "ex": [
+      [
+       "Der Anteil der Autofahrer ist mit 8,9 Prozent nur geringfügig höher als 1996.",
+       "سهم رانندگان خودرو با ۸٫۹ درصد فقط اندکی بیشتر از ۱۹۹۶ است."
+      ],
+      [
+       "Den dritten Platz belegt das Fahrrad, dessen Anteil leicht gesunken ist.",
+       "جایگاه سوم از آن دوچرخه است که سهمش اندکی کاهش یافته است."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Das vorliegende Diagramm stellt dar, welche …",
+     "Einleitung",
+     "… stellt dar, welche Verkehrsmittel …",
+     "پرسش غیرمستقیم؛ فعل آخر"
+    ],
+    [
+     "Die Daten sind in Prozent angegeben.",
+     "Einheit",
+     "Die Daten sind in Prozent angegeben.",
+     "واحد اندازه‌گیری"
+    ],
+    [
+     "Die Daten beziehen sich auf …",
+     "Zeitraum",
+     "… beziehen sich auf die Jahre 1996 und 2008.",
+     "auf + Akk."
+    ],
+    [
+     "Aus der Grafik geht hervor, dass …",
+     "Hauptaussage",
+     "Aus der Grafik geht hervor, dass …",
+     "«از نمودار برمی‌آید»"
+    ],
+    [
+     "Wie die Daten zeigen, …",
+     "Beleg",
+     "Wie die Daten zeigen, sinkt …",
+     "بعد از ویرگول فعل"
+    ],
+    [
+     "von … auf … steigen / sinken",
+     "Entwicklung mit Start- und Endwert",
+     "von 40 % auf 46 % gestiegen",
+     "auf = مقدار نهایی"
+    ],
+    [
+     "um … zunehmen / abnehmen",
+     "Differenz",
+     "um 6 Prozentpunkte zugenommen",
+     "um = مقدار تفاوت"
+    ],
+    [
+     "deutlich / erheblich / stark",
+     "große Veränderung",
+     "deutlich gesunken",
+     "تغییر زیاد"
+    ],
+    [
+     "leicht / geringfügig / kaum",
+     "kleine Veränderung",
+     "nur geringfügig höher",
+     "تغییر اندک"
+    ],
+    [
+     "Den dritten Platz belegt …",
+     "Rangfolge",
+     "Den dritten Platz belegt das Fahrrad.",
+     "فاعل بعد از فعل"
+    ],
+    [
+     "vergleichsweise niedrig / hoch",
+     "Einordnung",
+     "Der Anteil ist vergleichsweise niedrig.",
+     "«نسبتاً»"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Das Diagramm stellt dar, wie viele Kilometer die Deutschen pro Jahr mit dem Auto fahren.",
+     "fa": "نمودار نشان می‌دهد آلمانی‌ها سالانه چند کیلومتر با خودرو رانندگی می‌کنند.",
+     "note": "wie viele … fahren: فعل در آخر."
+    },
+    {
+     "de": "Die Zahl der Verkehrstoten ist seit 1990 deutlich zurückgegangen.",
+     "fa": "شمار کشته‌شدگان تصادفات از ۱۹۹۰ به‌طور چشمگیری کاهش یافته است.",
+     "note": "zurückgehen = کاهش یافتن."
+    },
+    {
+     "de": "Der Anteil der Elektroautos hat sich innerhalb von fünf Jahren mehr als verdoppelt.",
+     "fa": "سهم خودروهای برقی در عرض پنج سال بیش از دو برابر شده است.",
+     "note": "sich verdoppeln = دو برابر شدن."
+    },
+    {
+     "de": "Die Fahrpreise sind um zehn Prozent auf durchschnittlich drei Euro gestiegen.",
+     "fa": "قیمت بلیت‌ها ده درصد افزایش یافته و به‌طور میانگین به سه یورو رسیده است.",
+     "note": "um = تفاوت، auf = مقدار نهایی."
+    },
+    {
+     "de": "Wie die Daten zeigen, ist der Radverkehr in Städten vergleichsweise hoch.",
+     "fa": "همان‌طور که داده‌ها نشان می‌دهند، تردد دوچرخه در شهرها نسبتاً زیاد است.",
+     "note": "بعد از Wie die Daten zeigen فعل می‌آید."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Redemittel: Gründe und Folgen",
+   "title_fa": "عبارت‌های کاربردی: بیان علت و پیامد",
+   "goal_de": "Mit diesen Redemitteln verbinden Sie Ursachen und Folgen im Straßenverkehr: Zu hohe Geschwindigkeit führt zu Unfällen, Smog ist auf Abgase zurückzuführen, aufgrund der Urlaubszeit ist die Autobahn voll. Entscheidend ist, ob die Ursache oder die Folge Subjekt des Satzes ist.",
+   "goal_fa": "با این عبارت‌ها علت‌ها و پیامدها را در حوزه‌ی ترافیک به هم ربط می‌دهید: سرعت زیاد به تصادف منجر می‌شود، دود و مه آلوده (Smog) ناشی از گازهای خروجی است، به دلیل فصل تعطیلات بزرگراه شلوغ است. نکته‌ی تعیین‌کننده این است که علت فاعل جمله باشد یا پیامد.",
+   "rules": [
+    {
+     "head": "Ursache als Subjekt: „A führt zu + D“",
+     "de": "Bei „führen zu“ ist die Ursache das Subjekt, die Folge steht im Dativ nach „zu“ (zu + dem = zum, zu + der = zur). Ähnlich: „A verursacht B (Akk.)“ und „A hat B zur Folge“.",
+     "fa": "در «führen zu» علت فاعل است و پیامد بعد از zu در حالت Dativ می‌آید (zu + dem = zum، zu + der = zur). به همین شکل: «A verursacht B (Akk.)» و «A hat B zur Folge».",
+     "ex": [
+      [
+       "Zu hohe Geschwindigkeit führt zu vielen schweren Unfällen.",
+       "سرعت بیش از حد به تصادف‌های سنگین زیادی منجر می‌شود."
+      ],
+      [
+       "Lärm an Hauptverkehrsstraßen führt bei Anwohnern oft zu Schlafstörungen.",
+       "سروصدا در خیابان‌های پرتردد اغلب باعث اختلال خواب ساکنان می‌شود."
+      ]
+     ]
+    },
+    {
+     "head": "Folge als Subjekt: „B ist auf A zurückzuführen“",
+     "de": "Hier ist die Folge das Subjekt; die Ursache steht nach „auf“ im Akkusativ. „zurückzuführen sein“ entspricht einem Passiv mit „können“: „Viele Unfälle sind auf Alkohol zurückzuführen“ = „Viele Unfälle können auf Alkohol zurückgeführt werden.“",
+     "fa": "در این‌جا پیامد فاعل است و علت بعد از auf در حالت Akkusativ می‌آید. «zurückzuführen sein» معادل یک جمله‌ی مجهول با können است: «Viele Unfälle sind auf Alkohol zurückzuführen» = «Viele Unfälle können auf Alkohol zurückgeführt werden.»",
+     "ex": [
+      [
+       "Viele Unfälle sind auf zu hohe Geschwindigkeit zurückzuführen.",
+       "بسیاری از تصادف‌ها ناشی از سرعت بیش از حد است."
+      ],
+      [
+       "Die erhöhten Ozonwerte sind auf die Hitze und die Abgase zurückzuführen.",
+       "بالا بودن میزان ازن ناشی از گرما و گازهای خروجی خودروهاست."
+      ]
+     ]
+    },
+    {
+     "head": "Ursache als Präpositionalgruppe: „aufgrund von + D“ / „aufgrund + G“, „wegen + G“",
+     "de": "Mit „aufgrund“ nennen Sie die Ursache in einer Präpositionalgruppe; das Verb im Satz beschreibt die Folge. „aufgrund“ steht mit Genitiv oder mit „von + D“ (besonders ohne Artikel): aufgrund des dichten Verkehrs, aufgrund von Bauarbeiten. Im Alltag ist „wegen“ häufiger.",
+     "fa": "با aufgrund علت را در قالب گروه حرف اضافه‌ای می‌آورید و فعل جمله پیامد را توصیف می‌کند. aufgrund با Genitiv یا با «von + D» (به‌ویژه بدون حرف تعریف) می‌آید: aufgrund des dichten Verkehrs، aufgrund von Bauarbeiten. در گفتار روزمره wegen رایج‌تر است.",
+     "ex": [
+      [
+       "Aufgrund der Urlaubszeit herrscht auf den Autobahnen dichter Verkehr.",
+       "به دلیل فصل تعطیلات، ترافیک سنگینی در بزرگراه‌ها برقرار است."
+      ],
+      [
+       "Aufgrund von Bauarbeiten ist die Brücke bis Montag gesperrt.",
+       "به دلیل عملیات ساختمانی، پل تا دوشنبه بسته است."
+      ]
+     ]
+    },
+    {
+     "head": "Weitere Verbindungen: „deshalb“, „sodass“, „weil“",
+     "de": "Ursache und Folge lassen sich auch mit Konnektoren verbinden: „A. Deshalb / Daher B.“ (Verb direkt nach dem Adverb), „A, sodass B“ (Folge im Nebensatz), „B, weil A“ (Ursache im Nebensatz).",
+     "fa": "علت و پیامد را می‌توان با حرف‌های ربط هم به هم وصل کرد: «A. Deshalb / Daher B.» (فعل بلافاصله بعد از قید)، «A, sodass B» (پیامد در جمله‌ی وابسته)، «B, weil A» (علت در جمله‌ی وابسته).",
+     "ex": [
+      [
+       "Die Infrastruktur ist gut ausgebaut. Deshalb sind die Menschen sehr mobil.",
+       "زیرساخت‌ها به‌خوبی توسعه یافته‌اند. به همین دلیل مردم تحرک زیادی دارند."
+      ],
+      [
+       "Auf der A3 gab es einen Unfall, sodass sich ein langer Stau bildete.",
+       "در بزرگراه A3 تصادفی رخ داد، به‌طوری که ترافیک طولانی تشکیل شد."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "A führt zu + D",
+     "Ursache = Subjekt",
+     "Abgase führen zu Smog.",
+     "zu + Dativ؛ zum / zur"
+    ],
+    [
+     "A verursacht + Akk.",
+     "Ursache = Subjekt",
+     "Der Unfall verursachte einen Stau.",
+     "مستقیم با Akkusativ"
+    ],
+    [
+     "A hat + Akk. + zur Folge",
+     "Ursache = Subjekt",
+     "Die Hitze hat erhöhte Ozonwerte zur Folge.",
+     "zur Folge در آخر جمله"
+    ],
+    [
+     "B ist auf A (Akk.) zurückzuführen",
+     "Folge = Subjekt",
+     "Der Stau ist auf einen Unfall zurückzuführen.",
+     "پیامد فاعل است"
+    ],
+    [
+     "aufgrund + G",
+     "Ursache als Präpositionalgruppe",
+     "aufgrund des Unfalls",
+     "رسمی؛ با Genitiv"
+    ],
+    [
+     "aufgrund von + D",
+     "Ursache ohne Artikel",
+     "aufgrund von Glätte",
+     "وقتی حرف تعریف نیست"
+    ],
+    [
+     "wegen + G",
+     "Ursache, Alltag",
+     "wegen des Staus",
+     "گفتاری‌تر"
+    ],
+    [
+     "…, sodass …",
+     "Folge im Nebensatz",
+     "…, sodass ein Stau entstand.",
+     "پیامد در جمله‌ی وابسته"
+    ],
+    [
+     "Deshalb / Daher …",
+     "Folge im Hauptsatz",
+     "Deshalb kam ich zu spät.",
+     "فعل بلافاصله بعد از قید"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Glatteis führt im Winter immer wieder zu Unfällen.",
+     "fa": "یخ‌زدگی جاده در زمستان بارها و بارها به تصادف منجر می‌شود.",
+     "note": "zu + Dativ جمع: zu Unfällen."
+    },
+    {
+     "de": "Die Verspätung ist auf eine Signalstörung zurückzuführen.",
+     "fa": "تأخیر ناشی از اختلال در سیستم علائم است.",
+     "note": "جمله‌ی رایج در اطلاعیه‌های راه‌آهن."
+    },
+    {
+     "de": "Aufgrund des Streiks fallen heute viele Züge aus.",
+     "fa": "به دلیل اعتصاب امروز بسیاری از قطارها لغو می‌شوند.",
+     "note": "aufgrund + Genitiv: des Streiks."
+    },
+    {
+     "de": "Der Unfall verursachte einen zehn Kilometer langen Stau.",
+     "fa": "این تصادف ترافیکی به طول ده کیلومتر ایجاد کرد.",
+     "note": "verursachen + Akkusativ."
+    },
+    {
+     "de": "Die Straße war wegen Bauarbeiten gesperrt, sodass wir einen Umweg fahren mussten.",
+     "fa": "خیابان به دلیل کارهای ساختمانی بسته بود، به‌طوری که مجبور شدیم مسیر انحرافی برویم.",
+     "note": "sodass = پیامد؛ فعل در آخر."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L12-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Das vorliegende Diagramm stellt dar, welche Verkehrsmittel Schüler ___",
+   "opts": [
+    "benutzen.",
+    "benutzen sie.",
+    "sie benutzen.",
+    "benutzen zu."
+   ],
+   "a": 0,
+   "de": "Nach „welche“ folgt ein indirekter Fragesatz: Das Verb steht am Ende.",
+   "fa": "بعد از welche پرسش غیرمستقیم می‌آید و فعل آخر جمله است."
+  },
+  {
+   "id": "L12-g2",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die Daten ___ sich auf die Jahre 1996 und 2008. (Verb)",
+   "a": [
+    "beziehen"
+   ],
+   "de": "„sich beziehen auf + A“ nennt den Zeitraum.",
+   "fa": "«sich beziehen auf + Akk.» بازه‌ی زمانی را بیان می‌کند."
+  },
+  {
+   "id": "L12-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Der Anteil ist ___ 40 % ___ 46 % gestiegen.",
+   "opts": [
+    "von … auf",
+    "um … auf",
+    "auf … um",
+    "von … um"
+   ],
+   "a": 0,
+   "de": "„von“ nennt den Ausgangswert, „auf“ den Endwert.",
+   "fa": "von مقدار آغازین و auf مقدار نهایی را نشان می‌دهد."
+  },
+  {
+   "id": "L12-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "Die Nutzung von Bus und Bahn hat ___ sechs Prozentpunkte zugenommen. (Präposition für die Differenz)",
+   "a": [
+    "um"
+   ],
+   "de": "Die Differenz wird mit „um“ angegeben.",
+   "fa": "مقدار تفاوت با um بیان می‌شود."
+  },
+  {
+   "id": "L12-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Adverb beschreibt eine sehr kleine Veränderung?",
+   "opts": [
+    "geringfügig",
+    "deutlich",
+    "erheblich",
+    "stark"
+   ],
+   "a": 0,
+   "de": "„geringfügig“ = nur wenig; die anderen bezeichnen große Veränderungen.",
+   "fa": "geringfügig یعنی اندک؛ بقیه تغییر زیاد را نشان می‌دهند."
+  },
+  {
+   "id": "L12-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Wie die Daten zeigen, ___",
+   "opts": [
+    "gehen viele Schüler zu Fuß.",
+    "viele Schüler gehen zu Fuß.",
+    "viele Schüler zu Fuß gehen.",
+    "dass viele Schüler zu Fuß gehen."
+   ],
+   "a": 0,
+   "de": "Der Nebensatz „Wie die Daten zeigen“ besetzt Position 1, danach folgt das Verb.",
+   "fa": "جمله‌ی وابسته‌ی «Wie die Daten zeigen» جایگاه اول را می‌گیرد و بعد فعل می‌آید."
+  },
+  {
+   "id": "L12-g7",
+   "t": "t1",
+   "type": "gap",
+   "q": "Den dritten Platz ___ das Fahrrad mit 14 %. (Verb)",
+   "a": [
+    "belegt"
+   ],
+   "de": "Die Wendung lautet „den … Platz belegen“.",
+   "fa": "عبارت درست «den … Platz belegen» است."
+  },
+  {
+   "id": "L12-g8",
+   "t": "t2",
+   "type": "mc",
+   "q": "Zu hohe Geschwindigkeit führt ___ vielen Unfällen.",
+   "opts": [
+    "zu",
+    "auf",
+    "für",
+    "von"
+   ],
+   "a": 0,
+   "de": "„führen zu + D“.",
+   "fa": "«führen zu + Dativ»."
+  },
+  {
+   "id": "L12-g9",
+   "t": "t2",
+   "type": "mc",
+   "q": "Viele Unfälle sind ___ zu hohe Geschwindigkeit zurückzuführen.",
+   "opts": [
+    "auf",
+    "zu",
+    "von",
+    "an"
+   ],
+   "a": 0,
+   "de": "„zurückzuführen sein auf + A“.",
+   "fa": "«zurückzuführen sein auf + Akkusativ»."
+  },
+  {
+   "id": "L12-g10",
+   "t": "t2",
+   "type": "gap",
+   "q": "___ des dichten Verkehrs kamen wir zwei Stunden zu spät an. (Präposition + Genitiv, formell)",
+   "a": [
+    "Aufgrund",
+    "Wegen",
+    "Infolge"
+   ],
+   "de": "„Aufgrund / Wegen + Genitiv“ nennt die Ursache.",
+   "fa": "«Aufgrund / Wegen + Genitiv» علت را بیان می‌کند."
+  },
+  {
+   "id": "L12-g11",
+   "t": "t2",
+   "type": "mc",
+   "q": "In welchem Satz ist die FOLGE das Subjekt?",
+   "opts": [
+    "Der Smog ist auf die Abgase zurückzuführen.",
+    "Die Abgase führen zu Smog.",
+    "Die Abgase verursachen Smog.",
+    "Die Abgase haben Smog zur Folge."
+   ],
+   "a": 0,
+   "de": "Bei „zurückzuführen sein auf“ ist die Folge (der Smog) das Subjekt.",
+   "fa": "در «zurückzuführen sein auf» پیامد (der Smog) فاعل است."
+  },
+  {
+   "id": "L12-g12",
+   "t": "t2",
+   "type": "mc",
+   "q": "Aufgrund ___ Glätte sind viele Autos von der Straße abgekommen.",
+   "opts": [
+    "von",
+    "der von",
+    "zu",
+    "auf"
+   ],
+   "a": 0,
+   "de": "Ohne Artikel verwendet man „aufgrund von + D“.",
+   "fa": "بدون حرف تعریف از «aufgrund von + Dativ» استفاده می‌شود."
+  },
+  {
+   "id": "L12-g13",
+   "t": "t2",
+   "type": "gap",
+   "q": "Die Hitze hat erhöhte Ozonwerte zur ___. (Nomen)",
+   "a": [
+    "Folge"
+   ],
+   "de": "„etwas zur Folge haben“ = etwas verursachen.",
+   "fa": "«etwas zur Folge haben» یعنی چیزی را در پی داشتن."
+  },
+  {
+   "id": "L12-g14",
+   "t": "t2",
+   "type": "mc",
+   "q": "Es gab einen Unfall, ___ sich ein Stau bildete.",
+   "opts": [
+    "sodass",
+    "deshalb",
+    "weil",
+    "aufgrund"
+   ],
+   "a": 0,
+   "de": "„sodass“ leitet einen Nebensatz mit der Folge ein (Verb am Ende).",
+   "fa": "sodass جمله‌ی وابسته‌ی پیامد را آغاز می‌کند (فعل در آخر)."
+  }
  ]
 });

@@ -1424,5 +1424,364 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Wortbildung: Komposita rund um Energie",
+   "title_fa": "واژه‌سازی: اسم‌های مرکب در حوزه‌ی انرژی",
+   "goal_de": "Der Wortschatz zur Energie besteht zu einem großen Teil aus Komposita: der Energieverbrauch, die Windkraftanlage, der Schadstoffausstoß, der Atomausstieg. Sie lernen, wie man solche Wörter von hinten liest, wie Genus und Plural bestimmt werden, wann ein Fugenelement nötig ist und wie aus Verbgruppen Komposita entstehen.",
+   "goal_fa": "واژگان حوزه‌ی انرژی بیشتر از اسم‌های مرکب تشکیل شده است: der Energieverbrauch، die Windkraftanlage، der Schadstoffausstoß، der Atomausstieg. یاد می‌گیرید چنین واژه‌هایی را از آخر بخوانید، جنس و جمع آن‌ها را تعیین کنید، بدانید کی به حرف میانجی (Fugenelement) نیاز است و چطور از گروه‌های فعلی اسم مرکب ساخته می‌شود.",
+   "rules": [
+    {
+     "head": "Das Grundwort steht hinten und bestimmt alles",
+     "de": "Ein Kompositum besteht aus Bestimmungswort + Grundwort. Das letzte Wort (Grundwort) bestimmt Bedeutung, Genus und Plural: die Energie + die Quelle → die Energiequelle, -n; der Strom + der Ausfall → der Stromausfall, -ausfälle; die Kohle + das Kraftwerk → das Kohlekraftwerk, -e.",
+     "fa": "اسم مرکب از جزء تعیین‌کننده (Bestimmungswort) و جزء پایه (Grundwort) ساخته می‌شود. واژه‌ی آخر معنا، جنس و جمع را تعیین می‌کند: die Energie + die Quelle → die Energiequelle؛ der Strom + der Ausfall → der Stromausfall؛ die Kohle + das Kraftwerk → das Kohlekraftwerk.",
+     "ex": [
+      [
+       "Erdwärme ist eine Energiequelle, die unabhängig vom Wetter zur Verfügung steht.",
+       "گرمای زمین منبع انرژی‌ای است که مستقل از آب‌وهوا در دسترس است."
+      ],
+      [
+       "Nach dem Sturm gab es in der ganzen Region einen Stromausfall.",
+       "پس از توفان در کل منطقه برق رفت."
+      ]
+     ]
+    },
+    {
+     "head": "Lange Komposita von hinten lesen",
+     "de": "Bei mehrteiligen Wörtern hilft es, von hinten nach vorn zu lesen: die Windkraftanlage = eine Anlage, die Windkraft nutzt; das Atommüllendlager = ein Lager, in dem Atommüll endgültig bleibt; der Schadstoffausstoß = der Ausstoß von Schadstoffen.",
+     "fa": "در واژه‌های چندبخشی بهتر است از آخر به اول بخوانید: die Windkraftanlage = تأسیساتی که از نیروی باد استفاده می‌کند؛ das Atommüllendlager = انباری که زباله‌ی هسته‌ای برای همیشه در آن می‌ماند؛ der Schadstoffausstoß = انتشار مواد آلاینده.",
+     "ex": [
+      [
+       "In der Nordsee werden immer mehr Windkraftanlagen gebaut.",
+       "در دریای شمال روزبه‌روز توربین‌های بادی بیشتری ساخته می‌شود."
+      ],
+      [
+       "Die Suche nach einem sicheren Atommüllendlager dauert seit Jahrzehnten an.",
+       "جست‌وجو برای یک محل دفن نهایی امن برای زباله‌ی هسته‌ای ده‌ها سال است که ادامه دارد."
+      ]
+     ]
+    },
+    {
+     "head": "Aus Verbgruppen werden Komposita",
+     "de": "Viele Komposita fassen eine Verbgruppe zusammen; das Objekt wird zum Bestimmungswort: Energie verbrauchen → der Energieverbrauch, Energie gewinnen → die Energiegewinnung, Schadstoffe ausstoßen → der Schadstoffausstoß, aus der Atomenergie aussteigen → der Atomausstieg. Daneben gibt es oft eine Form mit „von“: die Lagerung von Atommüll.",
+     "fa": "بسیاری از اسم‌های مرکب یک گروه فعلی را فشرده می‌کنند و مفعول جزء اول می‌شود: Energie verbrauchen → der Energieverbrauch، Energie gewinnen → die Energiegewinnung، Schadstoffe ausstoßen → der Schadstoffausstoß، aus der Atomenergie aussteigen → der Atomausstieg. اغلب شکلی با von هم وجود دارد: die Lagerung von Atommüll.",
+     "ex": [
+      [
+       "Der Energieverbrauch der Haushalte ist im Winter am höchsten.",
+       "مصرف انرژی خانوارها در زمستان از همه بیشتر است."
+      ],
+      [
+       "Deutschland hat den Atomausstieg im Jahr 2023 abgeschlossen.",
+       "آلمان خروج از انرژی هسته‌ای را در سال ۲۰۲۳ به پایان رساند."
+      ]
+     ]
+    },
+    {
+     "head": "Fugenelemente: -s-, -n-, -en-",
+     "de": "Zwischen den Teilen steht manchmal ein Fugenelement. Nach -ung, -heit, -keit, -ion und -tät steht fast immer -s-: die Versorgungssicherheit, die Erzeugungskosten. Bei manchen femininen Nomen auf -e steht -n-: die Sonnenenergie. Bei vielen Wörtern gibt es keine Fuge: die Windenergie, das Kohlekraftwerk.",
+     "fa": "گاهی بین دو جزء یک حرف میانجی می‌آید. بعد از ‎-ung‎، ‎-heit‎، ‎-keit‎، ‎-ion‎ و ‎-tät‎ تقریباً همیشه ‎-s-‎ می‌آید: die Versorgungssicherheit، die Erzeugungskosten. در برخی اسم‌های مؤنث با ‎-e‎ حرف ‎-n-‎ می‌آید: die Sonnenenergie. بسیاری از واژه‌ها حرف میانجی ندارند: die Windenergie، das Kohlekraftwerk.",
+     "ex": [
+      [
+       "Die Versorgungssicherheit hat für die Regierung höchste Priorität.",
+       "امنیت تأمین انرژی برای دولت بالاترین اولویت را دارد."
+      ],
+      [
+       "Die Erzeugungskosten für Solarstrom sind stark gesunken.",
+       "هزینه‌های تولید برق خورشیدی به‌شدت کاهش یافته است."
+      ]
+     ]
+    },
+    {
+     "head": "Adjektiv-Komposita",
+     "de": "Auch Adjektive können zusammengesetzt sein. Aus „Energie sparen“ wird mit dem Partizip I „energiesparend“; ähnlich: umweltschonend, ressourcenschonend. Mit -arm und -frei drückt man aus, dass wenig oder nichts von etwas vorhanden ist: schadstoffarm, CO2-frei.",
+     "fa": "صفت‌ها هم می‌توانند مرکب باشند. از «Energie sparen» با وجه وصفی حال (Partizip I) واژه‌ی energiesparend ساخته می‌شود؛ همین‌طور umweltschonend و ressourcenschonend. با ‎-arm‎ و ‎-frei‎ بیان می‌کنید که از چیزی کم یا هیچ وجود ندارد: schadstoffarm، CO2-frei.",
+     "ex": [
+      [
+       "Energiesparende Geräte sind teurer, amortisieren sich aber schnell.",
+       "دستگاه‌های کم‌مصرف گران‌ترند، اما هزینه‌شان زود جبران می‌شود."
+      ],
+      [
+       "Bis 2045 soll die Stromerzeugung in Deutschland CO2-frei sein.",
+       "قرار است تا سال ۲۰۴۵ تولید برق در آلمان بدون انتشار دی‌اکسید کربن باشد."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "die Energie + die Quelle",
+     "die Energiequelle, -n",
+     "erneuerbare Energiequellen",
+     "جنس از جزء آخر"
+    ],
+    [
+     "der Strom + der Ausfall",
+     "der Stromausfall, -ausfälle",
+     "ein längerer Stromausfall",
+     "جمع فقط در جزء آخر"
+    ],
+    [
+     "die Steck- + die Dose",
+     "die Steckdose, -n",
+     "den Stecker in die Steckdose stecken",
+     "پریز برق"
+    ],
+    [
+     "Energie verbrauchen",
+     "der Energieverbrauch",
+     "den Energieverbrauch senken",
+     "مفعول → جزء اول"
+    ],
+    [
+     "Energie benötigen",
+     "der Energiebedarf",
+     "der wachsende Energiebedarf",
+     "نیاز به انرژی"
+    ],
+    [
+     "mit Energie versorgen",
+     "die Energieversorgung",
+     "eine sichere Energieversorgung",
+     "تأمین انرژی"
+    ],
+    [
+     "aus der Atomenergie aussteigen",
+     "der Atomausstieg",
+     "den Atomausstieg beschließen",
+     "خروج از انرژی هسته‌ای"
+    ],
+    [
+     "Schadstoffe ausstoßen",
+     "der Schadstoffausstoß",
+     "den Schadstoffausstoß verringern",
+     "انتشار آلاینده‌ها"
+    ],
+    [
+     "die Wind + die Kraft + die Anlage",
+     "die Windkraftanlage, -n",
+     "eine Windkraftanlage errichten",
+     "از آخر بخوانید: Anlage"
+    ],
+    [
+     "die Kohle + das Kraftwerk",
+     "das Kohlekraftwerk, -e",
+     "Kohlekraftwerke abschalten",
+     "خنثی چون Kraftwerk خنثی است"
+    ],
+    [
+     "die Versorgung + s + die Sicherheit",
+     "die Versorgungssicherheit",
+     "die Versorgungssicherheit garantieren",
+     "‎-s-‎ بعد از ‎-ung‎"
+    ],
+    [
+     "die Sonne + n + die Energie",
+     "die Sonnenenergie",
+     "Sonnenenergie nutzen",
+     "‎-n-‎ به‌عنوان حرف میانجی"
+    ],
+    [
+     "Energie sparen",
+     "energiesparend (Adj.)",
+     "eine energiesparende Lampe",
+     "صفت مرکب با Partizip I"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Mit einer Solaranlage auf dem Dach können wir unseren Energiebedarf teilweise selbst decken.",
+     "fa": "با یک سامانه‌ی خورشیدی روی بام می‌توانیم بخشی از نیاز انرژی‌مان را خودمان تأمین کنیم.",
+     "note": "den Bedarf decken = نیاز را برآورده کردن."
+    },
+    {
+     "de": "Bei einem Stromausfall funktioniert auch die Heizung nicht mehr.",
+     "fa": "وقتی برق می‌رود، شوفاژ هم دیگر کار نمی‌کند.",
+     "note": "Strom + Ausfall = Stromausfall."
+    },
+    {
+     "de": "Der Schadstoffausstoß von Kohlekraftwerken ist besonders hoch.",
+     "fa": "میزان انتشار آلاینده‌های نیروگاه‌های زغال‌سنگ بسیار بالاست.",
+     "note": "Kraftwerk خنثی است: das Kohlekraftwerk."
+    },
+    {
+     "de": "Wir haben alle alten Glühbirnen durch energiesparende LED-Lampen ersetzt.",
+     "fa": "همه‌ی لامپ‌های رشته‌ای قدیمی را با لامپ‌های LED کم‌مصرف عوض کردیم.",
+     "note": "ersetzen durch + Akk."
+    },
+    {
+     "de": "Vergiss nicht, den Akku deines Laptops aufzuladen!",
+     "fa": "یادت نرود باتری لپ‌تاپت را شارژ کنی!",
+     "note": "der Akku = باتری قابل شارژ."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L11-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welchen Artikel hat „Kohlekraftwerk“?",
+   "opts": [
+    "das",
+    "die",
+    "der",
+    "den"
+   ],
+   "a": 0,
+   "de": "Das Grundwort „das Kraftwerk“ bestimmt das Genus.",
+   "fa": "جزء پایه‌ی das Kraftwerk جنس را تعیین می‌کند."
+  },
+  {
+   "id": "L11-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welchen Artikel hat „Windkraftanlage“?",
+   "opts": [
+    "die",
+    "der",
+    "das",
+    "dem"
+   ],
+   "a": 0,
+   "de": "Das letzte Glied „die Anlage“ ist feminin.",
+   "fa": "جزء آخر die Anlage مؤنث است."
+  },
+  {
+   "id": "L11-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "Energie verbrauchen → der Energie___",
+   "a": [
+    "verbrauch"
+   ],
+   "de": "Aus der Verbgruppe wird ein Kompositum: der Energieverbrauch.",
+   "fa": "از گروه فعلی اسم مرکب ساخته می‌شود: der Energieverbrauch."
+  },
+  {
+   "id": "L11-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Was ist der Plural von „der Stromausfall“?",
+   "opts": [
+    "die Stromausfälle",
+    "die Strömeausfall",
+    "die Strömeausfälle",
+    "die Stromausfalls"
+   ],
+   "a": 0,
+   "de": "Nur das Grundwort bildet den Plural: Ausfall → Ausfälle.",
+   "fa": "فقط جزء پایه جمع بسته می‌شود: Ausfall → Ausfälle."
+  },
+  {
+   "id": "L11-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Was bedeutet „der Schadstoffausstoß“?",
+   "opts": [
+    "Schadstoffe werden ausgestoßen.",
+    "Schadstoffe werden gefiltert.",
+    "Schadstoffe werden gelagert.",
+    "Schadstoffe werden verboten."
+   ],
+   "a": 0,
+   "de": "Von hinten gelesen: der Ausstoß (von) Schadstoffen.",
+   "fa": "از آخر خوانده می‌شود: انتشار (Ausstoß) آلاینده‌ها."
+  },
+  {
+   "id": "L11-g6",
+   "t": "t1",
+   "type": "gap",
+   "q": "die Versorgung + die Sicherheit → die Versorgung___sicherheit (Fugenelement)",
+   "a": [
+    "s"
+   ],
+   "de": "Nach -ung steht das Fugen-s: die Versorgungssicherheit.",
+   "fa": "بعد از ‎-ung‎ حرف میانجی ‎-s-‎ می‌آید: die Versorgungssicherheit."
+  },
+  {
+   "id": "L11-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welches Kompositum hat ein Fugen-n?",
+   "opts": [
+    "die Sonnenenergie",
+    "die Windenergie",
+    "das Kohlekraftwerk",
+    "der Atommüll"
+   ],
+   "a": 0,
+   "de": "Sonne + n + Energie = Sonnenenergie; die anderen haben keine Fuge.",
+   "fa": "Sonne + n + Energie = Sonnenenergie؛ بقیه حرف میانجی ندارند."
+  },
+  {
+   "id": "L11-g8",
+   "t": "t1",
+   "type": "gap",
+   "q": "aus der Atomenergie aussteigen → der Atom___",
+   "a": [
+    "ausstieg"
+   ],
+   "de": "Das Nomen zu „aussteigen“ ist „der Ausstieg“: der Atomausstieg.",
+   "fa": "اسم aussteigen واژه‌ی der Ausstieg است: der Atomausstieg."
+  },
+  {
+   "id": "L11-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Wie heißt das Adjektiv zu „Energie sparen“?",
+   "opts": [
+    "energiesparend",
+    "energiegespart",
+    "energiesparsamlich",
+    "sparenergetisch"
+   ],
+   "a": 0,
+   "de": "Mit dem Partizip I entsteht das Adjektiv „energiesparend“.",
+   "fa": "با Partizip I صفت energiesparend ساخته می‌شود."
+  },
+  {
+   "id": "L11-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "„jdn. mit Energie versorgen“ → ___",
+   "opts": [
+    "die Energieversorgung",
+    "der Energieversorg",
+    "die Versorgenergie",
+    "das Energieversorgenheit"
+   ],
+   "a": 0,
+   "de": "versorgen + -ung → Versorgung; das Objekt wird Bestimmungswort.",
+   "fa": "versorgen + ‎-ung‎ → Versorgung و مفعول جزء اول می‌شود."
+  },
+  {
+   "id": "L11-g11",
+   "t": "t1",
+   "type": "gap",
+   "q": "Energie benötigen → der Energie___ (Nomen zu „Bedarf haben“)",
+   "a": [
+    "bedarf"
+   ],
+   "de": "„Energie benötigen“ entspricht dem Kompositum „der Energiebedarf“.",
+   "fa": "معادل اسمی «Energie benötigen» واژه‌ی der Energiebedarf است."
+  },
+  {
+   "id": "L11-g12",
+   "t": "t1",
+   "type": "mc",
+   "q": "Was ist „ein Atommüllendlager“?",
+   "opts": [
+    "ein Ort, an dem Atommüll dauerhaft gelagert wird",
+    "ein Kraftwerk, das Atommüll erzeugt",
+    "ein Fahrzeug für Atommüll",
+    "das Ende der Atomenergie"
+   ],
+   "a": 0,
+   "de": "Von hinten gelesen: ein Lager, und zwar ein End-Lager für Atommüll.",
+   "fa": "از آخر بخوانید: Lager (انبار)، آن هم انبار نهایی برای زباله‌ی هسته‌ای."
+  }
  ]
 });

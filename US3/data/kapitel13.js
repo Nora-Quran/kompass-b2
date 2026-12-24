@@ -1063,5 +1063,489 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Rangfolgen",
+   "title_fa": "عبارت‌های کاربردی: بیان رتبه و ترتیب",
+   "goal_de": "Mit diesen Redemitteln stellen Sie eine Rangfolge dar, zum Beispiel welche Reisearten am häufigsten unternommen werden: Was steht an erster Stelle, was folgt, was liegt im Mittelfeld und was bildet das Schlusslicht? Achten Sie dabei auf Singular und Plural des Verbs.",
+   "goal_fa": "با این عبارت‌ها یک رتبه‌بندی را بیان می‌کنید؛ مثلاً این‌که کدام نوع سفرها بیشتر از همه انجام می‌شوند: چه چیزی در رتبه‌ی اول است، چه چیزی بعد از آن می‌آید، چه چیزی در میانه است و چه چیزی در انتهای فهرست قرار دارد. به مفرد و جمع بودن فعل دقت کنید.",
+   "rules": [
+    {
+     "head": "Der Spitzenplatz: „An erster Stelle steht / stehen …, gefolgt von …“",
+     "de": "„An erster Stelle“ besetzt Position 1; das Verb richtet sich nach dem Subjekt: steht (Singular) / stehen (Plural). Mit „gefolgt von + D“ nennen Sie im selben Satz den zweiten Platz.",
+     "fa": "«An erster Stelle» جایگاه اول را می‌گیرد و فعل با فاعل هماهنگ می‌شود: steht (مفرد) / stehen (جمع). با «gefolgt von + Dativ» در همان جمله رتبه‌ی دوم را هم نام می‌برید.",
+     "ex": [
+      [
+       "An erster Stelle stehen Pauschalreisen, gefolgt von Individualreisen.",
+       "تورهای کامل (پکیج) در رتبه‌ی اول‌اند و پس از آن‌ها سفرهای انفرادی قرار دارند."
+      ],
+      [
+       "An erster Stelle steht der Badeurlaub, gefolgt vom Städtetrip.",
+       "تعطیلات ساحلی در رتبه‌ی اول است و پس از آن سفر شهری می‌آید."
+      ]
+     ]
+    },
+    {
+     "head": "Weitere Plätze: „Ebenfalls sehr beliebt ist / sind …“, „… liegt / liegen im Mittelfeld“",
+     "de": "Mit „Ebenfalls sehr beliebt ist / sind …“ nennen Sie weitere vordere Plätze; das Subjekt steht hinter dem Verb. „… liegt / liegen im Mittelfeld“ beschreibt die mittleren Plätze. Auch „Platz zwei / drei belegt …“ und „An zweiter Stelle folgt …“ sind möglich.",
+     "fa": "با «Ebenfalls sehr beliebt ist / sind …» رتبه‌های بالای دیگر را نام می‌برید و فاعل بعد از فعل می‌آید. «… liegt / liegen im Mittelfeld» رتبه‌های میانی را توصیف می‌کند. «Platz zwei / drei belegt …» و «An zweiter Stelle folgt …» هم ممکن است.",
+     "ex": [
+      [
+       "Ebenfalls sehr beliebt sind Kreuzfahrten.",
+       "سفرهای دریایی با کشتی تفریحی هم بسیار محبوب‌اند."
+      ],
+      [
+       "Campingurlaub und Studienreisen liegen im Mittelfeld.",
+       "تعطیلات کمپینگ و سفرهای مطالعاتی در میانه‌ی جدول قرار دارند."
+      ]
+     ]
+    },
+    {
+     "head": "Die hinteren Plätze: „Vergleichsweise wenige …“, „Das Schlusslicht bildet / bilden …“",
+     "de": "„Vergleichsweise wenige Urlauber …“ leitet zu den letzten Plätzen über. „Das Schlusslicht bildet / bilden …“ nennt den letzten Platz; „das Schlusslicht“ ist Objekt, das Subjekt folgt nach dem Verb, deshalb richtet sich das Verb nach ihm: „Das Schlusslicht bilden Dienstreisen.“",
+     "fa": "«Vergleichsweise wenige Urlauber …» به رتبه‌های آخر می‌رسد. «Das Schlusslicht bildet / bilden …» رتبه‌ی آخر را نام می‌برد؛ das Schlusslicht مفعول است و فاعل بعد از فعل می‌آید، پس فعل با آن هماهنگ می‌شود: «Das Schlusslicht bilden Dienstreisen.»",
+     "ex": [
+      [
+       "Vergleichsweise wenige Urlauber entscheiden sich für einen Cluburlaub.",
+       "نسبتاً مسافران کمی تعطیلات در دهکده‌ی تفریحی (کلاب) را انتخاب می‌کنند."
+      ],
+      [
+       "Das Schlusslicht bilden Studienreisen.",
+       "سفرهای مطالعاتی در انتهای فهرست قرار دارند."
+      ]
+     ]
+    },
+    {
+     "head": "Ordinalzahlen und Kasus",
+     "de": "Nach „an … Stelle“ steht die Ordinalzahl im Dativ: an erster, zweiter, dritter Stelle. Nach „den … Platz belegen“ steht sie im Akkusativ: den ersten / zweiten Platz. „gefolgt von“ verlangt den Dativ: gefolgt von den Kreuzfahrten.",
+     "fa": "بعد از «an … Stelle» عدد ترتیبی در حالت Dativ می‌آید: an erster، zweiter، dritter Stelle. بعد از «den … Platz belegen» در حالت Akkusativ: den ersten / zweiten Platz. «gefolgt von» حالت Dativ می‌خواهد: gefolgt von den Kreuzfahrten.",
+     "ex": [
+      [
+       "An dritter Stelle folgen Wellnessreisen.",
+       "در رتبه‌ی سوم سفرهای سلامتی و تندرستی قرار دارند."
+      ],
+      [
+       "Den zweiten Platz belegt Spanien als Reiseziel.",
+       "اسپانیا به‌عنوان مقصد سفر رتبه‌ی دوم را دارد."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "An erster Stelle steht / stehen …",
+     "Platz 1",
+     "An erster Stelle steht Italien.",
+     "فعل با فاعل هماهنگ"
+    ],
+    [
+     "…, gefolgt von + D",
+     "Platz 2 im selben Satz",
+     "…, gefolgt von Spanien.",
+     "von + Dativ"
+    ],
+    [
+     "An zweiter Stelle folgt / folgen …",
+     "Platz 2",
+     "An zweiter Stelle folgen Städtereisen.",
+     "Dativ: zweiter"
+    ],
+    [
+     "Den … Platz belegt …",
+     "beliebiger Platz",
+     "Den dritten Platz belegt die Türkei.",
+     "Akkusativ: den dritten"
+    ],
+    [
+     "Ebenfalls sehr beliebt ist / sind …",
+     "weitere vordere Plätze",
+     "Ebenfalls sehr beliebt sind Kreuzfahrten.",
+     "فاعل بعد از فعل"
+    ],
+    [
+     "… liegt / liegen im Mittelfeld.",
+     "mittlere Plätze",
+     "Camping liegt im Mittelfeld.",
+     "میانه‌ی جدول"
+    ],
+    [
+     "Vergleichsweise wenige …",
+     "hintere Plätze",
+     "Vergleichsweise wenige buchen Kuren.",
+     "«نسبتاً کم»"
+    ],
+    [
+     "Das Schlusslicht bildet / bilden …",
+     "letzter Platz",
+     "Das Schlusslicht bilden Studienreisen.",
+     "فعل با فاعل بعدی هماهنگ"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Bei den Reisezielen der Deutschen steht Deutschland selbst an erster Stelle.",
+     "fa": "در میان مقصدهای سفر آلمانی‌ها، خود آلمان در رتبه‌ی اول است.",
+     "note": "steht چون فاعل (Deutschland) مفرد است."
+    },
+    {
+     "de": "An erster Stelle steht Spanien, gefolgt von Italien und der Türkei.",
+     "fa": "اسپانیا در رتبه‌ی اول است و پس از آن ایتالیا و ترکیه می‌آیند.",
+     "note": "gefolgt von + Dativ: der Türkei."
+    },
+    {
+     "de": "Ebenfalls sehr beliebt sind Kurzurlaube in europäischen Hauptstädten.",
+     "fa": "سفرهای کوتاه به پایتخت‌های اروپایی هم بسیار محبوب‌اند.",
+     "note": "sind چون Kurzurlaube جمع است."
+    },
+    {
+     "de": "Wanderreisen liegen in unserer Umfrage im Mittelfeld.",
+     "fa": "در نظرسنجی ما سفرهای کوه‌پیمایی در میانه‌ی جدول قرار دارند.",
+     "note": "liegen چون فاعل جمع است."
+    },
+    {
+     "de": "Das Schlusslicht bildet der Urlaub auf dem Bauernhof.",
+     "fa": "تعطیلات در مزرعه در انتهای فهرست است.",
+     "note": "bildet چون فاعل مفرد است."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Redemittel: Vorlieben",
+   "title_fa": "عبارت‌های کاربردی: بیان ترجیح در سفر",
+   "goal_de": "Mit diesen Redemitteln sagen Sie, welche Art von Urlaub, Unterkunft oder Buchung Sie bevorzugen: „Ich ziehe Urlaub am Meer einer Bergwanderung vor“ oder „Ich ziehe es vor, meinen Urlaub am Meer zu verbringen“. Außerdem lernen Sie, Ihre Wahl kurz zu begründen.",
+   "goal_fa": "با این عبارت‌ها می‌گویید کدام نوع تعطیلات، اقامتگاه یا روش رزرو را ترجیح می‌دهید: «Ich ziehe Urlaub am Meer einer Bergwanderung vor» یا «Ich ziehe es vor, meinen Urlaub am Meer zu verbringen». همچنین یاد می‌گیرید انتخابتان را کوتاه توضیح دهید.",
+   "rules": [
+    {
+     "head": "„Ich ziehe A (Akk.) B (Dat.) vor.“",
+     "de": "Was Sie lieber mögen, steht im Akkusativ, die Alternative im Dativ; „vor“ steht am Satzende. Achten Sie auf die Dativendungen: einer Bergwanderung, dem Hotel, der Jugendherberge, den Pauschalreisen.",
+     "fa": "چیزی که بیشتر دوست دارید در حالت Akkusativ و گزینه‌ی دیگر در حالت Dativ می‌آید؛ vor در آخر جمله است. به پایانه‌های Dativ دقت کنید: einer Bergwanderung، dem Hotel، der Jugendherberge، den Pauschalreisen.",
+     "ex": [
+      [
+       "Ich ziehe eine Ferienwohnung einem Hotel vor.",
+       "آپارتمان تعطیلات را به هتل ترجیح می‌دهم."
+      ],
+      [
+       "Wir ziehen den Campingplatz der Jugendherberge vor.",
+       "ما کمپینگ را به مهمان‌سرای جوانان ترجیح می‌دهیم."
+      ]
+     ]
+    },
+    {
+     "head": "„Ich ziehe es vor, … zu + Infinitiv.“",
+     "de": "Wenn Sie eine Tätigkeit nennen, verwenden Sie den Infinitivsatz. „es“ kündigt ihn an. Die Alternative können Sie mit „statt … zu …“ oder „anstatt … zu …“ anschließen.",
+     "fa": "وقتی یک فعالیت را نام می‌برید، از جمله‌ی مصدری استفاده می‌کنید و es آن را از قبل اعلام می‌کند. گزینه‌ی دیگر را می‌توان با «statt … zu …» یا «anstatt … zu …» اضافه کرد.",
+     "ex": [
+      [
+       "Ich ziehe es vor, Museen zu besichtigen, statt am Strand zu liegen.",
+       "ترجیح می‌دهم از موزه‌ها بازدید کنم تا این‌که در ساحل دراز بکشم."
+      ],
+      [
+       "Ich ziehe es vor, meine Reise selbst im Internet zu buchen.",
+       "ترجیح می‌دهم سفرم را خودم اینترنتی رزرو کنم."
+      ]
+     ]
+    },
+    {
+     "head": "„am liebsten“, „lieber … als“ und „bevorzugen“",
+     "de": "Für die stärkste Vorliebe sagt man „am liebsten“: „Wenn ich Urlaub habe, schlafe ich am liebsten lange.“ Zwei Möglichkeiten vergleichen Sie mit „lieber … als“. „bevorzugen + Akk.“ ist eine formellere Alternative.",
+     "fa": "برای بیشترین علاقه می‌گویند «am liebsten»: «Wenn ich Urlaub habe, schlafe ich am liebsten lange.» دو گزینه را با «lieber … als» مقایسه می‌کنید. «bevorzugen + Akk.» شکل رسمی‌تری است.",
+     "ex": [
+      [
+       "Im Urlaub wandere ich am liebsten in den Bergen.",
+       "در تعطیلات بیشتر از همه دوست دارم در کوهستان پیاده‌روی کنم."
+      ],
+      [
+       "Viele Familien bevorzugen All-inclusive-Angebote.",
+       "بسیاری از خانواده‌ها پیشنهادهای همه‌چیز‌شامل (All-inclusive) را ترجیح می‌دهند."
+      ]
+     ]
+    },
+    {
+     "head": "Die Vorliebe begründen",
+     "de": "Eine Vorliebe wirkt überzeugender, wenn Sie sie kurz begründen: mit „weil …“ (Verb am Ende), „denn …“ (Hauptsatz) oder „Das hat den Vorteil, dass …“.",
+     "fa": "ترجیح شما وقتی قانع‌کننده‌تر است که آن را کوتاه توضیح دهید: با «weil …» (فعل در آخر)، «denn …» (جمله‌ی اصلی) یا «Das hat den Vorteil, dass …».",
+     "ex": [
+      [
+       "Ich ziehe die Bahn dem Flugzeug vor, weil sie umweltfreundlicher ist.",
+       "قطار را به هواپیما ترجیح می‌دهم، چون دوستدار محیط زیست‌تر است."
+      ],
+      [
+       "Ich buche lieber im Reisebüro, denn dort bekomme ich eine persönliche Beratung.",
+       "ترجیح می‌دهم از آژانس مسافرتی رزرو کنم، چون آن‌جا مشاوره‌ی حضوری می‌گیرم."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Ich ziehe A (Akk.) B (Dat.) vor.",
+     "zwei Dinge vergleichen",
+     "Ich ziehe das Zelt dem Wohnwagen vor.",
+     "vor در آخر جمله"
+    ],
+    [
+     "Ich ziehe es vor, … zu …",
+     "Tätigkeit bevorzugen",
+     "Ich ziehe es vor, früh zu buchen.",
+     "es + جمله‌ی مصدری"
+    ],
+    [
+     "…, statt / anstatt … zu …",
+     "Alternative nennen",
+     "…, statt im Hotel zu wohnen.",
+     "گزینه‌ی کنارگذاشته"
+    ],
+    [
+     "am liebsten",
+     "stärkste Vorliebe",
+     "Am liebsten reise ich mit dem Zug.",
+     "عالی‌ترین درجه‌ی gern"
+    ],
+    [
+     "lieber … als …",
+     "Vergleich",
+     "Ich fahre lieber ans Meer als in die Berge.",
+     "تفضیلی gern"
+    ],
+    [
+     "bevorzugen + Akk.",
+     "formelle Vorliebe",
+     "Ich bevorzuge Individualreisen.",
+     "رسمی‌تر"
+    ],
+    [
+     "…, weil … / …, denn …",
+     "Begründung",
+     "…, weil es günstiger ist.",
+     "weil: فعل آخر؛ denn: جمله‌ی اصلی"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich ziehe eine Städtereise einem Strandurlaub vor.",
+     "fa": "سفر شهری را به تعطیلات ساحلی ترجیح می‌دهم.",
+     "note": "einem Strandurlaub = Dativ."
+    },
+    {
+     "de": "Ich ziehe es vor, außerhalb der Hauptsaison zu verreisen.",
+     "fa": "ترجیح می‌دهم خارج از فصل اوج مسافرت کنم.",
+     "note": "verreisen جداشدنی نیست: zu verreisen."
+    },
+    {
+     "de": "Am liebsten übernachten wir in kleinen Pensionen.",
+     "fa": "بیشتر از همه دوست داریم در مهمان‌خانه‌های کوچک اقامت کنیم.",
+     "note": "am liebsten در جایگاه اول؛ فعل بعد از آن."
+    },
+    {
+     "de": "Meine Eltern ziehen Pauschalreisen der Individualreise vor, weil sie sich um nichts kümmern müssen.",
+     "fa": "پدر و مادرم تورهای کامل را به سفر انفرادی ترجیح می‌دهند، چون لازم نیست به چیزی رسیدگی کنند.",
+     "note": "der Individualreise = Dativ مفرد مؤنث."
+    },
+    {
+     "de": "Ich ziehe es vor, im Internet zu buchen, statt ins Reisebüro zu gehen.",
+     "fa": "ترجیح می‌دهم اینترنتی رزرو کنم تا این‌که به آژانس بروم.",
+     "note": "statt … zu برای گزینه‌ی دیگر."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L13-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "An erster Stelle ___ Pauschalreisen, gefolgt von Individualreisen.",
+   "opts": [
+    "stehen",
+    "steht",
+    "liegt",
+    "bildet"
+   ],
+   "a": 0,
+   "de": "Das Subjekt „Pauschalreisen“ ist Plural → stehen.",
+   "fa": "فاعل Pauschalreisen جمع است، پس stehen."
+  },
+  {
+   "id": "L13-g2",
+   "t": "t1",
+   "type": "gap",
+   "q": "An erster Stelle steht Italien, gefolgt ___ Spanien. (Präposition)",
+   "a": [
+    "von"
+   ],
+   "de": "„gefolgt von + D“ nennt den nächsten Platz.",
+   "fa": "«gefolgt von + Dativ» رتبه‌ی بعدی را نام می‌برد."
+  },
+  {
+   "id": "L13-g3",
+   "t": "t1",
+   "type": "mc",
+   "q": "Das Schlusslicht ___ Studienreisen.",
+   "opts": [
+    "bilden",
+    "bildet",
+    "bildest",
+    "gebildet"
+   ],
+   "a": 0,
+   "de": "Das Subjekt „Studienreisen“ (Plural) steht nach dem Verb → bilden.",
+   "fa": "فاعل Studienreisen (جمع) بعد از فعل آمده است، پس bilden."
+  },
+  {
+   "id": "L13-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Campingurlaub ___ im Mittelfeld.",
+   "opts": [
+    "liegt",
+    "liegen",
+    "stellt",
+    "belegt"
+   ],
+   "a": 0,
+   "de": "„im Mittelfeld liegen“; Subjekt Singular → liegt.",
+   "fa": "«im Mittelfeld liegen»؛ فاعل مفرد است، پس liegt."
+  },
+  {
+   "id": "L13-g5",
+   "t": "t1",
+   "type": "gap",
+   "q": "Ebenfalls sehr beliebt ___ Kreuzfahrten. (sein)",
+   "a": [
+    "sind"
+   ],
+   "de": "Das Subjekt „Kreuzfahrten“ steht hinter dem Verb und ist Plural → sind.",
+   "fa": "فاعل Kreuzfahrten بعد از فعل آمده و جمع است، پس sind."
+  },
+  {
+   "id": "L13-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "An ___ Stelle folgen Städtereisen.",
+   "opts": [
+    "zweiter",
+    "zweite",
+    "zweiten",
+    "zweites"
+   ],
+   "a": 0,
+   "de": "Nach „an“ (Dativ, feminin: die Stelle) heißt es „an zweiter Stelle“.",
+   "fa": "بعد از an (Dativ، مؤنث: die Stelle) شکل درست «an zweiter Stelle» است."
+  },
+  {
+   "id": "L13-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Ausdruck beschreibt den letzten Platz?",
+   "opts": [
+    "Das Schlusslicht bildet …",
+    "An erster Stelle steht …",
+    "… liegt im Mittelfeld.",
+    "Ebenfalls sehr beliebt ist …"
+   ],
+   "a": 0,
+   "de": "„Schlusslicht“ = letzter Platz.",
+   "fa": "Schlusslicht یعنی رتبه‌ی آخر."
+  },
+  {
+   "id": "L13-g8",
+   "t": "t2",
+   "type": "mc",
+   "q": "Ich ziehe Urlaub am Meer ___ Bergwanderung vor.",
+   "opts": [
+    "einer",
+    "eine",
+    "einen",
+    "eines"
+   ],
+   "a": 0,
+   "de": "Die Alternative steht im Dativ: einer Bergwanderung.",
+   "fa": "گزینه‌ی دیگر در Dativ می‌آید: einer Bergwanderung."
+  },
+  {
+   "id": "L13-g9",
+   "t": "t2",
+   "type": "gap",
+   "q": "Ich ziehe es vor, im Hotel zu ___, statt zu zelten. (übernachten, Infinitiv)",
+   "a": [
+    "übernachten"
+   ],
+   "de": "Nach „zu“ steht der Infinitiv; „übernachten“ ist nicht trennbar.",
+   "fa": "بعد از zu مصدر می‌آید؛ übernachten جداشدنی نیست."
+  },
+  {
+   "id": "L13-g10",
+   "t": "t2",
+   "type": "mc",
+   "q": "Welcher Satz ist korrekt?",
+   "opts": [
+    "Ich ziehe die Jugendherberge dem Campingplatz vor.",
+    "Ich ziehe die Jugendherberge den Campingplatz vor.",
+    "Ich ziehe der Jugendherberge den Campingplatz.",
+    "Ich vorziehe die Jugendherberge dem Campingplatz."
+   ],
+   "a": 0,
+   "de": "Akkusativ + Dativ, „vor“ am Satzende.",
+   "fa": "Akkusativ + Dativ و vor در آخر جمله."
+  },
+  {
+   "id": "L13-g11",
+   "t": "t2",
+   "type": "mc",
+   "q": "Ich ziehe es vor, meine Reise selbst ___",
+   "opts": [
+    "zu planen.",
+    "planen.",
+    "zu plane.",
+    "plane zu."
+   ],
+   "a": 0,
+   "de": "„Ich ziehe es vor“ + Infinitiv mit „zu“.",
+   "fa": "«Ich ziehe es vor» + مصدر با zu."
+  },
+  {
+   "id": "L13-g12",
+   "t": "t2",
+   "type": "gap",
+   "q": "Wenn ich Urlaub habe, schlafe ich am ___ lange. (Superlativ von „gern“)",
+   "a": [
+    "liebsten"
+   ],
+   "de": "Der Superlativ von „gern“ ist „am liebsten“.",
+   "fa": "صفت عالی gern شکل «am liebsten» است."
+  },
+  {
+   "id": "L13-g13",
+   "t": "t2",
+   "type": "mc",
+   "q": "Ich buche lieber im Internet, ___ es dort günstiger ist.",
+   "opts": [
+    "weil",
+    "denn",
+    "deshalb",
+    "trotzdem"
+   ],
+   "a": 0,
+   "de": "Das Verb steht am Ende („ist“), also braucht man die Subjunktion „weil“.",
+   "fa": "فعل (ist) در آخر آمده، پس به حرف ربط وابسته‌ساز weil نیاز است."
+  },
+  {
+   "id": "L13-g14",
+   "t": "t2",
+   "type": "mc",
+   "q": "Ich ziehe die Bahn ___ Flugzeug vor.",
+   "opts": [
+    "dem",
+    "das",
+    "den",
+    "der"
+   ],
+   "a": 0,
+   "de": "„das Flugzeug“ im Dativ → dem Flugzeug.",
+   "fa": "das Flugzeug در حالت Dativ می‌شود dem Flugzeug."
+  }
  ]
 });

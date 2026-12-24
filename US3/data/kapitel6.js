@@ -1637,5 +1637,307 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Ratschläge",
+   "title_fa": "عبارت‌های کاربردی: توصیه کردن (موضوع پول)",
+   "goal_de": "Mit diesen Redemitteln beraten Sie Freunde oder Familienmitglieder in Geldfragen: ob man einen Kredit aufnehmen, BAföG beantragen oder Erspartes anlegen sollte. Sie wählen zwischen direkten und sehr höflichen Formen und bilden den Konjunktiv II korrekt.",
+   "goal_fa": "با این عبارت‌ها دوستان یا اعضای خانواده را در مسائل مالی راهنمایی می‌کنید: آیا بهتر است وام بگیرند، درخواست BAföG (کمک‌هزینه‌ی دولتی تحصیل) بدهند یا پس‌اندازشان را سرمایه‌گذاری کنند. بین شکل‌های مستقیم و شکل‌های بسیار مؤدبانه انتخاب می‌کنید و Konjunktiv II را درست می‌سازید.",
+   "rules": [
+    {
+     "head": "„Ich finde, du solltest …“ – Meinung + Rat",
+     "de": "Nach „Ich finde“ folgt hier ein Hauptsatz ohne „dass“: Das Modalverb „solltest“ steht auf Position 2, der Infinitiv am Ende. Möglich ist auch „Ich finde, dass du … solltest“ – dann steht „solltest“ am Satzende.",
+     "fa": "بعد از «Ich finde» در این‌جا جمله‌ی اصلی بدون dass می‌آید: فعل وجهی solltest در جایگاه دوم و مصدر در آخر است. «Ich finde, dass du … solltest» هم درست است؛ در این حالت solltest به آخر جمله می‌رود.",
+     "ex": [
+      [
+       "Ich finde, du solltest einen Teil deines Gehalts sparen.",
+       "به نظرم بهتر است بخشی از حقوقت را پس‌انداز کنی."
+      ],
+      [
+       "Ich finde, dass du nicht dein ganzes Konto überziehen solltest.",
+       "به نظرم نباید کل حسابت را منفی کنی."
+      ]
+     ]
+    },
+    {
+     "head": "„An deiner Stelle würde ich …“ / „Wenn ich du wäre, würde ich …“",
+     "de": "Mit diesen beiden Formeln erzählen Sie, was Sie selbst in der Situation tun würden. „würde“ steht auf Position 2 bzw. direkt nach dem wenn-Satz, der Infinitiv am Ende. Bei trennbaren Verben bleibt der Infinitiv zusammen: „… würde ich das Geld anlegen“.",
+     "fa": "با این دو فرمول می‌گویید خودتان در آن موقعیت چه می‌کردید. würde در جایگاه دوم یا بلافاصله بعد از جمله‌ی wenn می‌آید و مصدر آخر جمله است. در فعل‌های جداشدنی مصدر یکپارچه می‌ماند: «… würde ich das Geld anlegen».",
+     "ex": [
+      [
+       "An deiner Stelle würde ich das Geld sicher anlegen.",
+       "من جای تو بودم، پول را در جای مطمئنی سرمایه‌گذاری می‌کردم."
+      ],
+      [
+       "Wenn ich du wäre, würde ich zuerst den Kredit für die Wohnung zurückzahlen.",
+       "اگر جای تو بودم، اول وام خانه را پس می‌دادم."
+      ]
+     ]
+    },
+    {
+     "head": "„Wie wäre es, wenn du … würdest?“ – sehr höflicher Vorschlag",
+     "de": "Diese Frage klingt besonders freundlich, weil sie die Entscheidung der anderen Person offenlässt. Im wenn-Satz steht „würdest“ ganz am Ende. Statt „würde + Infinitiv“ benutzt man bei „haben“ und „sein“ meist die eigenen Konjunktivformen: „… wenn du ein Konto hättest?“",
+     "fa": "این پرسش بسیار دوستانه است، چون تصمیم را به طرف مقابل واگذار می‌کند. در جمله‌ی wenn فعل würdest در آخر جمله است. برای haben و sein معمولاً شکل‌های خاص Konjunktiv به کار می‌رود: «… wenn du ein Konto hättest?»",
+     "ex": [
+      [
+       "Wie wäre es, wenn du BAföG beantragen würdest?",
+       "چطور است درخواست BAföG بدهی؟"
+      ],
+      [
+       "Wie wäre es, wenn du einen Teil an eine karitative Organisation spenden würdest?",
+       "چطور است بخشی از آن را به یک مؤسسه‌ی خیریه ببخشی؟"
+      ]
+     ]
+    },
+    {
+     "head": "Weitere Möglichkeiten und Abstufungen",
+     "de": "Neben den Formeln aus dem Kasten sind üblich: „Ich rate dir, … zu + Infinitiv“, „Es wäre sinnvoll, … zu + Infinitiv“ und „Du solltest lieber …“ (wenn Sie von etwas abraten). Je mehr Konjunktiv und Fragen Sie verwenden, desto höflicher klingt der Rat; der Imperativ ist am direktesten.",
+     "fa": "علاوه بر فرمول‌های کادر این عبارت‌ها هم رایج‌اند: «Ich rate dir, … zu + مصدر»، «Es wäre sinnvoll, … zu + مصدر» و «Du solltest lieber …» (وقتی کسی را از کاری منصرف می‌کنید). هرچه بیشتر از Konjunktiv و پرسش استفاده کنید، توصیه مؤدبانه‌تر است؛ فعل امری از همه مستقیم‌تر است.",
+     "ex": [
+      [
+       "Ich rate dir, dir das Geld nicht bei Freunden zu leihen.",
+       "توصیه می‌کنم پول را از دوستانت قرض نگیری."
+      ],
+      [
+       "Es wäre sinnvoll, die Kosten für einen Studienkredit vorher zu vergleichen.",
+       "منطقی است که هزینه‌های وام تحصیلی را از قبل مقایسه کنی."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Ich finde, du solltest …",
+     "Meinung + Rat",
+     "Ich finde, du solltest ein Haushaltsbuch führen.",
+     "بدون dass؛ solltest در جایگاه دوم"
+    ],
+    [
+     "An deiner Stelle würde ich …",
+     "eigene Lösung",
+     "An deiner Stelle würde ich ein Stipendium beantragen.",
+     "«من جای تو بودم …»"
+    ],
+    [
+     "Wenn ich du wäre, würde ich …",
+     "eigene Lösung",
+     "Wenn ich du wäre, würde ich weniger ausgeben.",
+     "جمله‌ی اصلی با würde شروع می‌شود"
+    ],
+    [
+     "Wie wäre es, wenn du … würdest?",
+     "höflicher Vorschlag",
+     "Wie wäre es, wenn du jobben würdest?",
+     "würdest آخر جمله"
+    ],
+    [
+     "Ich rate dir, … zu + Inf.",
+     "Rat mit Infinitivsatz",
+     "Ich rate dir, Geld zurückzulegen.",
+     "zu در فعل جداشدنی وسط می‌آید"
+    ],
+    [
+     "Es wäre sinnvoll, … zu + Inf.",
+     "vorsichtige Empfehlung",
+     "Es wäre sinnvoll, einen Kredit zu vergleichen.",
+     "غیرشخصی و مؤدبانه"
+    ],
+    [
+     "Du solltest lieber …",
+     "von etwas abraten",
+     "Du solltest lieber kein Darlehen aufnehmen.",
+     "برای منصرف کردن"
+    ],
+    [
+     "Mach doch …!",
+     "Imperativ, informell",
+     "Spar doch jeden Monat 50 Euro!",
+     "مستقیم‌ترین شکل، میان دوستان"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Ich finde, du solltest dir zuerst einen Überblick über deine monatlichen Ausgaben verschaffen.",
+     "fa": "به نظرم اول باید یک دید کلی از هزینه‌های ماهانه‌ات پیدا کنی.",
+     "note": "توصیه‌ی رایج در گفت‌وگوی دوستانه."
+    },
+    {
+     "de": "An deiner Stelle würde ich das Erbe nicht sofort ausgeben.",
+     "fa": "من جای تو بودم، ارث را فوراً خرج نمی‌کردم.",
+     "note": "nicht قبل از sofort ausgeben."
+    },
+    {
+     "de": "Wie wäre es, wenn du bei der Bank nach einem günstigeren Kontomodell fragen würdest?",
+     "fa": "چطور است از بانک درباره‌ی یک نوع حساب ارزان‌تر بپرسی؟",
+     "note": "شکل بسیار مؤدبانه."
+    },
+    {
+     "de": "Wenn ich du wäre, würde ich mir das Geld lieber von meinen Eltern leihen.",
+     "fa": "اگر جای تو بودم، ترجیح می‌دادم پول را از پدر و مادرم قرض بگیرم.",
+     "note": "sich etw. leihen von + D = قرض گرفتن."
+    },
+    {
+     "de": "Es wäre sinnvoll, einen Notgroschen für unerwartete Ausgaben zurückzulegen.",
+     "fa": "منطقی است برای هزینه‌های پیش‌بینی‌نشده پول ذخیره کنار بگذاری.",
+     "note": "Notgroschen = پس‌انداز اضطراری."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L6-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich finde, du ___ einen Kredit beantragen.",
+   "opts": [
+    "solltest",
+    "sollst zu",
+    "würdest zu",
+    "hättest"
+   ],
+   "a": 0,
+   "de": "Nach „Ich finde,“ folgt ein Hauptsatz; der Rat steht mit „solltest + Infinitiv“.",
+   "fa": "بعد از «Ich finde,» جمله‌ی اصلی می‌آید و توصیه با «solltest + مصدر» بیان می‌شود."
+  },
+  {
+   "id": "L6-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Satz ist korrekt?",
+   "opts": [
+    "An deiner Stelle würde ich das Geld anlegen.",
+    "An deiner Stelle ich würde das Geld anlegen.",
+    "An deiner Stelle würde ich das Geld legen an.",
+    "An deiner Stelle würde ich anlegen das Geld."
+   ],
+   "a": 0,
+   "de": "„würde“ auf Position 2, der Infinitiv „anlegen“ ungetrennt am Ende.",
+   "fa": "würde در جایگاه دوم و مصدر anlegen به‌صورت یکپارچه در آخر جمله."
+  },
+  {
+   "id": "L6-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "Wie wäre es, wenn du ein Stipendium beantragen ___? (Hilfsverb)",
+   "a": [
+    "würdest"
+   ],
+   "de": "Im wenn-Satz steht „würdest“ am Ende.",
+   "fa": "در جمله‌ی wenn، würdest آخر جمله است."
+  },
+  {
+   "id": "L6-g4",
+   "t": "t1",
+   "type": "gap",
+   "q": "Wenn ich du ___, würde ich BAföG beantragen. (Konjunktiv II von „sein“)",
+   "a": [
+    "wäre"
+   ],
+   "de": "Die Formel lautet „Wenn ich du wäre, …“.",
+   "fa": "فرمول درست «Wenn ich du wäre, …» است."
+  },
+  {
+   "id": "L6-g5",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich rate dir, dein Konto nicht ___",
+   "opts": [
+    "zu überziehen.",
+    "überziehen.",
+    "zu überzuziehen.",
+    "überzuziehen zu."
+   ],
+   "a": 0,
+   "de": "„überziehen“ ist nicht trennbar: zu überziehen.",
+   "fa": "überziehen جداشدنی نیست، پس «zu überziehen»."
+  },
+  {
+   "id": "L6-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich rate dir, Geld ___",
+   "opts": [
+    "zurückzulegen.",
+    "zu zurücklegen.",
+    "zurücklegen zu.",
+    "zurückzulegst."
+   ],
+   "a": 0,
+   "de": "Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm: zurückzulegen.",
+   "fa": "در فعل‌های جداشدنی zu بین پیشوند و ستاک می‌آید: zurückzulegen."
+  },
+  {
+   "id": "L6-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Welcher Ratschlag ist am höflichsten?",
+   "opts": [
+    "Wie wäre es, wenn du weniger ausgeben würdest?",
+    "Gib weniger aus!",
+    "Du musst weniger ausgeben.",
+    "Du gibst zu viel aus."
+   ],
+   "a": 0,
+   "de": "Die Frage im Konjunktiv II lässt die Entscheidung offen und ist am höflichsten.",
+   "fa": "پرسش با Konjunktiv II تصمیم را باز می‌گذارد و مؤدبانه‌ترین است."
+  },
+  {
+   "id": "L6-g8",
+   "t": "t1",
+   "type": "gap",
+   "q": "Wie wäre es, wenn du ein Sparkonto ___? (Konjunktiv II von „haben“)",
+   "a": [
+    "hättest"
+   ],
+   "de": "Bei „haben“ verwendet man meist die eigene Form „hättest“ statt „haben würdest“.",
+   "fa": "برای haben معمولاً شکل hättest به کار می‌رود، نه haben würdest."
+  },
+  {
+   "id": "L6-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Mit welchem Ausdruck raten Sie von etwas ab?",
+   "opts": [
+    "Du solltest lieber keinen Kredit aufnehmen.",
+    "Wie wäre es mit einem Kredit?",
+    "An deiner Stelle würde ich einen Kredit aufnehmen.",
+    "Ich finde, du solltest einen Kredit aufnehmen."
+   ],
+   "a": 0,
+   "de": "„lieber kein …“ empfiehlt, etwas nicht zu tun.",
+   "fa": "«lieber kein …» توصیه می‌کند کاری را انجام ندهید."
+  },
+  {
+   "id": "L6-g10",
+   "t": "t1",
+   "type": "gap",
+   "q": "Es wäre ___, das Geld auf ein Tagesgeldkonto zu überweisen. (Adjektiv: vernünftig)",
+   "a": [
+    "sinnvoll",
+    "vernünftig",
+    "klug",
+    "ratsam"
+   ],
+   "de": "„Es wäre sinnvoll / ratsam, … zu …“ ist eine vorsichtige Empfehlung.",
+   "fa": "«Es wäre sinnvoll / ratsam, … zu …» توصیه‌ای محتاطانه است."
+  },
+  {
+   "id": "L6-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Ich finde, dass du dir Geld von deinen Eltern leihen ___.",
+   "opts": [
+    "solltest",
+    "sollst",
+    "würde",
+    "solltet"
+   ],
+   "a": 0,
+   "de": "Im dass-Satz steht „solltest“ (2. Person Singular, Konjunktiv II) am Ende.",
+   "fa": "در جمله‌ی dass، solltest (دوم شخص مفرد، Konjunktiv II) آخر جمله است."
+  }
  ]
 });

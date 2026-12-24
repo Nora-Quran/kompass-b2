@@ -3682,5 +3682,341 @@
     ]
    ]
   }
+ ],
+ "grammar": [
+  {
+   "id": "t1",
+   "title": "Redemittel: Gründe und Folgen",
+   "title_fa": "عبارت‌های کاربردی: بیان علت و پیامد",
+   "goal_de": "Mit diesen Redemitteln beschreiben Sie Ursachen und Wirkungen bei Naturphänomenen und Umweltproblemen: Das Ozonloch führt zu mehr Hautkrebs, der Treibhauseffekt wird durch CO2 hervorgerufen, das Schmelzen der Gletscher ist auf die Erderwärmung zurückzuführen. Entscheidend ist, ob die Ursache oder die Folge das Subjekt ist – davon hängen Verb und Kasus ab.",
+   "goal_fa": "با این عبارت‌ها علت‌ها و اثرها را در پدیده‌های طبیعی و مشکلات محیط زیستی توصیف می‌کنید: سوراخ لایه‌ی ازن به سرطان پوست بیشتر منجر می‌شود، اثر گلخانه‌ای را دی‌اکسید کربن پدید می‌آورد، ذوب شدن یخچال‌ها ناشی از گرمایش زمین است. نکته‌ی اصلی این است که علت فاعل جمله باشد یا پیامد؛ فعل و حالت دستوری به همین بستگی دارد.",
+   "rules": [
+    {
+     "head": "Ursache = Subjekt, Folge mit Präposition: „führen zu + D“, „sich auswirken auf + A“",
+     "de": "Bei „führen zu“ steht die Folge im Dativ (zur Zunahme, zum Anstieg). „sich auswirken auf + A“ nennt den Bereich, der beeinflusst wird – oft ohne zu sagen, ob positiv oder negativ: „Der Verkehr wirkt sich auf die CO2-Konzentration aus.“",
+     "fa": "در «führen zu» پیامد در حالت Dativ می‌آید (zur Zunahme، zum Anstieg). «sich auswirken auf + Akk.» حوزه‌ای را که تحت تأثیر قرار می‌گیرد نام می‌برد و اغلب نمی‌گوید اثر مثبت است یا منفی: «Der Verkehr wirkt sich auf die CO2-Konzentration aus.»",
+     "ex": [
+      [
+       "Starke Hitze führt zu einer stärkeren Verdunstung.",
+       "گرمای شدید به تبخیر بیشتر منجر می‌شود."
+      ],
+      [
+       "Die Zunahme des Straßenverkehrs wirkt sich auf die CO2-Konzentration in der Atmosphäre aus.",
+       "افزایش ترافیک جاده‌ای بر غلظت دی‌اکسید کربن در جو اثر می‌گذارد."
+      ]
+     ]
+    },
+    {
+     "head": "Ursache = Subjekt, Folge im Akkusativ: verursachen, bewirken, auslösen, hervorrufen",
+     "de": "Diese Verben verbinden die Ursache (Subjekt) direkt mit der Folge (Akkusativobjekt). „auslösen“ und „hervorrufen“ sind trennbar: „Das Erdbeben löste einen Tsunami aus.“ „bewirken“ wird oft für gezielte oder allmähliche Veränderungen gebraucht.",
+     "fa": "این فعل‌ها علت (فاعل) را مستقیم به پیامد (مفعول رایی) وصل می‌کنند. auslösen و hervorrufen جداشدنی‌اند: «Das Erdbeben löste einen Tsunami aus.» bewirken اغلب برای تغییرات هدفمند یا تدریجی به کار می‌رود.",
+     "ex": [
+      [
+       "Die Verschiebung von Kontinentalplatten kann Erdbeben auslösen.",
+       "جابه‌جایی صفحه‌های قاره‌ای می‌تواند زمین‌لرزه ایجاد کند."
+      ],
+      [
+       "Der Ausstoß von Kohlendioxid ruft den Treibhauseffekt hervor.",
+       "انتشار دی‌اکسید کربن اثر گلخانه‌ای را پدید می‌آورد."
+      ],
+      [
+       "Die Luftverschmutzung verursacht sauren Regen.",
+       "آلودگی هوا باران اسیدی ایجاد می‌کند."
+      ]
+     ]
+    },
+    {
+     "head": "Ursache = Subjekt mit festen Wendungen: „mit sich bringen“, „nach sich ziehen“, „zur Folge haben“",
+     "de": "Auch hier ist die Ursache Subjekt und die Folge Akkusativobjekt. Der zweite Teil der Wendung („mit sich“, „nach sich“, „zur Folge“) steht am Satzende. Mit Modalverb: „Der Bau eines Staudamms kann das Aussterben seltener Arten zur Folge haben.“",
+     "fa": "در این‌جا هم علت فاعل و پیامد مفعول رایی است. بخش دوم عبارت («mit sich»، «nach sich»، «zur Folge») در آخر جمله می‌آید. با فعل وجهی: «Der Bau eines Staudamms kann das Aussterben seltener Arten zur Folge haben.»",
+     "ex": [
+      [
+       "Starke Niederschläge bringen oft Überschwemmungen mit sich.",
+       "بارش‌های شدید اغلب سیل به همراه دارند."
+      ],
+      [
+       "Die Dürre zog eine schwere Hungersnot nach sich.",
+       "خشکسالی قحطی شدیدی در پی داشت."
+      ]
+     ]
+    },
+    {
+     "head": "Folge = Subjekt: „zurückzuführen sein auf + A“, „zusammenhängen mit + D“",
+     "de": "Wenn die Folge Subjekt ist, ändern sich Verb und Präposition: „Das Schmelzen der Gletscher ist auf die Erderwärmung zurückzuführen.“ „zusammenhängen mit + D“ ist vorsichtiger: Es nennt einen Zusammenhang, ohne die Ursache eindeutig festzulegen. Achten Sie beim Umformen auf den Kasus.",
+     "fa": "وقتی پیامد فاعل است، فعل و حرف اضافه تغییر می‌کنند: «Das Schmelzen der Gletscher ist auf die Erderwärmung zurückzuführen.» «zusammenhängen mit + Dativ» محتاطانه‌تر است: فقط از یک ارتباط سخن می‌گوید، بی‌آن‌که علت را قطعی بداند. هنگام بازنویسی به حالت دستوری دقت کنید.",
+     "ex": [
+      [
+       "Die Zunahme der Hautkrebserkrankungen ist auf das Ozonloch zurückzuführen.",
+       "افزایش موارد سرطان پوست ناشی از سوراخ لایه‌ی ازن است."
+      ],
+      [
+       "Das Versiegen der Brunnen hängt mit dem Sinken des Grundwasserspiegels zusammen.",
+       "خشک شدن چاه‌ها با پایین رفتن سطح آب‌های زیرزمینی ارتباط دارد."
+      ]
+     ]
+    }
+   ],
+   "table": [
+    [
+     "A führt zu + D",
+     "Ursache = Subjekt",
+     "Die Hitze führt zu Waldbränden.",
+     "zu + Dativ؛ zum / zur"
+    ],
+    [
+     "A bringt B (Akk.) mit sich",
+     "Ursache = Subjekt",
+     "Regen bringt Überschwemmungen mit sich.",
+     "mit sich در آخر"
+    ],
+    [
+     "A zieht B (Akk.) nach sich",
+     "Ursache = Subjekt",
+     "Die Dürre zieht Hunger nach sich.",
+     "nach sich در آخر"
+    ],
+    [
+     "A hat B (Akk.) zur Folge",
+     "Ursache = Subjekt",
+     "Abholzung hat Erosion zur Folge.",
+     "zur Folge در آخر"
+    ],
+    [
+     "A löst B (Akk.) aus",
+     "Ursache = Subjekt",
+     "Das Beben löste einen Tsunami aus.",
+     "جداشدنی: löst … aus"
+    ],
+    [
+     "A ruft B (Akk.) hervor",
+     "Ursache = Subjekt",
+     "CO2 ruft den Treibhauseffekt hervor.",
+     "جداشدنی: ruft … hervor"
+    ],
+    [
+     "A verursacht B (Akk.)",
+     "Ursache = Subjekt",
+     "Abgase verursachen Smog.",
+     "مستقیم با Akkusativ"
+    ],
+    [
+     "A bewirkt B (Akk.)",
+     "Ursache = Subjekt",
+     "Der Klimawandel bewirkt einen Anstieg des Meeresspiegels.",
+     "اغلب برای تغییر تدریجی"
+    ],
+    [
+     "A wirkt sich auf B (Akk.) aus",
+     "Ursache = Subjekt",
+     "Das wirkt sich auf das Klima aus.",
+     "اثر گذاشتن بر …"
+    ],
+    [
+     "B ist auf A (Akk.) zurückzuführen",
+     "Folge = Subjekt",
+     "Die Flut ist auf starken Regen zurückzuführen.",
+     "پیامد فاعل است"
+    ],
+    [
+     "B hängt mit A (Dat.) zusammen",
+     "Folge = Subjekt, vorsichtig",
+     "Das hängt mit der Erwärmung zusammen.",
+     "ارتباط، نه علیت قطعی"
+    ]
+   ],
+   "alltag": [
+    {
+     "de": "Die Abholzung der Regenwälder hat dramatische Folgen für das Weltklima.",
+     "fa": "قطع جنگل‌های بارانی پیامدهای شدیدی برای اقلیم جهان دارد.",
+     "note": "Folgen für + Akk."
+    },
+    {
+     "de": "Der Anstieg des Meeresspiegels wird durch den Klimawandel bewirkt.",
+     "fa": "افزایش سطح آب دریاها را تغییر اقلیم پدید می‌آورد.",
+     "note": "جمله‌ی مجهول با durch برای علت."
+    },
+    {
+     "de": "Die vielen Allergien in Städten hängen vermutlich mit der Luftverschmutzung zusammen.",
+     "fa": "حساسیت‌های فراوان در شهرها احتمالاً با آلودگی هوا ارتباط دارند.",
+     "note": "zusammenhängen mit = ارتباط داشتن."
+    },
+    {
+     "de": "Ein Vulkanausbruch kann den Flugverkehr in ganz Europa lahmlegen.",
+     "fa": "یک فوران آتشفشان می‌تواند ترافیک هوایی سراسر اروپا را فلج کند.",
+     "note": "lahmlegen = از کار انداختن."
+    },
+    {
+     "de": "Die Überschwemmungen sind auf tagelangen Starkregen zurückzuführen.",
+     "fa": "سیل‌ها ناشی از بارش‌های شدید چندروزه است.",
+     "note": "پیامد فاعل؛ auf + Akkusativ."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "L19-g1",
+   "t": "t1",
+   "type": "mc",
+   "q": "Der Tsunami führt ___ Zerstörung der Küstenregion.",
+   "opts": [
+    "zur",
+    "zum",
+    "zu die",
+    "auf die"
+   ],
+   "a": 0,
+   "de": "„führen zu + D“; „die Zerstörung“ ist feminin → zu der = zur.",
+   "fa": "«führen zu + Dativ»؛ die Zerstörung مؤنث است، پس zu der = zur."
+  },
+  {
+   "id": "L19-g2",
+   "t": "t1",
+   "type": "mc",
+   "q": "Das Schmelzen der Gletscher ist ___ die Erderwärmung zurückzuführen.",
+   "opts": [
+    "auf",
+    "zu",
+    "mit",
+    "von"
+   ],
+   "a": 0,
+   "de": "„zurückzuführen sein auf + A“.",
+   "fa": "«zurückzuführen sein auf + Akkusativ»."
+  },
+  {
+   "id": "L19-g3",
+   "t": "t1",
+   "type": "gap",
+   "q": "Starke Niederschläge bringen Überschwemmungen mit ___. (Pronomen)",
+   "a": [
+    "sich"
+   ],
+   "de": "Die Wendung lautet „etwas mit sich bringen“.",
+   "fa": "عبارت درست «etwas mit sich bringen» است."
+  },
+  {
+   "id": "L19-g4",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die Dürre ___ eine Hungersnot nach sich.",
+   "opts": [
+    "zieht",
+    "bringt",
+    "führt",
+    "hat"
+   ],
+   "a": 0,
+   "de": "„nach sich ziehen“ – nur „ziehen“ passt zu „nach sich“.",
+   "fa": "«nach sich ziehen»؛ فقط ziehen با «nach sich» جور است."
+  },
+  {
+   "id": "L19-g5",
+   "t": "t1",
+   "type": "gap",
+   "q": "Der Bau eines Staudamms kann das Aussterben seltener Tierarten zur ___ haben. (Nomen)",
+   "a": [
+    "Folge"
+   ],
+   "de": "„etwas zur Folge haben“.",
+   "fa": "«etwas zur Folge haben»."
+  },
+  {
+   "id": "L19-g6",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die Verschiebung von Kontinentalplatten kann Erdbeben ___",
+   "opts": [
+    "auslösen.",
+    "aus lösen.",
+    "lösen aus.",
+    "zu auslösen."
+   ],
+   "a": 0,
+   "de": "Nach dem Modalverb steht der Infinitiv am Ende, trennbare Verben bleiben zusammen: auslösen.",
+   "fa": "بعد از فعل وجهی مصدر در آخر می‌آید و فعل جداشدنی یکپارچه می‌ماند: auslösen."
+  },
+  {
+   "id": "L19-g7",
+   "t": "t1",
+   "type": "mc",
+   "q": "Das Versiegen von Brunnen hängt ___ Sinken des Grundwasserspiegels zusammen.",
+   "opts": [
+    "mit dem",
+    "auf das",
+    "zu dem",
+    "von dem"
+   ],
+   "a": 0,
+   "de": "„zusammenhängen mit + D“: mit dem Sinken.",
+   "fa": "«zusammenhängen mit + Dativ»: mit dem Sinken."
+  },
+  {
+   "id": "L19-g8",
+   "t": "t1",
+   "type": "gap",
+   "q": "Der Ausstoß von Kohlendioxid ruft den Treibhauseffekt ___. (Verbpartikel)",
+   "a": [
+    "hervor"
+   ],
+   "de": "Das trennbare Verb lautet „hervorrufen“: ruft … hervor.",
+   "fa": "فعل جداشدنی hervorrufen است: ruft … hervor."
+  },
+  {
+   "id": "L19-g9",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die Zunahme des Verkehrs wirkt sich ___ die Luftqualität aus.",
+   "opts": [
+    "auf",
+    "an",
+    "zu",
+    "über"
+   ],
+   "a": 0,
+   "de": "„sich auswirken auf + A“.",
+   "fa": "«sich auswirken auf + Akkusativ»."
+  },
+  {
+   "id": "L19-g10",
+   "t": "t1",
+   "type": "mc",
+   "q": "In welchem Satz ist die FOLGE das Subjekt?",
+   "opts": [
+    "Der Anstieg des Meeresspiegels ist auf den Klimawandel zurückzuführen.",
+    "Der Klimawandel bewirkt einen Anstieg des Meeresspiegels.",
+    "Der Klimawandel führt zu einem Anstieg des Meeresspiegels.",
+    "Der Klimawandel hat einen Anstieg des Meeresspiegels zur Folge."
+   ],
+   "a": 0,
+   "de": "Nur bei „zurückzuführen sein auf“ ist die Folge (der Anstieg) Subjekt.",
+   "fa": "فقط در «zurückzuführen sein auf» پیامد (der Anstieg) فاعل است."
+  },
+  {
+   "id": "L19-g11",
+   "t": "t1",
+   "type": "mc",
+   "q": "Die Luftverschmutzung ___ sauren Regen.",
+   "opts": [
+    "verursacht",
+    "führt",
+    "wirkt sich",
+    "hängt"
+   ],
+   "a": 0,
+   "de": "Nur „verursachen“ verbindet sich direkt mit einem Akkusativobjekt; die anderen brauchen eine Präposition.",
+   "fa": "فقط verursachen مستقیم مفعول رایی می‌گیرد؛ بقیه به حرف اضافه نیاز دارند."
+  },
+  {
+   "id": "L19-g12",
+   "t": "t1",
+   "type": "gap",
+   "q": "Hitze führt ___ einer stärkeren Verdunstung. (Präposition)",
+   "a": [
+    "zu"
+   ],
+   "de": "„führen zu + D“.",
+   "fa": "«führen zu + Dativ»."
+  }
  ]
 });
