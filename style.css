@@ -415,3 +415,7 @@ select, .icon-btn { background: var(--panel); border: 1px solid var(--line); bor
 .pr-trans { margin-top: 10px; }
 .pr-res td { padding: 6px 8px; }
 @media (max-width: 640px) { .pr-opts.row3 { grid-template-columns: 1fr; } }
+/* book links in the level switcher */
+.levels .sep { width: 1px; background: var(--line); margin: 4px 3px; flex: none; }
+.levels a.book { font-size: 12px; white-space: nowrap; }
+@media (max-width: 640px) { .levels { overflow-x: auto; scrollbar-width: none; max-width: 100%; } .levels a { padding: 6px 7px; } }
