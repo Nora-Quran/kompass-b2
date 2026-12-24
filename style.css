@@ -383,3 +383,35 @@ select, .icon-btn { background: var(--panel); border: 1px solid var(--line); bor
 .al-list li { padding: 8px 0; border-top: 1px solid var(--line); }
 .al-list li:first-child { border-top: 0; }
 .btn.small { padding: 6px 12px; font-size: 13.5px; }
+/* ===== Prüfung (TestDaF-style exam) ===== */
+.pr-title { font-weight: 700; font-size: 17px; }
+.pr-tabs { margin-top: 10px; flex-wrap: wrap; }
+.pr-score { background: var(--brand); color: #fff; border-radius: 8px; padding: 0 6px; font-size: 12px; margin-inline-start: 4px; }
+.pr-sec h3 { margin: 0 0 8px; }
+.pr-intro-fa { color: var(--fa); text-align: right; }
+.pr-text { line-height: 1.7; font-size: 16px; margin: 6px 0 10px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; }
+.pr-texts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; margin: 8px 0 12px; }
+.pr-ad { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 14.5px; line-height: 1.55; }
+.pr-ad b { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; background: var(--brand); color: #fff; margin-inline-end: 6px; }
+.pr-items { padding-left: 22px; }
+.pr-items > li { padding: 10px 0; border-top: 1px solid var(--line); }
+.pr-items > li:first-child { border-top: 0; }
+.pr-q { font-weight: 600; margin-bottom: 6px; }
+.pr-opts { display: grid; gap: 6px; }
+.pr-opts.row3 { grid-template-columns: repeat(3, 1fr); }
+.pr-opts.row2 { grid-template-columns: repeat(2, 1fr); }
+.pr-opts .choice { text-align: left; }
+.choice.sel { outline: 2px solid var(--brand); }
+.pr-pick { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.chip.sm { padding: 3px 10px; min-width: 34px; }
+.chip.ok { border-color: var(--ok); color: var(--ok); font-weight: 700; }
+.pr-items li.right .pr-pick .chip.on { background: var(--ok); color: #fff; }
+.pr-items li.wrong .pr-pick .chip.on { background: var(--bad, #c62828); color: #fff; }
+.pr-ta { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; line-height: 1.6; padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); margin-top: 10px; }
+.pr-model { line-height: 1.7; padding: 10px 12px; border-radius: 12px; background: var(--brand-soft); margin-top: 6px; }
+.pr-check { display: flex; margin: 4px 0; }
+.pr-timer { font-size: 18px; text-align: center; margin: 10px 0; }
+.pr-said { padding: 10px 12px; border: 1px dashed var(--line); border-radius: 12px; margin: 4px 0 10px; }
+.pr-trans { margin-top: 10px; }
+.pr-res td { padding: 6px 8px; }
+@media (max-width: 640px) { .pr-opts.row3 { grid-template-columns: 1fr; } }

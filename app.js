@@ -373,7 +373,7 @@
     if (!opts.deck && m !== "mistakes") { store.mode = m; persist(); }
     document.querySelectorAll(".modes button").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
     stopPlay();
-    $(".filters").hidden = (["grammar", "mistakes", "artikel", "verben", "daily", "texte"].includes(m) || !!opts.deck);
+    $(".filters").hidden = (["grammar", "mistakes", "artikel", "verben", "daily", "texte", "pruefung"].includes(m) || !!opts.deck);
     if (m === "grammar" && !opts.keepGrammar) { state.gview = "explain"; state.gquiz = null; }
     restart(opts);
     window.scrollTo({ top: 0 });
@@ -472,6 +472,7 @@
       case "verben": return renderVerben();
       case "daily": return renderDaily();
       case "texte": return renderTexte();
+      case "pruefung": return renderPruefung();
       default: return renderList();
     }
   }
@@ -1527,6 +1528,141 @@
     R.playing = false; R.done = true; renderTexte();
   }
 
+  // =====================================================================
+  //  Prüfung: a TestDaF-style exam at the end of every lesson
+  // =====================================================================
+  const PARTS = [["lesen", "Leseverstehen", "درک مطلب"], ["hoeren", "Hörverstehen", "درک شنیداری"], ["schreiben", "Schriftlicher Ausdruck", "نوشتن"], ["sprechen", "Mündlicher Ausdruck", "صحبت کردن"]];
+  state.pr = { part: "lesen", plays: 0, rec: null };
+  function exState(id) { store.exam = store.exam || {}; return store.exam[id] = store.exam[id] || { ans: {}, done: {}, text: "", checks: {}, said: {}, history: [] }; }
+  function scoreParts(E, X) {
+    let lr = 0, lt = 0, hr = 0, ht = 0;
+    E.lesen.forEach((t, k) => {
+      if (t.type === "zuordnung") t.answers.forEach((a, i) => { lt++; if (X.ans[`l${k}_${i}`] === a) lr++; });
+      else t.items.forEach((q, i) => { lt++; if (X.ans[`l${k}_${i}`] === q.a) lr++; });
+    });
+    E.hoeren.items.forEach((q, i) => { ht++; if (X.ans[`h_${i}`] === q.a) hr++; });
+    E.hoeren.rf.forEach((q, i) => { ht++; if (X.ans[`r_${i}`] === q.a) hr++; });
+    const sc = Object.values(X.checks.schreiben || {}).filter(Boolean).length, st = E.schreiben.checklist.length;
+    return { lesen: [lr, lt], hoeren: [hr, ht], schreiben: [sc, st] };
+  }
+  function tdn(r, t) {
+    const p = t ? r / t : 0;
+    if (SITE.key.includes("b2") || !/deutsch-a|deutsch-b1/.test(SITE.key)) return p >= .85 ? "TDN 5" : p >= .65 ? "TDN 4" : p >= .45 ? "TDN 3" : "unter TDN 3";
+    return p >= .6 ? "bestanden ✓" : "noch nicht bestanden";
+  }
+  function renderPruefung() {
+    const L = lesson(), E = (window.PRUEFUNG || {})[L.id];
+    if (!E) { app.innerHTML = `<div class="panel empty">Für diesen Teil gibt es (noch) keine Prüfung.<br><span class="fa">برای این بخش هنوز امتحانی نیست.</span></div>`; return; }
+    const X = exState(L.id), P = state.pr, S = scoreParts(E, X);
+    const res = k => X.done[k] && S[k] ? `<span class="pr-score">${S[k][0]}/${S[k][1]}</span>` : X.done[k] ? `<span class="pr-score">✓</span>` : "";
+    let h = `<div class="panel pr-head"><div class="pr-title">TestDaF-Modellprüfung · <span class="fa">امتحان به سبک TestDaF</span></div>
+      <div class="muted small">${esc(L.title)}</div>
+      <div class="chips pr-tabs">${PARTS.map(([k, de, fa]) => `<button class="chip ${P.part === k ? "on" : ""}" data-part="${k}">${de} <span class="fa">${fa}</span> ${res(k)}</button>`).join("")}
+        <button class="chip ${P.part === "ergebnis" ? "on" : ""}" data-part="ergebnis">Ergebnis <span class="fa">نتیجه</span></button></div></div>`;
+    const done = !!X.done[P.part];
+    const mark = (ok) => done ? (ok ? " right" : " wrong") : "";
+    if (P.part === "lesen") {
+      h += E.lesen.map((t, k) => {
+        let body = "";
+        if (t.type === "zuordnung") {
+          body = `<p class="pr-intro">${esc(t.intro || "")}</p>${t.intro_fa ? `<p class="fa pr-intro-fa">${esc(t.intro_fa)}</p>` : ""}
+            <div class="pr-texts">${t.texts.map(x => `<div class="pr-ad"><b>${esc(x.id)}</b> ${sent(x.text)}</div>`).join("")}</div>
+            <ol class="pr-items">${t.situations.map((q, i) => { const v = X.ans[`l${k}_${i}`]; const ok = v === t.answers[i];
+              return `<li class="${mark(ok).trim()}">${sent(q)}<div class="pr-pick">${[...t.texts.map(x => x.id), "0"].map(id => `<button class="chip sm ${v === id ? "on" : ""} ${done && id === t.answers[i] ? "ok" : ""}" data-a="l${k}_${i}" data-v="${id}" ${done ? "disabled" : ""}>${id}</button>`).join("")}</div></li>`; }).join("")}</ol>`;
+        } else if (t.type === "mc") {
+          body = `<div class="pr-text">${sent(t.text)}</div><ol class="pr-items">${t.items.map((q, i) => { const v = X.ans[`l${k}_${i}`];
+            return `<li><div class="pr-q">${sent(q.q)}</div><div class="pr-opts">${q.opts.map((o, j) => `<button class="choice ${v === j ? "sel" : ""}${done ? (j === q.a ? " right" : v === j ? " wrong" : "") : ""}" data-a="l${k}_${i}" data-v="${j}" data-num="1" ${done ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div></li>`; }).join("")}</ol>`;
+        } else {
+          const lab = { ja: "Ja", nein: "Nein", nicht: "Text sagt dazu nichts" };
+          body = `<div class="pr-text">${sent(t.text)}</div><ol class="pr-items">${t.items.map((q, i) => { const v = X.ans[`l${k}_${i}`];
+            return `<li><div class="pr-q">${sent(q.q)}</div><div class="pr-opts row3">${["ja", "nein", "nicht"].map(o => `<button class="choice ${v === o ? "sel" : ""}${done ? (o === q.a ? " right" : v === o ? " wrong" : "") : ""}" data-a="l${k}_${i}" data-v="${o}" ${done ? "disabled" : ""}>${lab[o]}</button>`).join("")}</div></li>`; }).join("")}</ol>`;
+        }
+        return `<section class="panel pr-sec"><h3>${esc(t.title)}</h3>${body}</section>`;
+      }).join("");
+    } else if (P.part === "hoeren") {
+      const H = E.hoeren;
+      h += `<section class="panel pr-sec"><h3>${esc(H.title)}</h3><p class="fa pr-intro-fa">${esc(H.intro_fa || "")}</p>
+        <p class="muted small">Sie hören den Text zweimal. Lesen Sie zuerst die Aufgaben. · <span class="fa">متن را دو بار می‌شنوید. اول سؤال‌ها را بخوانید.</span></p>
+        <div class="ls-ctrl"><button class="btn primary" id="prPlay" ${P.plays >= 2 && !done ? "disabled" : ""}>${state.play.playing ? "⏸ Stopp" : `▶ Hörtext abspielen (${Math.max(0, 2 - P.plays)}× übrig)`}</button></div>
+        <ol class="pr-items">${H.items.map((q, i) => { const v = X.ans[`h_${i}`];
+          return `<li><div class="pr-q">${sent(q.q)}</div><div class="pr-opts">${q.opts.map((o, j) => `<button class="choice ${v === j ? "sel" : ""}${done ? (j === q.a ? " right" : v === j ? " wrong" : "") : ""}" data-a="h_${i}" data-v="${j}" data-num="1" ${done ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div></li>`; }).join("")}
+        ${H.rf.map((q, i) => { const v = X.ans[`r_${i}`];
+          return `<li><div class="pr-q">${sent(q.q)}</div><div class="pr-opts row2">${[[true, "richtig"], [false, "falsch"]].map(([o, lab]) => `<button class="choice ${v === o ? "sel" : ""}${done ? (o === q.a ? " right" : v === o ? " wrong" : "") : ""}" data-a="r_${i}" data-v="${o}" data-bool="1" ${done ? "disabled" : ""}>${lab}</button>`).join("")}</div></li>`; }).join("")}</ol>
+        ${done ? `<details class="pr-trans"><summary>Hörtext lesen · <span class="fa">متن شنیداری</span></summary><p>${H.s.map(x => sent(x)).join(" ")}</p></details>` : ""}</section>`;
+    } else if (P.part === "schreiben") {
+      const W = E.schreiben, words = (X.text.trim().match(/\S+/g) || []).length;
+      h += `<section class="panel pr-sec"><h3>${esc(W.title)}</h3><div class="pr-text">${sent(W.task)}</div><p class="fa pr-intro-fa">${esc(W.task_fa)}</p>
+        <div class="lab">Inhaltspunkte · <span class="fa">نکته‌هایی که باید بنویسید</span></div><ul>${W.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+        <details><summary>Redemittel · <span class="fa">عبارت‌های مفید</span></summary><ul>${W.redemittel.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>
+        <textarea id="prText" class="pr-ta" rows="12" placeholder="Schreiben Sie hier Ihren Text … · متن خود را این‌جا بنویسید" ${done ? "readonly" : ""}>${esc(X.text)}</textarea>
+        <div class="muted small" id="prWc">${words} Wörter</div>
+        ${done ? `<div class="lab" style="margin-top:12px">Musterlösung · <span class="fa">پاسخ نمونه</span> ${sayBtn(W.model)}</div><div class="pr-model">${sent(W.model)}</div>
+          <div class="lab" style="margin-top:12px">Selbstbewertung · <span class="fa">خودارزیابی: هر مورد را که در متنتان رعایت کرده‌اید علامت بزنید</span></div>
+          ${W.checklist.map((c, i) => `<label class="toggle pr-check"><input type="checkbox" data-chk="${i}" ${(X.checks.schreiben || {})[i] ? "checked" : ""}><span>${esc(c)}</span></label>`).join("")}` : ""}</section>`;
+    } else if (P.part === "sprechen") {
+      h += E.sprechen.map((t, i) => `<section class="panel pr-sec"><h3>${esc(t.title)}</h3><div class="pr-text">${sent(t.task)}</div><p class="fa pr-intro-fa">${esc(t.task_fa)}</p>
+        <div class="pr-timer" id="prT${i}">Vorbereitung ${t.prep} s · Sprechzeit ${t.time} s</div>
+        <div class="ls-ctrl"><button class="btn primary" data-speak="${i}">🎤 Start · <span class="fa">شروع (آماده‌سازی، بعد صحبت)</span></button></div>
+        ${X.said[i] ? `<div class="lab">Das haben Sie gesagt · <span class="fa">آنچه گفتید (تشخیص گفتار)</span></div><div class="pr-said">${esc(X.said[i])}</div>` : ""}
+        <details ${X.done.sprechen ? "open" : ""}><summary>Musterantwort · <span class="fa">پاسخ نمونه</span></summary><div class="pr-model">${sent(t.model)} ${sayBtn(t.model)}</div></details></section>`).join("");
+    } else {
+      const tot = S.lesen[0] + S.hoeren[0], all = S.lesen[1] + S.hoeren[1];
+      h += `<section class="panel pr-sec"><h3>Ergebnis · <span class="fa">نتیجه</span></h3>
+        <table class="gtable pr-res"><tr><td>Leseverstehen</td><td>${X.done.lesen ? `${S.lesen[0]} / ${S.lesen[1]}` : "–"}</td><td>${X.done.lesen ? tdn(...S.lesen) : ""}</td></tr>
+        <tr><td>Hörverstehen</td><td>${X.done.hoeren ? `${S.hoeren[0]} / ${S.hoeren[1]}` : "–"}</td><td>${X.done.hoeren ? tdn(...S.hoeren) : ""}</td></tr>
+        <tr><td>Schriftlicher Ausdruck (Selbstbewertung)</td><td>${X.done.schreiben ? `${S.schreiben[0]} / ${S.schreiben[1]}` : "–"}</td><td>${X.done.schreiben ? tdn(...S.schreiben) : ""}</td></tr>
+        <tr><td>Mündlicher Ausdruck</td><td>${X.done.sprechen ? "✓" : "–"}</td><td></td></tr></table>
+        ${X.history.length ? `<div class="lab" style="margin-top:12px">Frühere Versuche · <span class="fa">دفعه‌های قبل</span></div><ul>${X.history.slice(-5).reverse().map(r => `<li>${esc(r.d)}: Lesen ${r.l}, Hören ${r.h}</li>`).join("")}</ul>` : ""}
+        <div class="ls-ctrl"><button class="btn" id="prReset">Prüfung neu starten · <span class="fa">شروع دوباره‌ی امتحان</span></button></div></section>`;
+    }
+    if (["lesen", "hoeren", "schreiben", "sprechen"].includes(P.part) && !done)
+      h += `<div class="ls-ctrl"><button class="btn primary" id="prSubmit">${P.part === "schreiben" ? "Fertig – Musterlösung zeigen" : P.part === "sprechen" ? "Fertig – Musterantworten zeigen" : "Abgeben und auswerten"} · <span class="fa">${P.part === "schreiben" || P.part === "sprechen" ? "تمام شد، پاسخ نمونه را نشان بده" : "تحویل و تصحیح"}</span></button></div>`;
+    app.innerHTML = h;
+    bindCommon(app);
+    app.querySelectorAll("[data-part]").forEach(b => b.onclick = () => { stopPlay(); P.part = b.dataset.part; P.plays = 0; renderPruefung(); scrollTo(0, 0); });
+    app.querySelectorAll("[data-a]").forEach(b => b.onclick = () => {
+      const v = b.dataset.num ? +b.dataset.v : b.dataset.bool ? b.dataset.v === "true" : b.dataset.v;
+      X.ans[b.dataset.a] = v; persist();
+      b.parentElement.querySelectorAll("[data-a]").forEach(x => x.classList.toggle(x.classList.contains("chip") ? "on" : "sel", x === b));
+    });
+    const ta = $("#prText"); if (ta) ta.oninput = () => { X.text = ta.value; persist(); $("#prWc").textContent = (ta.value.trim().match(/\S+/g) || []).length + " Wörter"; };
+    app.querySelectorAll("[data-chk]").forEach(c => c.onchange = () => { X.checks.schreiben = X.checks.schreiben || {}; X.checks.schreiben[c.dataset.chk] = c.checked; persist(); });
+    const sb = $("#prSubmit"); if (sb) sb.onclick = () => {
+      stopPlay(); X.done[P.part] = true;
+      if (X.done.lesen && X.done.hoeren && (P.part === "lesen" || P.part === "hoeren")) { const S2 = scoreParts(E, X); X.history.push({ d: new Date().toLocaleDateString("de-DE"), l: `${S2.lesen[0]}/${S2.lesen[1]}`, h: `${S2.hoeren[0]}/${S2.hoeren[1]}` }); }
+      persist(); renderPruefung();
+    };
+    const pp = $("#prPlay"); if (pp) pp.onclick = async () => {
+      if (state.play.playing) { stopPlay(); state.play.playing = false; renderPruefung(); return; }
+      stopPlay(); const tok = state.play.token; state.play.playing = true; P.plays++; renderPruefung();
+      for (const x of E.hoeren.s) { if (tok !== state.play.token) return; await utter(x); await wait(400 / store.rate); }
+      if (tok === state.play.token) { state.play.playing = false; renderPruefung(); }
+    };
+    app.querySelectorAll("[data-speak]").forEach(b => b.onclick = () => prSpeak(E, X, +b.dataset.speak));
+    const rs = $("#prReset"); if (rs) rs.onclick = () => { const hist = X.history; store.exam[L.id] = { ans: {}, done: {}, text: "", checks: {}, said: {}, history: hist }; P.part = "lesen"; persist(); renderPruefung(); };
+  }
+  function prSpeak(E, X, i) {
+    const t = E.sprechen[i], el = $("#prT" + i); if (!el) return;
+    clearInterval(state.pr.timer); try { state.pr.rec && state.pr.rec.stop(); } catch (e) {}
+    let left = t.prep, phase = "prep";
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const tick = () => {
+      el.innerHTML = phase === "prep" ? `⏳ Vorbereitung · <span class="fa">آماده‌سازی</span>: <b>${left}</b> s` : `🎤 Sprechen Sie jetzt! · <span class="fa">الان صحبت کنید</span>: <b>${left}</b> s`;
+      if (left-- > 0) return;
+      if (phase === "prep") {
+        phase = "speak"; left = t.time;
+        if (SR) { try { const r = new SR(); r.lang = "de-DE"; r.continuous = true; r.interimResults = false; let txt = "";
+          r.onresult = ev => { for (let k = ev.resultIndex; k < ev.results.length; k++) if (ev.results[k].isFinal) txt += ev.results[k][0].transcript + " "; X.said[i] = txt.trim(); persist(); };
+          r.start(); state.pr.rec = r; } catch (e) {} }
+      } else {
+        clearInterval(state.pr.timer); try { state.pr.rec && state.pr.rec.stop(); } catch (e) {}
+        el.innerHTML = `✓ Zeit ist um · <span class="fa">وقت تمام شد</span>`;
+        setTimeout(() => { if (state.mode === "pruefung") renderPruefung(); }, 1200);
+      }
+    };
+    tick(); state.pr.timer = setInterval(tick, 1000);
+  }
+
   // ---------- shared bindings ----------
   function bindCommon(root) {
     root.querySelectorAll("[data-say]").forEach(b => b.onclick = e => { e.stopPropagation(); speak(b.dataset.say); });
@@ -1581,6 +1717,8 @@
     }
     for (const d of window.TAEGLICH || []) for (const x of d.s) add(de, x.de);
     for (const L of LESSONS) for (const T of (window.HOEREN || {})[L.id] || []) { T.s.forEach(x => add(de, x.de)); T.q.forEach(q => add(de, q.q)); }
+    for (const L of LESSONS) { const E = (window.PRUEFUNG || {})[L.id]; if (!E) continue;
+      E.hoeren.s.forEach(x => add(de, x)); E.sprechen.forEach(t => add(de, t.model)); add(de, E.schreiben.model); }
     for (const [, g] of Object.entries(window.GLOSSAR || {})) add(de, g[0]);
     try { for (const { v } of getVerbs()) { add(de, verbLabel(v)); add(de, window.Konjugation.conjugate(v).summary.replace(/ – /g, ", ")); } } catch (e) {}
     ["Guten Tag! Ich lese dir die Wörter und Sätze vor.", "Das ist mein Tempo."].forEach(t => add(de, t));
