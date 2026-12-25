@@ -373,7 +373,7 @@
     if (!opts.deck && m !== "mistakes") { store.mode = m; persist(); }
     document.querySelectorAll(".modes button").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
     stopPlay();
-    $(".filters").hidden = (["grammar", "mistakes", "artikel", "verben", "daily", "texte", "pruefung"].includes(m) || !!opts.deck);
+    $(".filters").hidden = (["grammar", "mistakes", "artikel", "verben", "daily", "texte", "pruefung", "buch"].includes(m) || !!opts.deck);
     if (m === "grammar" && !opts.keepGrammar) { state.gview = "explain"; state.gquiz = null; }
     restart(opts);
     window.scrollTo({ top: 0 });
@@ -473,6 +473,7 @@
       case "daily": return renderDaily();
       case "texte": return renderTexte();
       case "pruefung": return renderPruefung();
+      case "buch": return renderBuch();
       default: return renderList();
     }
   }
@@ -525,7 +526,17 @@
       <div class="row"><div class="lab">Synonym(e) ${sayBtn(sayText(c.syn))}</div><div class="syn">${esc(c.syn)}</div></div>
       <div class="row"><div class="lab">Beispiel ${sayBtn(c.de, "say", "Satz vorlesen (B)")} <span class="hint-tap">· Wort antippen = Bedeutung</span></div>
         <div class="ex">${sent(c.de)}</div><div class="exfa fa">${esc(c.fas)}</div></div>
+      ${buchEx(c)}
       ${collHtml(c)}`;
+  }
+  // ---------- private book layer (decrypted in the browser with the owner's key) ----------
+  const buchL = () => (window.BUCH || {})[lesson().id] || null;
+  function buchEx(c) {
+    const B = window.BUCH && window.BUCH[c.id.split("-")[0].slice(1)];
+    const xs = B && B.beispiele && B.beispiele[c.id];
+    if (!xs || !xs.length) return "";
+    return `<div class="row buch-ex"><div class="lab">📖 Im Buch · <span class="fa">جمله‌ی کتاب</span></div>
+      ${xs.map(x => `<div class="ex">${sent(x.de)} ${sayBtn(x.de)}</div><div class="exfa fa">${esc(x.fa)}</div>`).join("")}</div>`;
   }
 
   // ---------- flashcards ----------
@@ -1698,6 +1709,100 @@
     }
   });
 
+
+  function renderBuch() {
+    const B = buchL();
+    if (!B) { app.innerHTML = `<div class="panel empty">Für dieses Kapitel gibt es noch keine Buchinhalte.<br><span class="fa">برای این درس هنوز محتوای کتاب نیست.</span></div>`; return; }
+    const R = state.bu = (state.bu && state.bu.lesson === lesson().id) ? state.bu : { lesson: lesson().id, tab: "t0", ans: {}, fa: false, cur: -1, show: {} };
+    const T = B.texte || [], U = B.uebungen || [];
+    const tabs = T.map((t, i) => [`t${i}`, `📄 ${t.title}`]).concat(U.map((u, i) => [`u${i}`, `✏️ ${u.title}`]));
+    if (!tabs.some(t => t[0] === R.tab)) R.tab = tabs.length ? tabs[0][0] : "";
+    const kind = R.tab[0], idx = +R.tab.slice(1);
+    let body = "";
+    if (kind === "t") {
+      const X = T[idx];
+      body = `<div class="panel hr"><h2 class="mtitle" style="margin:2px 0">${esc(X.title)}</h2>
+        <div class="ls-ctrl"><button class="btn primary ls-play" id="buPlay">${R.playing ? "⏸ Pause" : "▶ Text anhören"}</button></div>
+        <div class="ls-opts"><div class="chips" id="buRates">${RATES.map(r => `<button class="chip ${store.rate === r ? "on" : ""}" data-rate="${r}">${r}×</button>`).join("")}</div>
+        <label class="toggle"><input type="checkbox" id="buFa" ${R.fa ? "checked" : ""}><span>Übersetzung · <span class="fa">ترجمه</span></span></label></div>
+        <ol class="hr-text">${X.s.map((x, i) => `<li class="${i === R.cur ? "cur" : ""}" data-si="${i}"><span class="hr-de">${sent(x.de)}</span> ${sayBtn(x.de)}
+          ${R.fa ? `<div class="fa hr-sfa">${esc(x.fa)}</div>` : ""}</li>`).join("")}</ol></div>`;
+    } else if (kind === "u") {
+      const X = U[idx], A = R.ans;
+      const norm = t => String(t).toLowerCase().replace(/[.,!?;:„“"']/g, "").replace(/\s+/g, " ").trim();
+      const done = X.items.filter((_, k) => A[`${idx}-${k}`] != null).length;
+      const right = X.items.filter((it, k) => { const a = A[`${idx}-${k}`]; return a != null && (it.type === "mc" ? a === it.a : it.type === "gap" ? it.a.some(x => norm(x) === norm(a)) : false); }).length;
+      body = `<div class="panel bu-ex"><h2 class="mtitle" style="margin:2px 0">${esc(X.title)}</h2>
+        <p>${esc(X.de)}</p><p class="fa">${esc(X.fa)}</p>
+        <div class="muted small">${done ? `${right} / ${X.items.filter(i => i.type !== "frei").length} richtig` : ""}</div>
+        ${X.items.map((it, k) => {
+          const key = `${idx}-${k}`, a = A[key];
+          if (it.type === "mc") return `<div class="hr-q"><div class="hr-qq">${k + 1}. ${sent(it.q)}</div><div class="hr-opts">${it.opts.map((o, j) =>
+            `<button class="choice ${a != null ? (j === it.a ? "right" : j === a ? "wrong" : "") : ""}" data-k="${key}" data-o="${j}" ${a != null ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>
+            ${a != null ? `<div class="fa hr-expl">${esc(it.fa)}</div>` : ""}</div>`;
+          if (it.type === "gap") {
+            const ok = a != null && it.a.some(x => norm(x) === norm(a));
+            const [pre, post] = [it.q.split("___")[0], it.q.split("___").slice(1).join("___")];
+            return `<div class="hr-q bu-gap"><div class="hr-qq">${k + 1}. ${esc(pre)}${a != null
+              ? `<b class="${ok ? "g" : "b"}">${esc(a || "—")}</b>${ok ? "" : ` <span class="g">→ ${esc(it.a[0])}</span>`}`
+              : `<input class="bu-in" data-k="${key}" autocomplete="off" autocapitalize="off" spellcheck="false">`}${esc(post)}</div>
+              ${a != null ? `<div class="fa hr-expl">${esc(it.fa)} ${sayBtn(it.q.replace("___", it.a[0]))}</div>` : ""}</div>`;
+          }
+          return `<div class="hr-q"><div class="hr-qq">${k + 1}. ${esc(it.q)}</div><div class="fa">${esc(it.fa)}</div>
+            ${R.show[key] ? `<div class="ex bu-model">${sent(it.a[0])} ${sayBtn(it.a[0])}</div>` : `<button class="btn" data-show="${key}">Musterlösung · <span class="fa">نمونه پاسخ</span></button>`}</div>`;
+        }).join("")}
+        <div class="bu-actions"><button class="btn primary" id="buCheck">Prüfen · <span class="fa">بررسی</span></button>
+        <button class="btn" id="buReset">Noch einmal · <span class="fa">دوباره</span></button></div></div>`;
+    }
+    app.innerHTML = `<div class="chips hr-tabs">${tabs.map(([id, t]) => `<button class="chip ${id === R.tab ? "on" : ""}" data-tab="${id}">${esc(t)}</button>`).join("")}</div>${body}`;
+    bindCommon(app);
+    app.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { stopPlay(); R.playing = false; R.cur = -1; R.tab = b.dataset.tab; renderBuch(); });
+    if (kind === "t") {
+      $("#buPlay").onclick = () => R.playing ? (stopPlay(), R.playing = false, renderBuch()) : buPlay(Math.max(0, R.cur));
+      $("#buFa").onchange = e => { R.fa = e.target.checked; renderBuch(); };
+      app.querySelectorAll("#buRates [data-rate]").forEach(b => b.onclick = () => { store.rate = +b.dataset.rate; persist(); renderBuch(); });
+      app.querySelectorAll(".hr-text li").forEach(li => li.ondblclick = () => buPlay(+li.dataset.si));
+    } else if (kind === "u") {
+      app.querySelectorAll(".hr-opts .choice").forEach(b => b.onclick = () => { R.ans[b.dataset.k] = +b.dataset.o; renderBuch(); });
+      app.querySelectorAll("[data-show]").forEach(b => b.onclick = () => { R.show[b.dataset.show] = 1; renderBuch(); });
+      const ins = [...app.querySelectorAll(".bu-in")];
+      ins.forEach((el, i) => el.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); (ins[i + 1] || $("#buCheck")).focus(); } });
+      $("#buCheck").onclick = () => { ins.forEach(el => { R.ans[el.dataset.k] = el.value.trim(); }); renderBuch(); };
+      $("#buReset").onclick = () => { Object.keys(R.ans).forEach(k => { if (k.startsWith(idx + "-")) delete R.ans[k]; }); renderBuch(); };
+    }
+  }
+  async function buPlay(from) {
+    const R = state.bu, X = (buchL().texte || [])[+R.tab.slice(1)]; if (!X) return;
+    stopPlay(); const tok = state.play.token;
+    R.playing = true; R.cur = from; renderBuch();
+    const alive = () => tok === state.play.token && state.mode === "buch" && R.playing;
+    for (let i = from; i < X.s.length; i++) {
+      R.cur = i; app.querySelectorAll(".hr-text li").forEach(li => li.classList.toggle("cur", +li.dataset.si === i));
+      const cur = app.querySelector(".hr-text li.cur"); if (cur && cur.getBoundingClientRect().bottom > innerHeight) cur.scrollIntoView({ block: "center", behavior: "smooth" });
+      await utter(X.s[i].de); if (!alive()) return;
+      await wait(350 / store.rate); if (!alive()) return;
+    }
+    R.playing = false; renderBuch();
+  }
+  async function loadBuch() {
+    try {
+      const m = location.hash.match(/buch=([A-Za-z0-9_-]{20,})/);
+      if (m) { localStorage.setItem("buch-key", m[1]); history.replaceState(null, "", location.pathname + location.search); }
+      const k = localStorage.getItem("buch-key"), E = window.BUCH_ENC;
+      if (!k || !E || !crypto.subtle) return;
+      const b = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+      const key = await crypto.subtle.importKey("raw", b(k), "AES-GCM", false, ["decrypt"]);
+      const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b(E.iv) }, key, b(E.ct));
+      window.BUCH = JSON.parse(new TextDecoder().decode(pt));
+      const after = document.querySelector('.modes [data-mode="pruefung"]');
+      if (after && !document.querySelector('.modes [data-mode="buch"]')) {
+        const btn = document.createElement("button"); btn.dataset.mode = "buch"; btn.setAttribute("role", "tab");
+        btn.innerHTML = `📖 Buch <span class="fa">متن و تمرین کتاب</span>`;
+        after.after(btn); btn.onclick = () => setMode("buch");
+      }
+    } catch (e) { console.warn("Buch:", e); }
+  }
+
   function allTexts() {
     const de = new Set(), fa = new Set();
     const add = (set, t) => { t = t && studioKey(t); if (t) set.add(t); };
@@ -1726,9 +1831,12 @@
   }
   window.KompassDebug = { fullSentence, sayWord, allTexts, cyrb53, studioKey };   // used by automated tests
   if (!LESSONS.length) { app.innerHTML = `<div class="panel empty">Die Inhalte werden gerade erstellt – bitte später noch einmal vorbeischauen.<br><span class="fa">محتوای این بخش در حال آماده‌سازی است.</span></div>`; return; }
+  (async () => {
+  await loadBuch();
   initChrome();
   loadView(); renderChips();
   const startBtn = document.querySelector(`.modes [data-mode="${store.mode}"]`);
   if (store.mode !== "cards" && startBtn && !startBtn.hidden) setMode(store.mode);
   else restart();
+  })();
 })();

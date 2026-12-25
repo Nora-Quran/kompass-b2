@@ -419,3 +419,10 @@ select, .icon-btn { background: var(--panel); border: 1px solid var(--line); bor
 .levels .sep { width: 1px; background: var(--line); margin: 4px 3px; flex: none; }
 .levels a.book { font-size: 12px; white-space: nowrap; }
 @media (max-width: 640px) { .levels { overflow-x: auto; scrollbar-width: none; max-width: 100%; } .levels a { padding: 6px 7px; } }
+/* private book layer */
+.buch-ex { border-left: 3px solid var(--brand); padding-left: 8px; }
+.bu-ex .hr-qq { line-height: 1.9; }
+.bu-in { font: inherit; padding: 2px 6px; min-width: 9em; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; }
+.bu-gap .g { color: var(--good, #2e7d32); } .bu-gap .b { color: var(--bad, #c62828); text-decoration: line-through; }
+.bu-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.bu-model { margin-top: 6px; }
