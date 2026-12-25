@@ -1742,11 +1742,15 @@
             ${a != null ? `<div class="fa hr-expl">${esc(it.fa)}</div>` : ""}</div>`;
           if (it.type === "gap") {
             const ok = a != null && it.a.some(x => norm(x) === norm(a));
-            const [pre, post] = [it.q.split("___")[0], it.q.split("___").slice(1).join("___")];
-            return `<div class="hr-q bu-gap"><div class="hr-qq">${k + 1}. ${esc(pre)}${a != null
-              ? `<b class="${ok ? "g" : "b"}">${esc(a || "—")}</b>${ok ? "" : ` <span class="g">→ ${esc(it.a[0])}</span>`}`
-              : `<input class="bu-in" data-k="${key}" autocomplete="off" autocapitalize="off" spellcheck="false">`}${esc(post)}</div>
-              ${a != null ? `<div class="fa hr-expl">${esc(it.fa)} ${sayBtn(it.q.replace("___", it.a[0]))}</div>` : ""}</div>`;
+            const parts = it.q.split("___"), gaps = parts.length - 1;
+            const sol = gaps > 1 ? it.a[0].split(/\s*\/\s*/) : [it.a[0]];
+            const mine = a != null ? (gaps > 1 ? String(a).split(" / ") : [a]) : [];
+            const qHtml = parts.map((p, g) => esc(p) + (g < gaps ? (a != null
+              ? `<b class="${ok ? "g" : "b"}">${esc(mine[g] || "—")}</b>${ok ? "" : ` <span class="g">→ ${esc(sol[g] || it.a[0])}</span>`}`
+              : `<input class="bu-in" data-k="${key}" data-g="${g}" autocomplete="off" autocapitalize="off" spellcheck="false">`) : "")).join("");
+            const full = parts.map((p, g) => p + (g < gaps ? (sol[g] || "") : "")).join("");
+            return `<div class="hr-q bu-gap"><div class="hr-qq">${k + 1}. ${qHtml}</div>
+              ${a != null ? `<div class="fa hr-expl">${esc(it.fa)} ${sayBtn(full)}</div>` : ""}</div>`;
           }
           return `<div class="hr-q"><div class="hr-qq">${k + 1}. ${esc(it.q)}</div><div class="fa">${esc(it.fa)}</div>
             ${R.show[key] ? `<div class="ex bu-model">${sent(it.a[0])} ${sayBtn(it.a[0])}</div>` : `<button class="btn" data-show="${key}">Musterlösung · <span class="fa">نمونه پاسخ</span></button>`}</div>`;
@@ -1767,7 +1771,8 @@
       app.querySelectorAll("[data-show]").forEach(b => b.onclick = () => { R.show[b.dataset.show] = 1; renderBuch(); });
       const ins = [...app.querySelectorAll(".bu-in")];
       ins.forEach((el, i) => el.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); (ins[i + 1] || $("#buCheck")).focus(); } });
-      $("#buCheck").onclick = () => { ins.forEach(el => { R.ans[el.dataset.k] = el.value.trim(); }); renderBuch(); };
+      $("#buCheck").onclick = () => { const v = {}; ins.forEach(el => { (v[el.dataset.k] = v[el.dataset.k] || [])[+el.dataset.g] = el.value.trim(); });
+        Object.entries(v).forEach(([k, xs]) => { R.ans[k] = xs.join(" / "); }); renderBuch(); };
       $("#buReset").onclick = () => { Object.keys(R.ans).forEach(k => { if (k.startsWith(idx + "-")) delete R.ans[k]; }); renderBuch(); };
     }
   }
